@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T02:09:40.471491+00:00",
+  "generated_at": "2026-11-29T19:20:06.384315+00:00",
   "tracked_commentators": 237,
   "totals": {
     "sources": 87,
     "successful": 83,
-    "candidates": 1793
+    "candidates": 1797
   },
   "sources": [
     {
@@ -122,7 +122,7 @@
     {
       "commentator": "ender-bilgin",
       "source": "A Spor",
-      "candidates": 32,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -202,7 +202,7 @@
     {
       "commentator": "serkan-yetismisoglu",
       "source": "A Spor",
-      "candidates": 8,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -314,7 +314,7 @@
     {
       "commentator": "mehmet-caner-kolagasigil",
       "source": "Fanatik",
-      "candidates": 28,
+      "candidates": 22,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -338,7 +338,7 @@
     {
       "commentator": "okan-cellik",
       "source": "Fanatik",
-      "candidates": 0,
+      "candidates": 8,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -442,7 +442,7 @@
     {
       "commentator": "serkan-yetismisoglu",
       "source": "Fotomaç",
-      "candidates": 8,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
