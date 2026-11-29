@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:59:04.392463+00:00",
+  "generated_at": "2026-11-29T02:10:01.657719+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -224,6 +224,17 @@
       "photoURL": null
     },
     {
+      "id": "ender-bilgin",
+      "name": "Ender Bilgin",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "EB",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "hamit-turhan",
       "name": "Hamit Turhan",
       "role": "Futbol yorumcusu / muhabir",
@@ -245,17 +256,6 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "id": "ender-bilgin",
-      "name": "Ender Bilgin",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
     },
     {
       "id": "reha-kapsal",
@@ -50585,7 +50585,61 @@
       "image_kind": null
     },
     {
-      "id": 48232,
+      "id": 47229,
+      "commentator": "ender-bilgin",
+      "date": "2026-11-28T21:54:35+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Sarı-Lacivertliler önce kendi ellerinde olanı başarmak yani dört maçı da kazanmak durumunda.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+        "published_at": "2026-11-28T21:54:35+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 47230,
+      "commentator": "ender-bilgin",
+      "date": "2026-11-28T21:54:35+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İşin özeti şu: Fenerbahçe tartışmasız biçimde Aralık ayında \"ya tamam ya devam\" diyecek.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+        "published_at": "2026-11-28T21:54:35+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48240,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -50615,7 +50669,7 @@
       "image_kind": null
     },
     {
-      "id": 48234,
+      "id": 48242,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -50645,7 +50699,7 @@
       "image_kind": null
     },
     {
-      "id": 48235,
+      "id": 48243,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
