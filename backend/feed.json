@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:20:36.181380+00:00",
+  "generated_at": "2026-11-30T11:43:31.334897+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -13,22 +13,22 @@
       "photoURL": null
     },
     {
-      "id": "murat-ozbostan",
-      "name": "Murat Özbostan",
+      "id": "zeki-uzundurukan",
+      "name": "Zeki Uzundurukan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "MÖ",
+      "avatar": "ZU",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "zeki-uzundurukan",
-      "name": "Zeki Uzundurukan",
+      "id": "murat-ozbostan",
+      "name": "Murat Özbostan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ZU",
+      "avatar": "MÖ",
       "focusTeams": [
         "Genel"
       ],
@@ -101,6 +101,17 @@
       "photoURL": null
     },
     {
+      "id": "omer-urundul",
+      "name": "Ömer Üründül",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖÜ",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "levent-tuzemen",
       "name": "Levent Tüzemen",
       "role": "Futbol yorumcusu",
@@ -119,17 +130,6 @@
       "avatar": "TD",
       "focusTeams": [
         "Beşiktaş",
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "omer-urundul",
-      "name": "Ömer Üründül",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖÜ",
-      "focusTeams": [
         "Genel"
       ],
       "photoURL": null
@@ -235,17 +235,6 @@
       "photoURL": null
     },
     {
-      "id": "hamit-turhan",
-      "name": "Hamit Turhan",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HT",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "mustafa-culcu",
       "name": "Mustafa Çulcu",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -256,6 +245,17 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "hamit-turhan",
+      "name": "Hamit Turhan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "HT",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
     },
     {
       "id": "reha-kapsal",
@@ -313,6 +313,17 @@
       "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
     },
     {
+      "id": "abdullah-ercan",
+      "name": "Abdullah Ercan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "AE",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "id": "alen-markaryan",
       "name": "Alen Markaryan",
       "role": "Futbol yorumcusu / muhabir",
@@ -336,15 +347,15 @@
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "abdullah-ercan",
-      "name": "Abdullah Ercan",
+      "id": "songul-soysal",
+      "name": "Songül Soysal",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "AE",
+      "avatar": "SS",
       "focusTeams": [
         "Genel"
       ],
-      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "photoURL": null
     },
     {
       "id": "aksal-yavuz",
@@ -376,17 +387,6 @@
       "avatar": "KY",
       "focusTeams": [
         "Beşiktaş"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "songul-soysal",
-      "name": "Songül Soysal",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SS",
-      "focusTeams": [
-        "Genel"
       ],
       "photoURL": null
     },
@@ -425,22 +425,22 @@
       "photoURL": null
     },
     {
-      "id": "onur-ozkan",
-      "name": "Onur Özkan",
+      "id": "ufuk-ozcan",
+      "name": "Ufuk Özcan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "OÖ",
+      "avatar": "UÖ",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "ufuk-ozcan",
-      "name": "Ufuk Özcan",
+      "id": "onur-ozkan",
+      "name": "Onur Özkan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "UÖ",
+      "avatar": "OÖ",
       "focusTeams": [
         "Genel"
       ],
@@ -469,17 +469,6 @@
       "photoURL": null
     },
     {
-      "id": "lutfi-albayrak",
-      "name": "Lütfi Albayrak",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "LA",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "metin-karabas",
       "name": "Metin Karabaş",
       "role": "Galatasaray muhabiri / yorumcu",
@@ -487,6 +476,17 @@
       "avatar": "MK",
       "focusTeams": [
         "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "lutfi-albayrak",
+      "name": "Lütfi Albayrak",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "LA",
+      "focusTeams": [
+        "Genel"
       ],
       "photoURL": null
     },
@@ -50639,33 +50639,6 @@
       "image_kind": null
     },
     {
-      "id": 47500,
-      "commentator": "ender-bilgin",
-      "date": "2026-11-29T06:50:14+03:00",
-      "team": "Fenerbahçe",
-      "players": [],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Hem Fenerbahçe'nin hem de kendilerinin kaderi bu süreçte belli olacak.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
-      "image_url": null,
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "ender-bilgin",
-        "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
-        "published_at": "2026-11-29T06:50:14+03:00"
-      },
-      "image_kind": null
-    },
-    {
       "id": 47808,
       "commentator": "serkan-yetismisoglu",
       "date": "2026-11-29T06:50:14+03:00",
@@ -50803,7 +50776,1051 @@
       "image_kind": null
     },
     {
-      "id": 48517,
+      "id": 48369,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": null,
+      "players": [
+        "Skriniar",
+        "Oğuz Aydın"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Önce Oğuz Aydın'ın ceza sahası dışından güzel golü, ardından Skriniar'ın kafası… Maç orada bitti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/11/30/gozu-derbide",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/11/30/gozu-derbide",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48370,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Kante"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "F.Bahçe'de İsmail ve Kante'nin kesiciliği, ön alandakilere rahat nefes aldırıyor ama doğrusu ilk yarıdaki oyun neredeyse 'Al Archie Brown'u dışarı 3'lü defansa dön, Lukaku'yu Vedat'ın yanına koy' dedirtmişti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/11/30/gozu-derbide",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/11/30/gozu-derbide",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48407,
+      "commentator": "cem-dizdar",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Nihayet 88’de öne çıkmaya kalktı Erzurum ama uzun menzilli İrfan Can Kahveci pasıyla Greenwood’un golünü izledik maç finalinde.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/olcu-degil-ama-gelisme-var-2646361",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/olcu-degil-ama-gelisme-var-2646361",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 48409,
+      "commentator": "cem-dizdar",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Tahmin",
+      "type": "prediction",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Şampiyon olur, olamaz bilemem ama çok zaman kaybetmiş bir takım olarak Fenerbahçe en azından savunma bölümünde haliyle savunma ile hücum dengesinde toparlanma emareleri gösteriyor!",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/olcu-degil-ama-gelisme-var-2646361",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/olcu-degil-ama-gelisme-var-2646361",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48439,
+      "commentator": "orhan-yildirim",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Her maç yarım düzine pozisyon veriliyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kaybetme-luksu-yok-2646357",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kaybetme-luksu-yok-2646357",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48441,
+      "commentator": "orhan-yildirim",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic",
+        "Trossard"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Vlahovic, Trossard, Orkun, Olaitan ve Salih gibi isimlerin fark yaratması ile kazanılamaz.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kaybetme-luksu-yok-2646357",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kaybetme-luksu-yok-2646357",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48474,
+      "commentator": "serkan-akcan",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Kerem"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Shakhtar maçında olduğu gibi Oğuz ve Kerem’in koridorlarına yaptığı savunma arkası koşularıyla rakip dengesini bozabilirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/cilingir-oguz-2646362",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/cilingir-oguz-2646362",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 48477,
+      "commentator": "serkan-akcan",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Kerem"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Özellikle Kerem, hücumların olgunlaştığı anlarda yaptığı top kayıplarıyla atakları sonuçsuz bıraktı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/cilingir-oguz-2646362",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/cilingir-oguz-2646362",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 48546,
+      "commentator": "emre-bol",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Erzurumspor",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Greenwood zaten kalabalık bekleyen Erzurumspor savunması arasında eridi, gitti.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/11/30/herkes-yerli-yerine",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/11/30/herkes-yerli-yerine",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48548,
+      "commentator": "emre-bol",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Erzurumspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Erzurumspor'un ceza sahasında değil adeta altıpasın içinde oynadı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/11/30/herkes-yerli-yerine",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/11/30/herkes-yerli-yerine",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48550,
+      "commentator": "emre-bol",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": null,
+      "players": [
+        "Kerem"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Kerem- tribün gerginliği bu maçta da devam etti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/11/30/herkes-yerli-yerine",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/11/30/herkes-yerli-yerine",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48579,
+      "commentator": "ender-bilgin",
+      "date": "2026-11-29T06:50:14+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Sarı-Lacivertliler önce kendi ellerinde olanı başarmak yani dört maçı da kazanmak durumunda.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/11/29/ender-fikirler",
+        "published_at": "2026-11-29T06:50:14+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48650,
+      "commentator": "hakki-yalcin",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "negative",
+      "strength": 8,
+      "summary": "O yüzden sistemsizliği bireysel beceriyle örtbas etmek isteyen bir takıma beceri ve sihir gerektiği ortadayken, ilk yarı sonunda aldığım not: \"Fenerbahçe forveti hep aynı kavşakta yanlışa düşen berbat sürücüler gibi.\" Vedat Muriç'e baktım da \"sahte penaltı sözcüsü\" pozisyonunda eller havada, gözü hakemde.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/11/30/film-seridi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/11/30/film-seridi",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48652,
+      "commentator": "hakki-yalcin",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Oğuz Aydın"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bazı futbolcuların kendilerini sorumlu hissettiği dakikalar bu golden sonra dışa vurduysa, fitili ateşleyen Oğuz Aydın benim için daha özel olur.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/11/30/film-seridi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/11/30/film-seridi",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 48759,
+      "commentator": "mustafa-culcu",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Erzurumspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Erzurumspor'un sahadaki 11'inin 6'sı geçen yıl alt ligden gelen oyunculardan kurulu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/11/30/batuhan-kolak-basariliydi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/11/30/batuhan-kolak-basariliydi",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 48762,
+      "commentator": "mustafa-culcu",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": null,
+      "players": [
+        "Kerem"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kerem'e hem İsmail hoca hem Emre hoca oynatarak şans verdi, ama olmuyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/11/30/batuhan-kolak-basariliydi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/11/30/batuhan-kolak-basariliydi",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 48791,
+      "commentator": "omer-urundul",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Oğuz Aydın"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Fenerbahçe dün gece 90 dakika tek kale oynadığı maçta düğümü ancak ikinci yarıda Oğuz Aydın'ın mükemmel golüyle çözdü.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/11/30/iki-elestiri-bir-tavsiye",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/11/30/iki-elestiri-bir-tavsiye",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48796,
+      "commentator": "omer-urundul",
+      "date": "2026-11-30T06:40:46+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Emre Belözoğlu'na iki tane önemli eleştirim ve tavsiyem var; Greenwood yapısı itibarıyla kesinlikle orta sahaya uygun değil.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/11/30/iki-elestiri-bir-tavsiye",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/11/30/iki-elestiri-bir-tavsiye",
+        "published_at": "2026-11-30T06:40:46+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 48992,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Fenerbahçe ilk yarıda yüzde 70 topa sahip olarak oynadı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/11/30/iste-emre-hocanin-fbahcesi-bu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/11/30/iste-emre-hocanin-fbahcesi-bu",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 48993,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Fenerbahçe ise Vedat Muriç ile gol aradı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/11/30/iste-emre-hocanin-fbahcesi-bu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/11/30/iste-emre-hocanin-fbahcesi-bu",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49087,
+      "commentator": "deniz-coban",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Fenerbahçeli oyuncular penaltı beklese de hakemin devam kararı doğruydu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49091,
+      "commentator": "deniz-coban",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Semedo"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "2. sarıyı görebilirdi Ancak Giorbelidze bu dakikaya kadar iki kez daha sarı kart görmeliydi; ilk kontrolsüz müdahalesini Semedo’ya, ikincisini ise İrfan Can’a yapmıştı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49130,
+      "commentator": "gokhan-german",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Türkiye",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "A Milli Basketbol Takımımız, Dünya Kupası 2. Eleme Turu 10. maçında İzlanda'yı 101-83 yenip 9. galibiyetini aldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/devlerden-farkli-zafer-2646336",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/devlerden-farkli-zafer-2646336",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49134,
+      "commentator": "gokhan-german",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İlk kez resmi maçta sahaya giren 19 yaşındaki yıldızımız Ömer Kutluay da kısa sürede 4 sayı, 1 ribaunt ve 1 de asist yaptı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/devlerden-farkli-zafer-2646336",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/devlerden-farkli-zafer-2646336",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49232,
+      "commentator": "metin-karabas",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Tahmin",
+      "type": "prediction",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Buruk bu derbide de birçok oyuncudan yoksun çıkacak.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/metin-karabas/devler-ligi-tarifesi-2646359",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "metin-karabas",
+        "url": "https://www.fanatik.com.tr/yazarlar/metin-karabas/devler-ligi-tarifesi-2646359",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49235,
+      "commentator": "metin-karabas",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Tahmin",
+      "type": "prediction",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Üç puan dışında bir sonuç Kartal’ı mutlu etmeyecektir.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/metin-karabas/devler-ligi-tarifesi-2646359",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "metin-karabas",
+        "url": "https://www.fanatik.com.tr/yazarlar/metin-karabas/devler-ligi-tarifesi-2646359",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49256,
+      "commentator": "olcay-cakir",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Şampiyonluk yarışında ilk 11 kadar, kulübeden gelip maçın gidişini değiştirecek oyunculara da ihtiyacınız var.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/son-duduge-kadar-2646338",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/son-duduge-kadar-2646338",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 49261,
+      "commentator": "olcay-cakir",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [
+        "Onuachu"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Reis’ın planında Onuachu’yu topla doğru yerde buluşturmak yine önemli bir yer tutacaktır.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/son-duduge-kadar-2646338",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/son-duduge-kadar-2646338",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 49330,
+      "commentator": "songul-soysal",
+      "date": "2026-11-30T09:16:21+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "positive",
+      "strength": 6,
+      "summary": "Hafta sonunun antrenman seanslarında oldukça güçlü görünen Antonelli, sıralama turlarında takım arkadaşı George Russell'ın gerisinde kalarak ikinci sıradan start aldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/songul-soysal/sikici-katarda-antonelli-ruzgari-ferrarinin-bitmeyen-kaosu-russellin-sanssizliklari-2646369",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "songul-soysal",
+        "url": "https://www.fanatik.com.tr/yazarlar/songul-soysal/sikici-katarda-antonelli-ruzgari-ferrarinin-bitmeyen-kaosu-russellin-sanssizliklari-2646369",
+        "published_at": "2026-11-30T09:16:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49334,
+      "commentator": "songul-soysal",
+      "date": "2026-11-30T09:16:21+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Pole pozisyonundan başladığı, galibiyet için gerekli hıza sahip olduğu bir yarışta takım arkadaşına karşı gerçek anlamda mücadele etme fırsatını kaybetti.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/songul-soysal/sikici-katarda-antonelli-ruzgari-ferrarinin-bitmeyen-kaosu-russellin-sanssizliklari-2646369",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "songul-soysal",
+        "url": "https://www.fanatik.com.tr/yazarlar/songul-soysal/sikici-katarda-antonelli-ruzgari-ferrarinin-bitmeyen-kaosu-russellin-sanssizliklari-2646369",
+        "published_at": "2026-11-30T09:16:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49363,
+      "commentator": "tunc-kayaci",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Şampiyonluğa oynayan bir takım golü sadece Greenwood ve Vedat’tan bekleyemez.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-farkli-olabilirdi-2646360",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-farkli-olabilirdi-2646360",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49366,
+      "commentator": "tunc-kayaci",
+      "date": "2026-11-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Erzurum 10 kişi gibiydi Ofansif anlamda cılız bir görüntü çizen Erzurum karşısında Fenerbahçe defans hattının daha etkili olması gerekirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-farkli-olabilirdi-2646360",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-farkli-olabilirdi-2646360",
+        "published_at": "2026-11-30T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49419,
+      "commentator": "hakki-yalcin",
+      "date": "2026-11-30T06:50:13+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "negative",
+      "strength": 8,
+      "summary": "O yüzden sistemsizliği bireysel beceriyle örtbas etmek isteyen bir takıma beceri ve sihir gerektiği ortadayken, ilk yarı sonunda aldığım not: 'Fenerbahçe forveti hep aynı kavşakta yanlışa düşen berbat sürücüler gibi.' Vedat Muriç'e baktım da 'sahte penaltı sözcüsü' pozisyonunda eller havada, gözü hakemde.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/11/30/film-seridi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/11/30/film-seridi",
+        "published_at": "2026-11-30T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49504,
+      "commentator": "abdullah-ercan",
+      "date": "2026-11-30T06:57:02+03:00",
+      "team": "Kocaelispor",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Geçen hafta Kocaelispor önünde alınan beraberlikten sonra artık Sarı- Lacivertli takımın puan kaybına tahammülü yoktu.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/11/30/fbahce-yarisa-ortak-oldu",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/11/30/fbahce-yarisa-ortak-oldu",
+        "published_at": "2026-11-30T06:57:02+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 49509,
+      "commentator": "abdullah-ercan",
+      "date": "2026-11-30T06:57:02+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "5-3-2 oynayan bir Erzunum'a karşı Fenerbahçe istatistiklerde öndeydi ama daha farklı bir galibiyet alabilirdi.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/11/30/fbahce-yarisa-ortak-oldu",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/11/30/fbahce-yarisa-ortak-oldu",
+        "published_at": "2026-11-30T06:57:02+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 49581,
+      "commentator": "ufuk-ozcan",
+      "date": "2026-11-30T06:57:02+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Yunus Akgün"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Galatasaray'ın milli futbolcusu Yunus Akgün, uzun süredir birlikte olduğu Tuğçe Alaca ile Kuruçeşme'deki lüks bir otelde düzenlenen görkemli törenle dünyaevine girdi.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ufuk-ozcan/2026/11/30/yunus-akgunun-18-milyonluk-dugununde-hediye-yagmuru",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ufuk-ozcan",
+        "url": "https://www.takvim.com.tr/yazarlar/ufuk-ozcan/2026/11/30/yunus-akgunun-18-milyonluk-dugununde-hediye-yagmuru",
+        "published_at": "2026-11-30T06:57:02+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 49584,
+      "commentator": "ufuk-ozcan",
+      "date": "2026-11-30T06:57:02+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen",
+        "Yunus Akgün"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Takım arkadaşı Victor Osimhen'in ise Yunus Akgün'e son model bir otomobil hediye ettiği öne sürüldü.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ufuk-ozcan/2026/11/30/yunus-akgunun-18-milyonluk-dugununde-hediye-yagmuru",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ufuk-ozcan",
+        "url": "https://www.takvim.com.tr/yazarlar/ufuk-ozcan/2026/11/30/yunus-akgunun-18-milyonluk-dugununde-hediye-yagmuru",
+        "published_at": "2026-11-30T06:57:02+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 49634,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -50833,7 +51850,7 @@
       "image_kind": null
     },
     {
-      "id": 48519,
+      "id": 49636,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -50863,7 +51880,7 @@
       "image_kind": null
     },
     {
-      "id": 48520,
+      "id": 49637,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -56758,7 +57775,7 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 55,
+      "comment_count": 59,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56770,7 +57787,7 @@
     {
       "id": "kante",
       "name": "Kante",
-      "comment_count": 31,
+      "comment_count": 32,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG/500px-N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56782,7 +57799,7 @@
     {
       "id": "kerem",
       "name": "Kerem",
-      "comment_count": 46,
+      "comment_count": 50,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kerem_Bulut.jpg/500px-Kerem_Bulut.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56811,7 +57828,7 @@
     {
       "id": "onuachu",
       "name": "Onuachu",
-      "comment_count": 37,
+      "comment_count": 38,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/7/71/Paul_Onuachu_2025_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
@@ -56823,13 +57840,13 @@
     {
       "id": "osimhen",
       "name": "Osimhen",
-      "comment_count": 77,
+      "comment_count": 78,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "oguz-aydin",
       "name": "Oğuz Aydın",
-      "comment_count": 10,
+      "comment_count": 13,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG/500px-O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56841,7 +57858,7 @@
     {
       "id": "semedo",
       "name": "Semedo",
-      "comment_count": 10,
+      "comment_count": 11,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg/500px-Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56853,7 +57870,7 @@
     {
       "id": "skriniar",
       "name": "Skriniar",
-      "comment_count": 29,
+      "comment_count": 30,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -56871,19 +57888,19 @@
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 59,
+      "comment_count": 60,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 70,
+      "comment_count": 71,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "yunus-akgun",
       "name": "Yunus Akgün",
-      "comment_count": 5,
+      "comment_count": 7,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg/500px-Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
@@ -60792,6 +61809,24 @@
           "referee_call": "hatali",
           "summary": "…dakika: Skriniar’ın, Batrakov’un ayağına bastığı pozisyonda net bir sarı kart görmesi gerekirdi, hakem bu kartı es geçti.10.",
           "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/tutarli-duduklerle-basarili-yonetim-2642411",
+          "expert": true
+        }
+      ]
+    },
+    {
+      "id": "sl-2026-13-fenerbahce-erzurumspor-x-penalty-49087",
+      "match_id": "sl-2026-13-fenerbahce-erzurumspor",
+      "minute": null,
+      "kind": "penalty",
+      "kind_label": "Penaltı pozisyonu",
+      "opinions": [
+        {
+          "statement_id": 49087,
+          "commentator": "deniz-coban",
+          "verdict": "DEĞİL",
+          "referee_call": "dogru",
+          "summary": "Fenerbahçeli oyuncular penaltı beklese de hakemin devam kararı doğruydu.",
+          "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
           "expert": true
         }
       ]
