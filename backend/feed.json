@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:20:49.866325+00:00",
+  "generated_at": "2026-12-01T21:16:56.747441+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -146,6 +146,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "sinan-vardar",
+      "name": "Sinan Vardar",
+      "role": "Beşiktaş muhabiri / yorumcu",
+      "primarySource": "Beşiktaş kaynak taraması",
+      "avatar": "SV",
+      "focusTeams": [
+        "Beşiktaş"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "emre-bol",
       "name": "Emre Bol",
       "role": "Futbol yorumcusu / muhabir",
@@ -164,17 +175,6 @@
       "avatar": "GG",
       "focusTeams": [
         "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "sinan-vardar",
-      "name": "Sinan Vardar",
-      "role": "Beşiktaş muhabiri / yorumcu",
-      "primarySource": "Beşiktaş kaynak taraması",
-      "avatar": "SV",
-      "focusTeams": [
-        "Beşiktaş"
       ],
       "photoURL": null
     },
@@ -202,22 +202,22 @@
       "photoURL": null
     },
     {
-      "id": "iskender-gunen",
-      "name": "İskender Günen",
+      "id": "serkan-korkmaz",
+      "name": "Serkan Korkmaz",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "İG",
+      "avatar": "SK",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "serkan-korkmaz",
-      "name": "Serkan Korkmaz",
+      "id": "iskender-gunen",
+      "name": "İskender Günen",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SK",
+      "avatar": "İG",
       "focusTeams": [
         "Genel"
       ],
@@ -280,17 +280,6 @@
       "photoURL": null
     },
     {
-      "id": "hatice-yucel",
-      "name": "Hatice Yücel",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "engin-saydam",
       "name": "Engin Saydam",
       "role": "Futbol yorumcusu / muhabir",
@@ -302,26 +291,15 @@
       "photoURL": null
     },
     {
-      "id": "omer-gursoy",
-      "name": "Ömer Gürsoy",
+      "id": "hatice-yucel",
+      "name": "Hatice Yücel",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖG",
+      "avatar": "HY",
       "focusTeams": [
         "Genel"
       ],
-      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
-    },
-    {
-      "id": "abdullah-ercan",
-      "name": "Abdullah Ercan",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "AE",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "photoURL": null
     },
     {
       "id": "alen-markaryan",
@@ -347,15 +325,26 @@
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "songul-soysal",
-      "name": "Songül Soysal",
+      "id": "omer-gursoy",
+      "name": "Ömer Gürsoy",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SS",
+      "avatar": "ÖG",
       "focusTeams": [
         "Genel"
       ],
-      "photoURL": null
+      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
+      "id": "abdullah-ercan",
+      "name": "Abdullah Ercan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "AE",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "aksal-yavuz",
@@ -365,17 +354,6 @@
       "avatar": "AY",
       "focusTeams": [
         "Trabzonspor"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "arda-erol",
-      "name": "Arda Erol",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "AE",
-      "focusTeams": [
-        "Genel"
       ],
       "photoURL": null
     },
@@ -391,11 +369,33 @@
       "photoURL": null
     },
     {
+      "id": "songul-soysal",
+      "name": "Songül Soysal",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "SS",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "ulas-ozdemir",
       "name": "Ulaş Özdemir",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "UÖ",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "arda-erol",
+      "name": "Arda Erol",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "AE",
       "focusTeams": [
         "Genel"
       ],
@@ -425,22 +425,22 @@
       "photoURL": null
     },
     {
-      "id": "ufuk-ozcan",
-      "name": "Ufuk Özcan",
+      "id": "onur-ozkan",
+      "name": "Onur Özkan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "UÖ",
+      "avatar": "OÖ",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "onur-ozkan",
-      "name": "Onur Özkan",
+      "id": "ufuk-ozcan",
+      "name": "Ufuk Özcan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "OÖ",
+      "avatar": "UÖ",
       "focusTeams": [
         "Genel"
       ],
@@ -51820,65 +51820,6 @@
       "inherited_team": "Galatasaray"
     },
     {
-      "id": 49621,
-      "commentator": "levent-tuzemen",
-      "date": "2026-12-01T00:09:59+03:00",
-      "team": "Galatasaray",
-      "players": [
-        "Torreira"
-      ],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Ancak ardından G.Saray farkı yaratacak pozisyonlar bulmasına rağmen Barış ve Torreira'nın golü ben atayım diyerek egoist davranmaları pozisyonların boşa gitmesine neden oldu.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
-      "image_url": null,
-      "confidence": 100,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "levent-tuzemen",
-        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
-        "published_at": "2026-12-01T00:09:59+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 49622,
-      "commentator": "levent-tuzemen",
-      "date": "2026-12-01T00:09:59+03:00",
-      "team": "Galatasaray",
-      "players": [
-        "Vlahovic"
-      ],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "positive",
-      "strength": 7,
-      "summary": "Lemina'nın şımarıklığı sonrası kaptırdığı topu Orkun mükemmel havalandırdı Vlahovic de sağ ayağı ile kaleci Uğurcan'ı çaresiz bırakan bir vuruş yaptı.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
-      "image_url": null,
-      "confidence": 100,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "levent-tuzemen",
-        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
-        "published_at": "2026-12-01T00:09:59+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Galatasaray"
-    },
-    {
       "id": 49655,
       "commentator": "bulent-timurlenk",
       "date": "2026-12-01T02:07:16+03:00",
@@ -51903,7 +51844,7 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/01/buruk-istedigini-aldi",
-        "published_at": "2026-12-01T02:07:16+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -51933,7 +51874,7 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/01/buruk-istedigini-aldi",
-        "published_at": "2026-12-01T02:07:16+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -51960,7 +51901,7 @@
         "method": "columnist_byline",
         "speaker_id": "fatih-dogan",
         "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/01/kartal-firsat-tepti",
-        "published_at": "2026-12-01T01:44:39+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -51990,7 +51931,7 @@
         "method": "columnist_byline",
         "speaker_id": "fatih-dogan",
         "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/01/kartal-firsat-tepti",
-        "published_at": "2026-12-01T01:44:39+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -52019,7 +51960,7 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/01/vincenzo-italianonun-ndidi-bombasi",
-        "published_at": "2026-12-01T01:30:45+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -52048,67 +51989,9 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/01/vincenzo-italianonun-ndidi-bombasi",
-        "published_at": "2026-12-01T01:30:45+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
-    },
-    {
-      "id": 50035,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-01T00:25:25+03:00",
-      "team": null,
-      "players": [
-        "Vlahovic"
-      ],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Savunma arkasına yaptığı koşularda topla buluşan Vlahovic biraz dikkatli olsa erken goller bulacaktı.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-13-besiktas-galatasaray",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
-        "published_at": "2026-12-01T00:25:25+03:00"
-      },
-      "image_kind": "verified_portrait"
-    },
-    {
-      "id": 50041,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-01T00:25:25+03:00",
-      "team": "Beşiktaş",
-      "players": [
-        "Vlahovic"
-      ],
-      "topic": "Hakem / VAR",
-      "type": "referee",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "28'de Vlahovic-Abdülkerim mücadelesinde Beşiktaş penaltı bekledi.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-13-besiktas-galatasaray",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
-        "published_at": "2026-12-01T00:25:25+03:00"
-      },
-      "image_kind": "verified_portrait"
     },
     {
       "id": 50075,
@@ -52135,7 +52018,7 @@
         "method": "columnist_byline",
         "speaker_id": "omer-urundul",
         "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/01/sampiyonlugu-zora-soktu",
-        "published_at": "2026-12-01T02:07:46+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -52162,7 +52045,7 @@
         "method": "columnist_byline",
         "speaker_id": "omer-urundul",
         "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/01/sampiyonlugu-zora-soktu",
-        "published_at": "2026-12-01T02:07:46+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
@@ -52192,21 +52075,569 @@
         "method": "columnist_byline",
         "speaker_id": "sinan-vardar",
         "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/01/firsat-kacti",
-        "published_at": "2026-12-01T00:32:38+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 50189,
-      "commentator": "sinan-vardar",
-      "date": "2026-12-01T00:32:38+03:00",
+      "id": 50303,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-01T06:40:49+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Okan Buruk, artık ceza almamalı… Çünkü Okan hocanın yokluğunda G.Saraylı oyuncular kenardan yeterli uyarıları alamıyorlar.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/01/ugurcana-borclu",
+        "published_at": "2026-12-01T06:40:49+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50305,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Osimhen'in sürpriz yokluğunda Aston Villa'yı yenen kadroyu sürmek kağıt üzerinde çok doğruydu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/01/ugurcana-borclu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/01/ugurcana-borclu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 50307,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ndidi'nin hediyesi sonrası Barış'ın takipçiliği ile attığı gol akıl doluydu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/01/ugurcana-borclu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/01/ugurcana-borclu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 50374,
+      "commentator": "cem-dizdar",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Orkun Kökçü"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ardından karşı karşıya pozisyonda topu Uğurcan’a “nişanladı.” Nihayet Vlahoviç golünde baskıyla kazandığı topu asist yapan Orkun Kökçü’ye kazandıran yine oydu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/ulke-vasatini-asamadi-2646484",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/ulke-vasatini-asamadi-2646484",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 50376,
+      "commentator": "cem-dizdar",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ardından bir ofsayta takılan, iki karşı karşıya pozisyon buldu Beşiktaş.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/ulke-vasatini-asamadi-2646484",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/ulke-vasatini-asamadi-2646484",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50414,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Osimhen gibi yıldızından yoksun oynayan Galatasaray, erken hamleler yaptı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/firsat-kacti-2646487",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/firsat-kacti-2646487",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50415,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Batrakov",
+        "Torreira"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Lemina, Batrakov, Torreira üçlüsüne, Yunus, Eren hatta Barış yakın oynadı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/firsat-kacti-2646487",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/firsat-kacti-2646487",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50443,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Barış Alper",
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Sahada bariz bireysel hatalar vardı; Ndidi geri pasıyla Barış Alper’e asist yaptı, Lemina ise ayağında topla oyalanınca oyuna denge geldi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/tempo-yuksek-hata-coktu-2646486",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/tempo-yuksek-hata-coktu-2646486",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 50445,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Her hücresinden kalite akan Orkun, Ndidi’nin hatalı geri pasıyla yenen golü telafi etmek için adeta kendini paraladı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/tempo-yuksek-hata-coktu-2646486",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/tempo-yuksek-hata-coktu-2646486",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 50478,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Cerny"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "ITALIANO Cerny ve Olaitan'ı kenarda oturtunca Galatasaray'ın ekmeğine yağ sürerek maça başladı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/01/italiano-harakiri-yapti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/01/italiano-harakiri-yapti",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50482,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic",
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Ardından Allah'tan Lemina tıpkı Ndidi gibi kendine çok güvenip inanılmaz acemice bir hata yapınca Vlahovic, Orkun'un iyi ortasında mükemmel bir santrfor golü attı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/01/italiano-harakiri-yapti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/01/italiano-harakiri-yapti",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50654,
+      "commentator": "iskender-gunen",
+      "date": "2026-12-01T06:40:49+03:00",
+      "team": null,
+      "players": [
+        "Muçi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Topa daha fazla sahip olmalarına rağmen devrenin uzun bölümünde sağ kanatta Pina, Salah, Muçi hattına sıkışan hücumlarla sınırlı bir üretkenlik sergiledi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/01/pina-savunmada-one-cikan-isimdi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "iskender-gunen",
+        "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/01/pina-savunmada-one-cikan-isimdi",
+        "published_at": "2026-12-01T06:40:49+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50655,
+      "commentator": "iskender-gunen",
+      "date": "2026-12-01T06:40:49+03:00",
+      "team": "Göztepe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Orta sahada Fabinho-Ozan ikilisiyle kurulan pas bağlantısı, Göztepe'nin Rhaldney, Miroshi ve Anjorin ile sergilediği fiziksel baskı karşısında zaman zaman yumuşak kaldı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/01/pina-savunmada-one-cikan-isimdi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "iskender-gunen",
+        "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/01/pina-savunmada-one-cikan-isimdi",
+        "published_at": "2026-12-01T06:40:49+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50728,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Batrakov"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Batrakov'un Salih'e kontrolsüz hareketine sarı vermeliydi vermedi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 50729,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "31'de Beşiktaş'ın beraberlik golü öncesi Orkun-Lemina mücadelesinde faul yok, gol temiz.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/01/cakirin-cok-calismasi-lazim",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 50797,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Önde baskı yaparak kendi oyun anlayışını sahaya yansıtan Fırtına, iki net gol pozisyonu yakaladı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/01/birlikte-durmak",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/01/birlikte-durmak",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50800,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Trabzonspor",
+      "players": [
+        "Muçi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İkinci devreye daha iyi başlayan bordo-mavililer, ligimizin en yetenekli oyuncularından biri olan Muçi'nin kritik anlarda sahneye çıkmasıyla aradığı golü buldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/01/birlikte-durmak",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/01/birlikte-durmak",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50833,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Barış Alper",
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Barış Alper'in gol vuruşundaki rahatlığı şaşırtıcı olsa da Orkun'un tarifsiz pasındaki Vlahovic'in bitirişi enfesti.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/01/buruk-italyan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/01/buruk-italyan",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50836,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-01T06:50:17+03:00",
       "team": null,
       "players": [],
       "topic": "Hakem / VAR",
       "type": "referee",
       "sentiment": "neutral",
       "strength": 8,
-      "summary": "Salih'in sarı kart görmesi işleri biraz bozdu.",
+      "summary": "Hakem Oğuzhan Çakır hemen hemen her temasta faul düdüğünü çalsa da tansiyon hep yüksekti.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/01/buruk-italyan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/01/buruk-italyan",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50878,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-01T06:40:49+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Maçın başında ilk 11'i gördüğümde \"Olaitan niye yedek\" diye düşünmüştüm.",
       "source": "A Spor",
       "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/01/firsat-kacti",
       "image_url": null,
@@ -52219,66 +52650,897 @@
         "method": "columnist_byline",
         "speaker_id": "sinan-vardar",
         "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/01/firsat-kacti",
-        "published_at": "2026-12-01T00:32:38+03:00"
+        "published_at": "2026-12-01T06:40:49+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 50269,
+      "id": 50881,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Ndidi"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ndidi'nin çıkıp Olaitan'ın girmesi bence en ideal senaryo.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/01/firsat-kacti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/01/firsat-kacti",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50914,
+      "commentator": "turgay-demir",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Torreira-Lemina orta sahada pek dinlenme şansı bulamadılar, sol önde görev verilen Eren ve sağ kanattaki Yunus etkisiz kaldılar.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/01/aslan-kayboldu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/01/aslan-kayboldu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50917,
+      "commentator": "turgay-demir",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic",
+        "Trossard"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Buna karşılık Poku son derece silik görünürken Vlahovic, Orkun ve Trossard tabelayı eşitlemek için büyük gayret gösterdiler.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/01/aslan-kayboldu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/01/aslan-kayboldu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50967,
       "commentator": "zeki-uzundurukan",
-      "date": "2026-11-30T23:29:29+03:00",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic",
+        "Orkun Kökçü"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Orkun Kökçü'nün servis ettiği topa fizik kurallarına aykırı bir vuruş yapan Vlahovic, Beşiktaş'a beraberlik golünü getirdi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/derbinin-kazanani-trabzonspor-oldu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/derbinin-kazanani-trabzonspor-oldu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50969,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Barış Alper",
+        "Ndidi"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "negative",
+      "strength": 6,
+      "summary": "Ndidi'nin hatalı geri pasında araya giren Barış Alper Yılmaz, Tüpraş Stadı'nda Galatasaray'ı öne geçirdi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/derbinin-kazanani-trabzonspor-oldu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/derbinin-kazanani-trabzonspor-oldu",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50970,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Üstelik de Franculino Dju, Folcarelli ve Aral Şimşir gibi üç as oyuncusundan yoksun çıktığı maçları tek tek kazanmasını bildi Reis.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 50972,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir satranç maçı oynuyor adeta Garri Kasparov gibi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51001,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-01T07:00:00+03:00",
+      "team": null,
+      "players": [
+        "Trossard",
+        "Cerny",
+        "Ndidi"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ülkenin tamamı bu maçı seyrediyor şu an...Ülke dışından seyredenleri de iletirsiniz ilgili arkadaşa Poku ve Ndidi ilk 11'de Cerny ve Olaitan kulübede, öyle başladık maça...İlk 10 dakikada Trossard'ın, sahanın kosinüsünü, tanjantını hesaplayıp attığı toplar var...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/beceri-panik-ve-biraz-yorgunluk/haber-1718730",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/beceri-panik-ve-biraz-yorgunluk/haber-1718730",
+        "published_at": "2026-12-01T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 51002,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-01T07:00:00+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Barış Alper",
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Mükemmel ayak içi ama finali yapamadık...G.Saray orta sahasının yapamadığını Ndidi yaptı Barış Alper'e al da at diye bir geri pası verdi Barış da attı...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/beceri-panik-ve-biraz-yorgunluk/haber-1718730",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/beceri-panik-ve-biraz-yorgunluk/haber-1718730",
+        "published_at": "2026-12-01T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 51052,
+      "commentator": "burak-ozdemir",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "HAKEM SKORA ETKİ ETTİSamsunspor maçının sonunda Ali Şansalan'ın Okan Buruk'u atmasının ardından dün de Oğuzhan Çakır farklı arayışlara girdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/burak-ozdemir/galatasaraya-denk-guc-yok-2646460",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "burak-ozdemir",
+        "url": "https://www.fanatik.com.tr/yazarlar/burak-ozdemir/galatasaraya-denk-guc-yok-2646460",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 51054,
+      "commentator": "burak-ozdemir",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Nhaga'nın Salih'ten topu kazanıp 3'e 1 pozisyon yakaladığında çalan faul düdüğü, sarı kartı olan Orkun'un rakibinin bileğine basmasına çıkmayan kart gibi pozisyonlarla hakem skora etki etmeyi başardı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/burak-ozdemir/galatasaraya-denk-guc-yok-2646460",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "burak-ozdemir",
+        "url": "https://www.fanatik.com.tr/yazarlar/burak-ozdemir/galatasaraya-denk-guc-yok-2646460",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 51068,
+      "commentator": "deniz-coban",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "20. Dakika: Abdülkerim'in müdahalesinde Vlahovic penaltı bekledi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/oguzhan-cakir-sansli-gunundeydi-2646482",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/oguzhan-cakir-sansli-gunundeydi-2646482",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51070,
+      "commentator": "deniz-coban",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Oyuncunun ikinci bir hamle şansı da yoktu ve kendini kolay yere bıraktığı kanısındayım; hakemin devam demesi doğruydu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/oguzhan-cakir-sansli-gunundeydi-2646482",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/oguzhan-cakir-sansli-gunundeydi-2646482",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51101,
+      "commentator": "engin-saydam",
+      "date": "2026-12-01T12:23:26+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "negative",
+      "strength": 6,
+      "summary": "Galatasaray ilk yarı fena olmasa da ikinci yarı yenilmeyi hak etti desek yanlış olmaz.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/sezonun-kirilmasi-2646538",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "engin-saydam",
+        "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/sezonun-kirilmasi-2646538",
+        "published_at": "2026-12-01T12:23:26+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51103,
+      "commentator": "engin-saydam",
+      "date": "2026-12-01T12:23:26+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Beşiktaş için büyük fırsat kaçtı, tabi ki yarış devam ediyor ama dünün etkisini hem Beşiktaş hem de Galatasaray üzerinde göreceğiz o kesin.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/sezonun-kirilmasi-2646538",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "engin-saydam",
+        "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/sezonun-kirilmasi-2646538",
+        "published_at": "2026-12-01T12:23:26+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51144,
+      "commentator": "hamit-turhan",
+      "date": "2026-12-01T16:40:23+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Osimhen'e karşı yapılan açık ırkçılık, Galatasaray camiasını terör örgütüyle iltisaklı göstermek gibi sporun ruhuna aykırı ne kadar tema varsa sergilemekten kaçınmadılar.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/altin-eldiven-ugurcan-2646580",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hamit-turhan",
+        "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/altin-eldiven-ugurcan-2646580",
+        "published_at": "2026-12-01T16:40:23+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51147,
+      "commentator": "hamit-turhan",
+      "date": "2026-12-01T16:40:23+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ancak bütün bu açık destek Beşiktaş taraftarlarını etkilememiş, kalplerindeki kini ve nefreti soğurtmamış olmalı ki, ırkçılık gibi bir insanlık suçunu işlemekte beis görmüyorlar.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/altin-eldiven-ugurcan-2646580",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hamit-turhan",
+        "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/altin-eldiven-ugurcan-2646580",
+        "published_at": "2026-12-01T16:40:23+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51248,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-01T06:59:00+03:00",
       "team": "Trabzonspor",
       "players": [],
       "topic": "Genel yorum",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "Thomas Reis, Trabzonspor'un başında tarih yazmaya devam ediyor.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
-      "image_url": null,
-      "confidence": 98,
+      "summary": "Trabzonspor zamanla topu daha rahat dolaştırdı, fırsatlar buldu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/tek-golun-agirligi-2646475",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": "sl-2026-13-goztepe-trabzonspor",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
-        "published_at": "2026-11-30T23:29:29+03:00"
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/tek-golun-agirligi-2646475",
+        "published_at": "2026-12-01T06:59:00+03:00"
       },
-      "image_kind": null
+      "image_kind": "verified_portrait"
     },
     {
-      "id": 50271,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-11-30T23:29:29+03:00",
-      "team": "Göztepe",
-      "players": [],
-      "topic": "Maç yorumu",
+      "id": 51251,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Muçi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İkinci yarının hemen başında salah pası verdi, Muçi de o golü attı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/tek-golun-agirligi-2646475",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/tek-golun-agirligi-2646475",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 51353,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic",
+        "Trossard"
+      ],
+      "topic": "Genel yorum",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "Son haftalarda çıkışa geçen Göztepe'yi deplasmanda yenmek kolay iş değil!",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
+      "summary": "Beşiktaş’ın iki kozu Trossard ve Vlahovic markaj altında da olsa rakip savunmayı tehdit ettiler.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/ndidi-ve-lemina-damga-vurdu-2646485",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/ndidi-ve-lemina-damga-vurdu-2646485",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51354,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-01T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Batrakov",
+        "Singo"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Galatasaray tehlikeli ataklarını Yunus, Batrakov ve Singo ile geliştirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/ndidi-ve-lemina-damga-vurdu-2646485",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/ndidi-ve-lemina-damga-vurdu-2646485",
+        "published_at": "2026-12-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51440,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-01T06:50:17+03:00",
+      "team": null,
+      "players": [
+        "Barış Alper",
+        "Ndidi"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "negative",
+      "strength": 6,
+      "summary": "Fakat Ndidi çok büyük bir hata yaparak topu Barış Alper Yılmaz'ın önüne adeta 'Al da at' dercesine bıraktı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/01/firsat-kacti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/01/firsat-kacti",
+        "published_at": "2026-12-01T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51450,
+      "commentator": "aksal-yavuz",
+      "date": "2026-12-01T07:00:56+03:00",
+      "team": "Trabzonspor",
+      "players": [
+        "Muçi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Zaten Salah, Trabzonspor’a geldikten sonra Muçi’nin performansı dolar ve euro gibi sürekli tırmanışta!",
+      "source": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/muci-ile-salah-hatti-7711368",
+      "image_url": null,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": "sl-2026-13-goztepe-trabzonspor",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/01/macin-her-saniyesini-yasayan-bir-hoca",
-        "published_at": "2026-11-30T23:29:29+03:00"
+        "speaker_id": "aksal-yavuz",
+        "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/muci-ile-salah-hatti-7711368",
+        "published_at": "2026-12-01T07:00:56+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 50919,
+      "id": 51452,
+      "commentator": "aksal-yavuz",
+      "date": "2026-12-01T07:00:56+03:00",
+      "team": "Göztepe",
+      "players": [
+        "Muçi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Mısırlı yıldız her maçta olduğu, yaptığı gibi topu ayağına aldı, çevre kontrolünü kusursuz yaptıktan sonra gözleri radar misali Muçi’yi aradı ve Salah’tan emanet aldığı topu hiç bekletmeden Göztepe ağlarına yolladı Arnavut oyuncu.",
+      "source": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/muci-ile-salah-hatti-7711368",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "aksal-yavuz",
+        "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/muci-ile-salah-hatti-7711368",
+        "published_at": "2026-12-01T07:00:56+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51520,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "O yüzden Beşiktaş armalı formalar İsrail'e direnişin sembolü olur.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/uyanmak-6564919",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/uyanmak-6564919",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51535,
+      "commentator": "onur-ozkan",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [
+        "Ndidi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Önce Ndidi, Barış'a harika bir asist yaptı!",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/onur-ozkan/2026/12/01/oyun-da-skor-da-dengede",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "onur-ozkan",
+        "url": "https://www.takvim.com.tr/yazarlar/onur-ozkan/2026/12/01/oyun-da-skor-da-dengede",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51536,
+      "commentator": "onur-ozkan",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Sonra da Lemina, Vlahovic'in golünü hazırladı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/onur-ozkan/2026/12/01/oyun-da-skor-da-dengede",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "onur-ozkan",
+        "url": "https://www.takvim.com.tr/yazarlar/onur-ozkan/2026/12/01/oyun-da-skor-da-dengede",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51567,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [
+        "Cerny",
+        "Ndidi"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Cerny varken Poku ile, Olaitan varken Ndidi ile oynamaksa gerçekten çok anlamsızdı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/01/buruk-italyan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/01/buruk-italyan",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51570,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Hakem Çakır hemen hemen her temasta faul düdüğüne davranmasına karşın tansiyon hep yüksekti.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/01/buruk-italyan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-besiktas-galatasaray",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/01/buruk-italyan",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51593,
+      "commentator": "ulas-ozdemir",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Trabzonsporlu oyuncular ikili mücadelelerde ayakta kalmakta zorlandı ve topla rakip eksiltirken alıştığımız çabukluğu gösteremedi.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/01/yorgunluga-ragmen",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ulas-ozdemir",
+        "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/01/yorgunluga-ragmen",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51594,
+      "commentator": "ulas-ozdemir",
+      "date": "2026-12-01T06:58:04+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Hakem Cihan Aydın da Göztepe'nin sertliğine göz yumunca bordo-mavililer epey hırpalandı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/01/yorgunluga-ragmen",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-13-goztepe-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ulas-ozdemir",
+        "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/01/yorgunluga-ragmen",
+        "published_at": "2026-12-01T06:58:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 51630,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -52308,7 +53570,7 @@
       "image_kind": null
     },
     {
-      "id": 50921,
+      "id": 51632,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -52338,7 +53600,7 @@
       "image_kind": null
     },
     {
-      "id": 50922,
+      "id": 51633,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -58210,19 +59472,19 @@
     {
       "id": "baris-alper",
       "name": "Barış Alper",
-      "comment_count": 38,
+      "comment_count": 43,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_20251019.jpg/500px-Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_20251019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "batrakov",
       "name": "Batrakov",
-      "comment_count": 68,
+      "comment_count": 71,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Aleksey_Batrakov.jpg/500px-Aleksey_Batrakov.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "cerny",
       "name": "Cerny",
-      "comment_count": 32
+      "comment_count": 35
     },
     {
       "id": "gabriel-sara",
@@ -58274,13 +59536,13 @@
     {
       "id": "muci",
       "name": "Muçi",
-      "comment_count": 28,
+      "comment_count": 33,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ernest_Mu%C3%A7i_with_Be%C5%9Fikta%C5%9F.jpg/500px-Ernest_Mu%C3%A7i_with_Be%C5%9Fikta%C5%9F.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "ndidi",
       "name": "Ndidi",
-      "comment_count": 19,
+      "comment_count": 30,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ndidi_20170114.jpg/500px-Ndidi_20170114.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -58292,13 +59554,13 @@
     {
       "id": "orkun-kokcu",
       "name": "Orkun Kökçü",
-      "comment_count": 8,
+      "comment_count": 10,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_%282%29_-_cropped_version.jpg/500px-Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_%282%29_-_cropped_version.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "osimhen",
       "name": "Osimhen",
-      "comment_count": 78,
+      "comment_count": 81,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -58322,7 +59584,7 @@
     {
       "id": "singo",
       "name": "Singo",
-      "comment_count": 5,
+      "comment_count": 6,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Galatasaaray_5_Stars.png/500px-Galatasaaray_5_Stars.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -58340,19 +59602,19 @@
     {
       "id": "torreira",
       "name": "Torreira",
-      "comment_count": 26,
+      "comment_count": 27,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lucas_Torreira_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 62,
+      "comment_count": 65,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 77,
+      "comment_count": 81,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
