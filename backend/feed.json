@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:52:29.745483+00:00",
+  "generated_at": "2026-12-03T18:51:59.288468+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -269,6 +269,17 @@
       "photoURL": null
     },
     {
+      "id": "hatice-yucel",
+      "name": "Hatice Yücel",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "HY",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "serkan-yetismisoglu",
       "name": "Serkan Yetişmişoğlu",
       "role": "Futbol yorumcusu / muhabir",
@@ -297,17 +308,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "ES",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "hatice-yucel",
-      "name": "Hatice Yücel",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
       "focusTeams": [
         "Genel"
       ],
@@ -524,6 +524,17 @@
       "photoURL": null
     },
     {
+      "id": "ekrem-kiziltas",
+      "name": "Ekrem Kızıltaş",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "EK",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "mesut-aydin-kale",
       "name": "Mesut Aydın Kale",
       "role": "Futbol yorumcusu / muhabir",
@@ -562,17 +573,6 @@
       "role": "Yorumcu",
       "primarySource": "VOLE",
       "avatar": "AE",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "ekrem-kiziltas",
-      "name": "Ekrem Kızıltaş",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EK",
       "focusTeams": [
         "Genel"
       ],
@@ -53845,7 +53845,115 @@
       "image_kind": null
     },
     {
-      "id": 52910,
+      "id": 53687,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-03T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Sabun köpüğünden esinlenerek yapılan, 'Su Küpü (Water Cube) adıyla bilinen ve efsane isim Michael Phelps'in tarih yazdığı su sporları merkezi Pekin, 2008 Olimpiyat Oyunları'ndan tam 18 yıl sonra yüzmede 2026 Dünya Şampiyonası'na (25m/Kısa Kulvar) ev sahipliği yapıyor...",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/emre-sakcidan-dunya-finali-2646747",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/emre-sakcidan-dunya-finali-2646747",
+        "published_at": "2026-12-03T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 53688,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-03T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Şampiyonanın 2. gününde Emre Sakçı, 100m kurbağalamada havuza girdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/emre-sakcidan-dunya-finali-2646747",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/emre-sakcidan-dunya-finali-2646747",
+        "published_at": "2026-12-03T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 54018,
+      "commentator": "ekrem-kiziltas",
+      "date": "2026-12-03T06:57:12+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İmamoğlu, 1988'de girdiği ÖSS'den 143,954 puan alarak, ÖYS'ye katılır ve matematik ağırlıklı 389 puan aldığı için Türkiye'de herhangi bir yükseköğretim programına yerleşemez.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/03/kestirmeden-gitmek",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ekrem-kiziltas",
+        "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/03/kestirmeden-gitmek",
+        "published_at": "2026-12-03T06:57:12+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 54019,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-03T06:57:12+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Adının önüne yıldız eklenen Yeşilçam oyuncuları ve sanatçı kimliği taşıyan ünlü şarkıcıların yüzünden nur akıyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/sistemin-kalbi-6566439",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/sistemin-kalbi-6566439",
+        "published_at": "2026-12-03T06:57:12+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 54123,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -53875,7 +53983,7 @@
       "image_kind": null
     },
     {
-      "id": 52912,
+      "id": 54125,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -53905,7 +54013,7 @@
       "image_kind": null
     },
     {
-      "id": 52913,
+      "id": 54126,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
