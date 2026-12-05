@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:11:15.839237+00:00",
+  "generated_at": "2026-12-05T01:52:46.158498+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -101,17 +101,6 @@
       "photoURL": null
     },
     {
-      "id": "omer-urundul",
-      "name": "Ömer Üründül",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖÜ",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "levent-tuzemen",
       "name": "Levent Tüzemen",
       "role": "Futbol yorumcusu",
@@ -119,6 +108,17 @@
       "avatar": "LT",
       "focusTeams": [
         "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "omer-urundul",
+      "name": "Ömer Üründül",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖÜ",
+      "focusTeams": [
+        "Genel"
       ],
       "photoURL": null
     },
@@ -54252,7 +54252,228 @@
       "image_kind": null
     },
     {
-      "id": 56369,
+      "id": 55118,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-04T23:43:23+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ahmed Kutucu'nun yol açtığı penaltıyı yine Barış etkili vuruşla gole çevirdi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/05/kabustan-cikardi",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/05/kabustan-cikardi",
+        "published_at": "2026-12-04T23:43:23+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 55122,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-04T23:43:23+03:00",
+      "team": "Rizespor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Aston Villa maçında takım savunmasını mükemmel sergileyen, İngilizlere pozisyon vermeyen G.Saraylı oyuncuların Rizespor'a neden bu kadar pozisyon verdiklerinin analizi yapılmalı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/05/kabustan-cikardi",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/05/kabustan-cikardi",
+        "published_at": "2026-12-04T23:43:23+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 55154,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-05T01:09:17+03:00",
+      "team": "Göztepe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Göztepe ile birlikte deplasmanda en fazla kazanan takım ünvanı ve son 3 maçını kazanmış olmanın moraliyle geldikleri İstanbul'da ev sahibinin erken gelen golüyle geriye düştüler.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/05/bardagin-dolu-tarafi-mi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/05/bardagin-dolu-tarafi-mi",
+        "published_at": "2026-12-05T01:09:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 55155,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-05T01:09:17+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "İştahlı bir 20 dakikanın ardından gelen penaltı golüyle-ki böyle pozisyonlar şans da gerektirir- Galatasaray maçı kopardı havası getirmiş olabilir.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/05/bardagin-dolu-tarafi-mi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/05/bardagin-dolu-tarafi-mi",
+        "published_at": "2026-12-05T01:09:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 55528,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-04T23:55:15+03:00",
+      "team": "Rizespor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kanat bekleri ve iki stoper arasında büyük boşluklar bırakınca Rizespor net pozisyonlar yakaladı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/05/acemi-bir-hakem-izledik",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/05/acemi-bir-hakem-izledik",
+        "published_at": "2026-12-04T23:55:15+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 55534,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-04T23:55:15+03:00",
+      "team": "Rizespor",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Rizespor'un penaltı beklediği pozisyonlarda 8'de Sanchez'in kolu kapalı, 16'da Abdülkerim'in kendi oynadığı top eline geliyor devam kararları doğru.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/05/acemi-bir-hakem-izledik",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/05/acemi-bir-hakem-izledik",
+        "published_at": "2026-12-04T23:55:15+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 55754,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-04T23:42:24+03:00",
+      "team": null,
+      "players": [
+        "Barış Alper"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Demek ki neymiş; Barış Alper Yılmaz, patlayıcı gücünü ve tahrip gücü yüksek futbolunu kanatta sergiliyormuş.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/05/don-artik-osimhen",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/05/don-artik-osimhen",
+        "published_at": "2026-12-04T23:42:24+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 55758,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-04T23:42:24+03:00",
+      "team": null,
+      "players": [
+        "Barış Alper",
+        "Yunus Akgün"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Kanatlar böyle çalışmalı işte… Sağ kanatta topla buluşan Yunus Akgün, ceza sahası içindeki Barış Alper Yılmaz'a uzun menzilli harika bir asist yaptı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/05/don-artik-osimhen",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-galatasaray-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/05/don-artik-osimhen",
+        "published_at": "2026-12-04T23:42:24+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 56389,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -54282,7 +54503,7 @@
       "image_kind": null
     },
     {
-      "id": 56371,
+      "id": 56391,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -54312,7 +54533,7 @@
       "image_kind": null
     },
     {
-      "id": 56372,
+      "id": 56392,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -60184,7 +60405,7 @@
     {
       "id": "baris-alper",
       "name": "Barış Alper",
-      "comment_count": 43,
+      "comment_count": 45,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_20251019.jpg/500px-Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_20251019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -60332,7 +60553,7 @@
     {
       "id": "yunus-akgun",
       "name": "Yunus Akgün",
-      "comment_count": 7,
+      "comment_count": 8,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg/500px-Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
