@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T01:44:24.201664+00:00",
+  "generated_at": "2026-12-06T10:28:44.824046+00:00",
   "tracked_commentators": 237,
   "totals": {
     "sources": 87,
     "successful": 83,
-    "candidates": 1807
+    "candidates": 1786
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "commentator": "ahmet-cakar",
       "source": "A Spor",
-      "candidates": 24,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -50,7 +50,7 @@
     {
       "commentator": "orhan-yildirim",
       "source": "Fanatik",
-      "candidates": 42,
+      "candidates": 41,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -130,7 +130,7 @@
     {
       "commentator": "ersin-ramoglu",
       "source": "A Spor",
-      "candidates": 32,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -314,7 +314,7 @@
     {
       "commentator": "mehmet-caner-kolagasigil",
       "source": "Fanatik",
-      "candidates": 22,
+      "candidates": 30,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -322,7 +322,7 @@
     {
       "commentator": "mesut-aydin-kale",
       "source": "Fanatik",
-      "candidates": 0,
+      "candidates": 8,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -394,7 +394,7 @@
     {
       "commentator": "ersin-ramoglu",
       "source": "Fotomaç",
-      "candidates": 32,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -418,7 +418,7 @@
     {
       "commentator": "mustafa-culcu",
       "source": "Fotomaç",
-      "candidates": 47,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -498,7 +498,7 @@
     {
       "commentator": "abdullah-ercan",
       "source": "Takvim",
-      "candidates": 44,
+      "candidates": 46,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -506,7 +506,7 @@
     {
       "commentator": "ekrem-kiziltas",
       "source": "Takvim",
-      "candidates": 2,
+      "candidates": 1,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -530,7 +530,7 @@
     {
       "commentator": "lutfi-albayrak",
       "source": "Takvim",
-      "candidates": 1,
+      "candidates": 7,
       "ok": true,
       "error": null,
       "kind": "web"
