@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:19:56.984051+00:00",
+  "generated_at": "2026-12-06T01:44:50.274613+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -55005,7 +55005,283 @@
       "image_kind": "verified_portrait"
     },
     {
-      "id": 58260,
+      "id": 57999,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-06T01:10:37+03:00",
+      "team": null,
+      "players": [
+        "Talisca"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Geçen sezon da ligin bitimine dört hafta kala Galatasaray derbisinde Talisca penaltıyı kaçırmış ve Fenerbahçe şampiyonluk şansını tüketmişti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/06/irfan-cani-unutunca",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/06/irfan-cani-unutunca",
+        "published_at": "2026-12-06T01:10:37+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58000,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-06T01:10:37+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood",
+        "Skriniar"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Skriniar'ın kendi kalesine attığı gol, VAR'daki Polonyalı hakemin iptal ettiği gol… Fenerbahçe geriye düştüğü maçta Greenwood'un ayağına bakıyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/06/irfan-cani-unutunca",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/06/irfan-cani-unutunca",
+        "published_at": "2026-12-06T01:10:37+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58171,
+      "commentator": "emre-bol",
+      "date": "2026-12-05T23:31:34+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Fenerbahçe aslında öne geçecek ama hakem Gürcan Hasova'nın göremediği penaltıyı VAR müdahalesiyle kazandı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/06/golcun-yoksa",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/06/golcun-yoksa",
+        "published_at": "2026-12-05T23:31:34+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58173,
+      "commentator": "emre-bol",
+      "date": "2026-12-05T23:31:34+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Penaltı pozisyonunda Emre hoca, \"hakkını aradığı için\" sarı kart gördü.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/06/golcun-yoksa",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/06/golcun-yoksa",
+        "published_at": "2026-12-05T23:31:34+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58342,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-06T00:44:19+03:00",
+      "team": "Türkiye",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Açıkçası bu performans, Milli Takımımızın kalitesi ve potansiyeliyle örtüşmedi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/06/basari-tesadufle-degil-planlamayla-gelir",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/06/basari-tesadufle-degil-planlamayla-gelir",
+        "published_at": "2026-12-06T00:44:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58344,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-06T00:44:19+03:00",
+      "team": "Türkiye",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Bu süreyi doğru değerlendirmek, takımın eksiklerini gidermek, oyun anlayışını oturtmak ve en önemlisi güçlü bir takım ruhu oluşturmak gerekiyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/06/basari-tesadufle-degil-planlamayla-gelir",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/06/basari-tesadufle-degil-planlamayla-gelir",
+        "published_at": "2026-12-06T00:44:19+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Türkiye"
+    },
+    {
+      "id": 58381,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-05T22:52:05+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Oysa en iyi VAR, sahadaki hakemin kendisidir.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/06/hakem-dagildi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/06/hakem-dagildi",
+        "published_at": "2026-12-05T22:52:05+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 58382,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-05T22:52:05+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Neyse ki VAR müdahalesiyle doğru penaltı kararı geldi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/06/hakem-dagildi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/06/hakem-dagildi",
+        "published_at": "2026-12-05T22:52:05+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 58604,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-05T22:53:38+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Hakemlerimizin gözünün önündeki penaltıyı görüp, kararı VAR'a bırakması bir alışkanlık haline geldi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/06/fenerbahce-umut-vermiyor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/06/fenerbahce-umut-vermiyor",
+        "published_at": "2026-12-05T22:53:38+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 58605,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-05T22:53:38+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Başakşehirli Kemen, Vedat'ın kafa vuruşunda ceza sahasında elle oynuyor, hakem Gürcan Hasova pozisyonu görüyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/06/fenerbahce-umut-vermiyor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/06/fenerbahce-umut-vermiyor",
+        "published_at": "2026-12-05T22:53:38+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 59242,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -55035,7 +55311,7 @@
       "image_kind": null
     },
     {
-      "id": 58262,
+      "id": 59244,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -55065,7 +55341,7 @@
       "image_kind": null
     },
     {
-      "id": 58263,
+      "id": 59245,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -60960,7 +61236,7 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 59,
+      "comment_count": 60,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -61055,13 +61331,13 @@
     {
       "id": "skriniar",
       "name": "Skriniar",
-      "comment_count": 30,
+      "comment_count": 31,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "talisca",
       "name": "Talisca",
-      "comment_count": 20,
+      "comment_count": 21,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Galatasaaray_5_Stars.png/500px-Galatasaaray_5_Stars.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -65013,6 +65289,42 @@
           "summary": "Fenerbahçeli oyuncular penaltı beklese de hakemin devam kararı doğruydu.",
           "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/kart-hatalari-fazlaydi-2646363",
           "expert": true
+        }
+      ]
+    },
+    {
+      "id": "sl-2026-14-basaksehir-fenerbahce-x-penalty-58171",
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "minute": null,
+      "kind": "penalty",
+      "kind_label": "Penaltı pozisyonu",
+      "opinions": [
+        {
+          "statement_id": 58171,
+          "commentator": "emre-bol",
+          "verdict": "PENALTI",
+          "referee_call": "hatali",
+          "summary": "Fenerbahçe aslında öne geçecek ama hakem Gürcan Hasova'nın göremediği penaltıyı VAR müdahalesiyle kazandı.",
+          "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/06/golcun-yoksa",
+          "expert": false
+        }
+      ]
+    },
+    {
+      "id": "sl-2026-14-basaksehir-fenerbahce-x-penalty-58382",
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "minute": null,
+      "kind": "penalty",
+      "kind_label": "Penaltı pozisyonu",
+      "opinions": [
+        {
+          "statement_id": 58382,
+          "commentator": "mustafa-culcu",
+          "verdict": "PENALTI",
+          "referee_call": "dogru",
+          "summary": "Neyse ki VAR müdahalesiyle doğru penaltı kararı geldi.",
+          "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/06/hakem-dagildi",
+          "expert": false
         }
       ]
     },
