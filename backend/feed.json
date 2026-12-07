@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:20:38.056331+00:00",
+  "generated_at": "2026-12-07T01:55:01.503337+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -146,6 +146,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "sinan-vardar",
+      "name": "Sinan Vardar",
+      "role": "Beşiktaş muhabiri / yorumcu",
+      "primarySource": "Beşiktaş kaynak taraması",
+      "avatar": "SV",
+      "focusTeams": [
+        "Beşiktaş"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "emre-bol",
       "name": "Emre Bol",
       "role": "Futbol yorumcusu / muhabir",
@@ -164,17 +175,6 @@
       "avatar": "GG",
       "focusTeams": [
         "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "sinan-vardar",
-      "name": "Sinan Vardar",
-      "role": "Beşiktaş muhabiri / yorumcu",
-      "primarySource": "Beşiktaş kaynak taraması",
-      "avatar": "SV",
-      "focusTeams": [
-        "Beşiktaş"
       ],
       "photoURL": null
     },
@@ -56156,7 +56156,232 @@
       "image_kind": "verified_portrait"
     },
     {
-      "id": 61100,
+      "id": 61200,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-06T23:22:52+03:00",
+      "team": "Samsunspor",
+      "players": [
+        "Trossard"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Maçın başında Coulibaly-Trossard mücadelesinde Samsunspor penaltı bekledi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/07/futbola-izin-verdi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/07/futbola-izin-verdi",
+        "published_at": "2026-12-06T23:22:52+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 61202,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-06T23:22:52+03:00",
+      "team": "Başakşehir",
+      "players": [
+        "Semedo"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Başakşehir'in iptal edilen golünde Kemen-Semedo mücadelesinde hakemi izlemeye davet eden Polonyalı Pawel Malec bu itmeye devreye girmedi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/07/futbola-izin-verdi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/07/futbola-izin-verdi",
+        "published_at": "2026-12-06T23:22:52+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 61348,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-06T22:17:01+03:00",
+      "team": null,
+      "players": [
+        "Trossard"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bu tip durumlarda kapanan takımların kilidini acmak icin Trossard ile Vlahović'in iş birliğine fazlasıyla ihtiyacımız var diye duşunurken gol de tam bu şekilde geldi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/07/super-italyan",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/07/super-italyan",
+        "published_at": "2026-12-06T22:17:01+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 61349,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-06T22:17:01+03:00",
+      "team": null,
+      "players": [
+        "Trossard"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Dušan Vlahović ligde ust uste beşinci golunu bulurken Leandro Trossard, son beş macta altı gole katkı yaptı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/07/super-italyan",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/07/super-italyan",
+        "published_at": "2026-12-06T22:17:01+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 61382,
+      "commentator": "turgay-demir",
+      "date": "2026-12-06T22:18:13+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Cunku 25 Ocak 2004'te Turk futboluna kara bir leke olarak gecen, (devre arasındaki hakem seminerinde verilen gazların ardından) adeta başka bir ruh haliyle sahaya cıkan Cem Papila'nın tarihi kararlarıyla Beşiktaş sahada altı kişi kalmış, Samsunspor 4-1 ondeyken mac tatil edilmişti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/07/miretti-resitali",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/07/miretti-resitali",
+        "published_at": "2026-12-06T22:18:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 61385,
+      "commentator": "turgay-demir",
+      "date": "2026-12-06T22:18:13+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ardından Mendes yerden goğe kadar hak ederek kırmızı kart gordu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/07/miretti-resitali",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/07/miretti-resitali",
+        "published_at": "2026-12-06T22:18:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 61431,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-06T23:24:05+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Trabzonspor'un artık öyle bir oyun ezberi oluştu ki… Bordo-mavililer, oyunu istediği zaman hızlandırıyor ve bu hızlı futbolla golü buluyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+        "published_at": "2026-12-06T23:24:05+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 61434,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-06T23:24:05+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ali Habeşoğlu da attığı şık golün dışında, direkten dönen kafa vuruşu ve hareketli oyunu ile hücuma büyük keyif kattı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+        "published_at": "2026-12-06T23:24:05+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 62086,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -56186,7 +56411,7 @@
       "image_kind": null
     },
     {
-      "id": 61102,
+      "id": 62088,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -56216,7 +56441,7 @@
       "image_kind": null
     },
     {
-      "id": 61103,
+      "id": 62089,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -62194,7 +62419,7 @@
     {
       "id": "semedo",
       "name": "Semedo",
-      "comment_count": 11,
+      "comment_count": 12,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg/500px-Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -62224,7 +62449,7 @@
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 65,
+      "comment_count": 68,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
