@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:09:38.965831+00:00",
+  "generated_at": "2026-12-08T13:20:18.428572+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -280,17 +280,6 @@
       "photoURL": null
     },
     {
-      "id": "omer-gursoy",
-      "name": "Ömer Gürsoy",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
-    },
-    {
       "id": "alen-markaryan",
       "name": "Alen Markaryan",
       "role": "Futbol yorumcusu / muhabir",
@@ -301,6 +290,17 @@
         "Trabzonspor"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "omer-gursoy",
+      "name": "Ömer Gürsoy",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
     },
     {
       "id": "serkan-yetismisoglu",
@@ -57529,60 +57529,6 @@
       "image_kind": null
     },
     {
-      "id": 63019,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-07T23:07:32+03:00",
-      "team": null,
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Rakipten baskı ve gol yemek de plana dahilse bu gerçeğin tanımlaması; nasıl kazanılacağını bilmektir.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/08/kara-tore",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/08/kara-tore",
-        "published_at": "2026-12-07T23:07:32+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 63022,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-07T23:07:32+03:00",
-      "team": "Fenerbahçe",
-      "players": [],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Koca Fenerbahçe o kadarını da yapsın yani!",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/08/kara-tore",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/08/kara-tore",
-        "published_at": "2026-12-07T23:07:32+03:00"
-      },
-      "image_kind": null
-    },
-    {
       "id": 63128,
       "commentator": "mustafa-culcu",
       "date": "2026-12-07T06:50:14+03:00",
@@ -57640,7 +57586,176 @@
       "inherited_team": "Trabzonspor"
     },
     {
-      "id": 63995,
+      "id": 63667,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-08T06:50:13+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İki puanlık kaybın daha yaşandığı bir maçta topla oynama oranı safsatadan ibaretse, kazanmak için hem ruhen hem bedenen daha çok istemek gerekiyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/08/kara-tore",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/08/kara-tore",
+        "published_at": "2026-12-08T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 63668,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-08T06:50:13+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir formanın futbolcuya yüklediği ideallerde özne sahaya yürek koymaktır.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/08/kara-tore",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/08/kara-tore",
+        "published_at": "2026-12-08T06:50:13+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 64027,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-08T07:00:00+03:00",
+      "team": "Samsunspor",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "6-2'lik Samsun galibiyetinden sonra Vlahovic'in attığı golü manşete taşıdılar.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/besiktastan-deli-gibi-korkuyorlar/haber-1720487",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/besiktastan-deli-gibi-korkuyorlar/haber-1720487",
+        "published_at": "2026-12-08T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 64034,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-08T07:00:00+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic",
+        "Trossard"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Onun içindir Italiano'ya, Vlahovic'e, Trossard'a, Nübel'e sarmaları...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/besiktastan-deli-gibi-korkuyorlar/haber-1720487",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-14-besiktas-samsunspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/besiktastan-deli-gibi-korkuyorlar/haber-1720487",
+        "published_at": "2026-12-08T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 64538,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-08T06:56:41+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Fenerbahçe, Başakşehir maçında 2 puanı yere düşürdü ama takımda Greenwood dışında bir kişi bile 'mutlaka bu maçı almalıyız' demedi.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/talih-ve-dava-6569591",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/talih-ve-dava-6569591",
+        "published_at": "2026-12-08T06:56:41+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 64539,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-08T06:56:41+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir takım yıllardır golcü konusunda gerçekleri görmediyse, bir maçın kazanılma şartlarını koşarak anlatanların, durmakla kaybedecekleri çok şey vardır gerçeği monte edilmediyse sorunlar hiçbir zaman kaybolmaz!",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/talih-ve-dava-6569591",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/talih-ve-dava-6569591",
+        "published_at": "2026-12-08T06:56:41+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 64639,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -57670,7 +57785,7 @@
       "image_kind": null
     },
     {
-      "id": 63997,
+      "id": 64641,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -57700,7 +57815,7 @@
       "image_kind": null
     },
     {
-      "id": 63998,
+      "id": 64642,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -63595,7 +63710,7 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 62,
+      "comment_count": 63,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -63708,13 +63823,13 @@
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 72,
+      "comment_count": 73,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 92,
+      "comment_count": 94,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
