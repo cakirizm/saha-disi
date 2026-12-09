@@ -745,14 +745,15 @@
     "home": "AEK Athens",
     "away": "Galatasaray",
     "kickoff": "2026-12-08T20:00:00+00:00",
-    "home_score": null,
-    "away_score": null,
+    "home_score": 3,
+    "away_score": 3,
     "home_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50129.png",
     "away_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50067.png",
     "image_url": null,
     "source": "UEFA",
     "source_url": "https://www.uefa.com/match/2049650/",
-    "venue": "AEK Arena"
+    "venue": "AEK Arena",
+    "status": "finished"
   },
   {
     "id": "ucl-2027-2049659",
