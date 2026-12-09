@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:48:33.658122+00:00",
+  "generated_at": "2026-12-09T12:52:26.360268+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -57,22 +57,22 @@
       "photoURL": null
     },
     {
-      "id": "cem-dizdar",
-      "name": "Cem Dizdar",
-      "role": "Futbol yorumcusu",
-      "primarySource": "TRT Spor / Yazar",
-      "avatar": "CD",
+      "id": "serkan-akcan",
+      "name": "Serkan Akcan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "SA",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "serkan-akcan",
-      "name": "Serkan Akcan",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SA",
+      "id": "cem-dizdar",
+      "name": "Cem Dizdar",
+      "role": "Futbol yorumcusu",
+      "primarySource": "TRT Spor / Yazar",
+      "avatar": "CD",
       "focusTeams": [
         "Genel"
       ],
@@ -101,6 +101,17 @@
       "photoURL": null
     },
     {
+      "id": "levent-tuzemen",
+      "name": "Levent Tüzemen",
+      "role": "Futbol yorumcusu",
+      "primarySource": "A Spor",
+      "avatar": "LT",
+      "focusTeams": [
+        "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "turgay-demir",
       "name": "Turgay Demir",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -120,17 +131,6 @@
       "avatar": "ÖÜ",
       "focusTeams": [
         "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "levent-tuzemen",
-      "name": "Levent Tüzemen",
-      "role": "Futbol yorumcusu",
-      "primarySource": "A Spor",
-      "avatar": "LT",
-      "focusTeams": [
-        "Galatasaray"
       ],
       "photoURL": null
     },
@@ -57755,7 +57755,401 @@
       "image_kind": null
     },
     {
-      "id": 65821,
+      "id": 64870,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "İsviçreli hakemin uydurma penaltısıyla geriye düştük.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/09/basimiz-dik-donuyoruz",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/09/basimiz-dik-donuyoruz",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 64871,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Yine uydurma bir ofsayt ile Torrerira'nın golü iptal edildi ama Uruguaylı'nın 41'deki golüne VAR ve İsviçreli hakem müdahale bile edemedi çünkü saate 'gol' mesajı geldi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/09/basimiz-dik-donuyoruz",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.fotomac.com.tr/yazarlar/levent_tuzemen/2026/12/09/basimiz-dik-donuyoruz",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 64906,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-09T07:04:11+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "VAR'dan gelen Torreira'ya ofsayt kararı, ardından omuz omuza müdahaleden çıkan ucuz bir penaltı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/09/yazik-oldu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/09/yazik-oldu",
+        "published_at": "2026-12-09T07:04:11+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 64909,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-09T07:04:11+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Torreira'nın iyi bir organizasyondan gelen golü, Yunus'un çok iyi futbolu, Barış'ın mücadelesi, Davinson'un liderliği… Lille deplasmanı gibi devreye beraberlikle gitmek önemliydi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/09/yazik-oldu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/09/yazik-oldu",
+        "published_at": "2026-12-09T07:04:11+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 65005,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Torreira’nın attığı gol VAR’da yaklaşık beş dakika incelendi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/barisi-koruyamadik-2647458",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/barisi-koruyamadik-2647458",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 65006,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Şampiyonlar Ligi standartları açısından son derece uzun olan bu bekleyişin ardından, VAR odasında çekilen çizgiyi ancak 17 dakika sonra görebildik.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/barisi-koruyamadik-2647458",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/barisi-koruyamadik-2647458",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 65276,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Penaltı öncesinde Uğurcan'ın rahatlıkla çıkıp alabileceği bir top vardı ancak o, kaleye doğru kaçmayı tercih etti.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/09/skandal-kararlar",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/09/skandal-kararlar",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 65280,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Sandro Scharer ve VAR hakemi Lukas Fahndrich, Galatasaray'ın 9.23'te attığı golde ofsaytı ancak 4 dakika 44 saniye sonra, 14.07'de tespit edebildi!",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/09/skandal-kararlar",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "ucl-2027-2049650",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/09/skandal-kararlar",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 65505,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "AEK Arena'da Galatasaray'a operasyon çekti hakem Sandro Scharer ile VAR odasındaki Lukas Fahndrich ve AVAR Luca Cibelli.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/09/gsarayin-2-puani-gasp-edildi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "ucl-2027-2049650",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/09/gsarayin-2-puani-gasp-edildi",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 65506,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-09T06:50:14+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Galatasaray'ın Lucas Torreira ile 10. dakikada bulduğu buz gibi golü iptal ettirdi VAR Odası.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/09/gsarayin-2-puani-gasp-edildi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "ucl-2027-2049650",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/09/gsarayin-2-puani-gasp-edildi",
+        "published_at": "2026-12-09T06:50:14+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 65575,
+      "commentator": "deniz-coban",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Galatasaray’ın 10. dakikadaki golünün beş altı dakikalık ofsayt incelemesi sonunda iptali, oyunun ritmini kırdı ve bekleyiş uzadıkça kararın inandırıcılığını zafiyete uğrattı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/hatali-karari-yok-2647460",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "ucl-2027-2049650",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/hatali-karari-yok-2647460",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 65576,
+      "commentator": "deniz-coban",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "24. dakikada Sanchez’in Kutesa’ya müdahalesi bana göre de penaltıydı; üstten müdahalesinin dışında ayaktan da teması vardı ve bu temas hücum oyuncusunu bozdu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/hatali-karari-yok-2647460",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/hatali-karari-yok-2647460",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 65849,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Atina’da maça şövenist duygular katarak, Galatasaray’ı baskı altına almak için karşılaşma öncesi bütün enstrümanları kullanan AEK, gördük ki rakibin yerine maçın hakemini fazlasıyla etkilemiş.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/yine-de-kiymetli-2647457",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "ucl-2027-2049650",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/yine-de-kiymetli-2647457",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 65852,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-09T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "İptal edilen gol için 5 dakika ‘nasıl iptal ederiz çizgisi’, ardından omuz omuza pozisyondan verdiği saçma sapan bir penaltı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/yine-de-kiymetli-2647457",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/yine-de-kiymetli-2647457",
+        "published_at": "2026-12-09T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 66112,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -57785,7 +58179,7 @@
       "image_kind": null
     },
     {
-      "id": 65823,
+      "id": 66114,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -57815,7 +58209,7 @@
       "image_kind": null
     },
     {
-      "id": 65824,
+      "id": 66115,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -63819,7 +64213,7 @@
     {
       "id": "torreira",
       "name": "Torreira",
-      "comment_count": 29,
+      "comment_count": 33,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lucas_Torreira_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {

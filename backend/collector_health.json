@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T00:48:03.344366+00:00",
+  "generated_at": "2026-12-09T12:52:01.809363+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
     "successful": 84,
-    "candidates": 1805
+    "candidates": 1750
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
     {
       "commentator": "bulent-timurlenk",
       "source": "A Spor",
-      "candidates": 45,
+      "candidates": 46,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -250,7 +250,7 @@
     {
       "commentator": "alen-markaryan",
       "source": "Akşam",
-      "candidates": 48,
+      "candidates": 8,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -274,7 +274,7 @@
     {
       "commentator": "deniz-coban",
       "source": "Fanatik",
-      "candidates": 44,
+      "candidates": 41,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -506,7 +506,7 @@
     {
       "commentator": "bekir-hazar",
       "source": "Takvim",
-      "candidates": 5,
+      "candidates": 3,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -538,7 +538,7 @@
     {
       "commentator": "lutfi-albayrak",
       "source": "Takvim",
-      "candidates": 7,
+      "candidates": 6,
       "ok": true,
       "error": null,
       "kind": "web"
