@@ -781,14 +781,15 @@
     "home": "Trabzonspor",
     "away": "Jablonec",
     "kickoff": "2026-12-10T17:45:00+00:00",
-    "home_score": null,
-    "away_score": null,
+    "home_score": 2,
+    "away_score": 0,
     "home_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52731.png",
     "away_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/62169.png",
     "image_url": null,
     "source": "UEFA",
     "source_url": "https://www.uefa.com/match/2050391/",
-    "venue": "Şenol Güneş Spor Kompleksi"
+    "venue": "Şenol Güneş Spor Kompleksi",
+    "status": "finished"
   },
   {
     "id": "uel-2027-2050147",

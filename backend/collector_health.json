@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T04:15:13.271245+00:00",
+  "generated_at": "2026-12-10T19:51:17.444543+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
     "successful": 83,
-    "candidates": 1718
+    "candidates": 1774
   },
   "sources": [
     {
@@ -50,7 +50,7 @@
     {
       "commentator": "orhan-yildirim",
       "source": "Fanatik",
-      "candidates": 41,
+      "candidates": 44,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -250,9 +250,9 @@
     {
       "commentator": "alen-markaryan",
       "source": "Akşam",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 500: Internal Server Error",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
@@ -274,7 +274,7 @@
     {
       "commentator": "deniz-coban",
       "source": "Fanatik",
-      "candidates": 41,
+      "candidates": 38,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -282,7 +282,7 @@
     {
       "commentator": "engin-saydam",
       "source": "Fanatik",
-      "candidates": 29,
+      "candidates": 37,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -322,7 +322,7 @@
     {
       "commentator": "mesut-aydin-kale",
       "source": "Fanatik",
-      "candidates": 8,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -362,7 +362,7 @@
     {
       "commentator": "songul-soysal",
       "source": "Fanatik",
-      "candidates": 40,
+      "candidates": 32,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -514,7 +514,7 @@
     {
       "commentator": "ekrem-kiziltas",
       "source": "Takvim",
-      "candidates": 1,
+      "candidates": 2,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -651,8 +651,8 @@
       "commentator": "ugur-meleke",
       "source": "beIN SPORTS Türkiye",
       "candidates": 0,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP Error 502: Bad Gateway",
       "kind": "web"
     },
     {
