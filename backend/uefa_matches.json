@@ -763,14 +763,15 @@
     "home": "LASK",
     "away": "Fenerbahçe",
     "kickoff": "2026-12-09T20:00:00+00:00",
-    "home_score": null,
-    "away_score": null,
+    "home_score": 2,
+    "away_score": 2,
     "home_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/63405.png",
     "away_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52692.png",
     "image_url": null,
     "source": "UEFA",
     "source_url": "https://www.uefa.com/match/2049659/",
-    "venue": "Oberösterreich Arena"
+    "venue": "Oberösterreich Arena",
+    "status": "finished"
   },
   {
     "id": "uecl-2027-2050391",
