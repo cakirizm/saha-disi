@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T19:51:17.444543+00:00",
+  "generated_at": "2026-12-11T10:19:52.398642+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
-    "successful": 83,
-    "candidates": 1774
+    "successful": 84,
+    "candidates": 1745
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "commentator": "ahmet-cakar",
       "source": "A Spor",
-      "candidates": 16,
+      "candidates": 8,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -42,7 +42,7 @@
     {
       "commentator": "cem-dizdar",
       "source": "Fanatik",
-      "candidates": 46,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -210,7 +210,7 @@
     {
       "commentator": "sinan-vardar",
       "source": "A Spor",
-      "candidates": 46,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -226,7 +226,7 @@
     {
       "commentator": "turgay-demir",
       "source": "A Spor",
-      "candidates": 46,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -234,7 +234,7 @@
     {
       "commentator": "yunus-emre-sel",
       "source": "A Spor",
-      "candidates": 21,
+      "candidates": 13,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -274,7 +274,7 @@
     {
       "commentator": "deniz-coban",
       "source": "Fanatik",
-      "candidates": 38,
+      "candidates": 35,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -306,7 +306,7 @@
     {
       "commentator": "hatice-yucel",
       "source": "Fanatik",
-      "candidates": 31,
+      "candidates": 36,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -314,7 +314,7 @@
     {
       "commentator": "mehmet-caner-kolagasigil",
       "source": "Fanatik",
-      "candidates": 30,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -450,7 +450,7 @@
     {
       "commentator": "sinan-vardar",
       "source": "Fotomaç",
-      "candidates": 46,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -458,7 +458,7 @@
     {
       "commentator": "turgay-demir",
       "source": "Fotomaç",
-      "candidates": 47,
+      "candidates": 48,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -466,7 +466,7 @@
     {
       "commentator": "yunus-emre-sel",
       "source": "Fotomaç",
-      "candidates": 21,
+      "candidates": 13,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -490,7 +490,7 @@
     {
       "commentator": "hatipoglu",
       "source": "Sabah Spor",
-      "candidates": 4,
+      "candidates": 1,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -530,7 +530,7 @@
     {
       "commentator": "hakki-yalcin",
       "source": "Takvim",
-      "candidates": 9,
+      "candidates": 8,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -546,7 +546,7 @@
     {
       "commentator": "onur-ozkan",
       "source": "Takvim",
-      "candidates": 32,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -651,8 +651,8 @@
       "commentator": "ugur-meleke",
       "source": "beIN SPORTS Türkiye",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 502: Bad Gateway",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
