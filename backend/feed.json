@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:20:14.574378+00:00",
+  "generated_at": "2026-12-12T04:16:41.220125+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -24,22 +24,22 @@
       "photoURL": null
     },
     {
-      "id": "hakki-yalcin",
-      "name": "Hakkı Yalçın",
+      "id": "murat-ozbostan",
+      "name": "Murat Özbostan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
+      "avatar": "MÖ",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "murat-ozbostan",
-      "name": "Murat Özbostan",
+      "id": "hakki-yalcin",
+      "name": "Hakkı Yalçın",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "MÖ",
+      "avatar": "HY",
       "focusTeams": [
         "Genel"
       ],
@@ -236,6 +236,17 @@
       "photoURL": "https://foto.haberler.com/haber/2025/08/09/ahmet-cakar-beyaz-futbol-da-neden-yok-18929458_8518_amp.jpg"
     },
     {
+      "id": "ender-bilgin",
+      "name": "Ender Bilgin",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "EB",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "hamit-turhan",
       "name": "Hamit Turhan",
       "role": "Futbol yorumcusu / muhabir",
@@ -252,17 +263,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "HY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "ender-bilgin",
-      "name": "Ender Bilgin",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
@@ -60320,7 +60320,209 @@
       "image_kind": null
     },
     {
-      "id": 69366,
+      "id": 69577,
+      "commentator": "ender-bilgin",
+      "date": "2026-12-12T06:40:51+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ligdeki puan hesabı ve \"mutlak galibiyet\" baskısı, Avrupa'da \"önce kaybetmeyelim\" gerçekçiliğine döndüğü için işler daha düzgün yürüyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.aspor.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+        "published_at": "2026-12-12T06:40:51+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 69580,
+      "commentator": "ender-bilgin",
+      "date": "2026-12-12T06:50:23+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Fenerbahçe, santrforlarındaki bitiricilik problemine rağmen gol buluyor ama bulduğu kadar da yiyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+        "published_at": "2026-12-12T06:50:23+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 69581,
+      "commentator": "ender-bilgin",
+      "date": "2026-12-12T06:50:23+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Skriniar"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Skriniar üzerine bir de ofsaydı bozuyor ve kale alanı içindeki karambolde gol yeniyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ender-bilgin",
+        "url": "https://www.fotomac.com.tr/yazarlar/ender-bilgin/2026/12/12/bir-isik-var-ama",
+        "published_at": "2026-12-12T06:50:23+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 69719,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-12T06:40:51+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bunun adı futbol aklı, sistem ve doğru teknik adamın başarısıdır.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/12/reis-nasil-basardi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/12/reis-nasil-basardi",
+        "published_at": "2026-12-12T06:40:51+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 69722,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-12T06:40:51+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Takım ne oynadığını biliyor, ne istediğini biliyor ve sahaya çıktığında rakibine kendi oyununu kabul ettiriyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/12/reis-nasil-basardi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/12/reis-nasil-basardi",
+        "published_at": "2026-12-12T06:40:51+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 70280,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-11T18:35:05+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Skriniar",
+        "Semedo"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Onun Fenerbahçe’sinde Ederson kalede, Semedo, Skriniar, Aké ve Archie Brown savunmada düşünülebilir.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/komunizm-amerikada-thomas-reis-fenerbahcede-emre-belozoglu-trabzonsporda-olsaydi-2647811",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/komunizm-amerikada-thomas-reis-fenerbahcede-emre-belozoglu-trabzonsporda-olsaydi-2647811",
+        "published_at": "2026-12-11T18:35:05+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 70281,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-11T18:35:05+03:00",
+      "team": null,
+      "players": [
+        "Greenwood",
+        "Kerem",
+        "Oğuz Aydın",
+        "Guendouzi"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Orta sahada Kanté ve Guendouzi’nin önüne Greenwood, Kerem ve Oğuz Aydın’ı yerleştirirdim.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/komunizm-amerikada-thomas-reis-fenerbahcede-emre-belozoglu-trabzonsporda-olsaydi-2647811",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/komunizm-amerikada-thomas-reis-fenerbahcede-emre-belozoglu-trabzonsporda-olsaydi-2647811",
+        "published_at": "2026-12-11T18:35:05+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 70586,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -60350,7 +60552,7 @@
       "image_kind": null
     },
     {
-      "id": 69368,
+      "id": 70588,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -60380,7 +60582,7 @@
       "image_kind": null
     },
     {
-      "id": 69369,
+      "id": 70589,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -63270,7 +63472,7 @@
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
       "away_logo_url": "https://pbs.twimg.com/media/B8x-WXuCIAALv64.jpg",
       "kickoff": "2026-12-11T20:00:00+03:00",
-      "status": "scheduled",
+      "status": "awaiting_result",
       "competition": "super_lig"
     },
     {
@@ -66283,13 +66485,13 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 67,
+      "comment_count": 68,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "guendouzi",
       "name": "Guendouzi",
-      "comment_count": 33,
+      "comment_count": 34,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Matt%C3%A9o_Guendouzi_6_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Matt%C3%A9o_Guendouzi_6_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -66307,7 +66509,7 @@
     {
       "id": "kerem",
       "name": "Kerem",
-      "comment_count": 50,
+      "comment_count": 51,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kerem_Bulut.jpg/500px-Kerem_Bulut.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -66354,7 +66556,7 @@
     {
       "id": "oguz-aydin",
       "name": "Oğuz Aydın",
-      "comment_count": 14,
+      "comment_count": 15,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG/500px-O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -66366,7 +66568,7 @@
     {
       "id": "semedo",
       "name": "Semedo",
-      "comment_count": 12,
+      "comment_count": 13,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg/500px-Nelson_Semedo_Croatia_v_Portugal_2_July_2026-227.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -66378,7 +66580,7 @@
     {
       "id": "skriniar",
       "name": "Skriniar",
-      "comment_count": 31,
+      "comment_count": 33,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
