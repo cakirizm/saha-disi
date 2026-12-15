@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:44:53.219383+00:00",
+  "generated_at": "2026-12-15T12:45:02.649173+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -101,13 +101,14 @@
       "photoURL": null
     },
     {
-      "id": "levent-tuzemen",
-      "name": "Levent Tüzemen",
-      "role": "Futbol yorumcusu",
-      "primarySource": "A Spor",
-      "avatar": "LT",
+      "id": "turgay-demir",
+      "name": "Turgay Demir",
+      "role": "Beşiktaş muhabiri / yorumcu",
+      "primarySource": "Beşiktaş kaynak taraması",
+      "avatar": "TD",
       "focusTeams": [
-        "Galatasaray"
+        "Beşiktaş",
+        "Genel"
       ],
       "photoURL": null
     },
@@ -123,6 +124,17 @@
       "photoURL": null
     },
     {
+      "id": "levent-tuzemen",
+      "name": "Levent Tüzemen",
+      "role": "Futbol yorumcusu",
+      "primarySource": "A Spor",
+      "avatar": "LT",
+      "focusTeams": [
+        "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "olcay-cakir",
       "name": "Olcay Çakır",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -132,18 +144,6 @@
         "Trabzonspor"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "id": "turgay-demir",
-      "name": "Turgay Demir",
-      "role": "Beşiktaş muhabiri / yorumcu",
-      "primarySource": "Beşiktaş kaynak taraması",
-      "avatar": "TD",
-      "focusTeams": [
-        "Beşiktaş",
-        "Genel"
-      ],
-      "photoURL": null
     },
     {
       "id": "sinan-vardar",
@@ -168,17 +168,6 @@
       "photoURL": null
     },
     {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "mustafa-culcu",
       "name": "Mustafa Çulcu",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -189,6 +178,17 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "gokhan-german",
+      "name": "Gökhan German",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "GG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
     },
     {
       "id": "fatih-dogan",
@@ -280,17 +280,6 @@
       "photoURL": null
     },
     {
-      "id": "omer-gursoy",
-      "name": "Ömer Gürsoy",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
-    },
-    {
       "id": "alen-markaryan",
       "name": "Alen Markaryan",
       "role": "Futbol yorumcusu / muhabir",
@@ -301,6 +290,17 @@
         "Trabzonspor"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "omer-gursoy",
+      "name": "Ömer Gürsoy",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
     },
     {
       "id": "aksal-yavuz",
@@ -336,17 +336,6 @@
       "photoURL": null
     },
     {
-      "id": "serkan-yetismisoglu",
-      "name": "Serkan Yetişmişoğlu",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "kartal-yigit",
       "name": "Kartal Yiğit",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -354,6 +343,17 @@
       "avatar": "KY",
       "focusTeams": [
         "Beşiktaş"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "serkan-yetismisoglu",
+      "name": "Serkan Yetişmişoğlu",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "SY",
+      "focusTeams": [
+        "Genel"
       ],
       "photoURL": null
     },
@@ -61512,33 +61512,6 @@
       "image_kind": null
     },
     {
-      "id": 72860,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-14T06:50:19+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Trabzonspor daha organize daha ne yaptığını ve yapabileceğini hesap ederek sakin ve etkili oynuyor.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/14/penalti-degil",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/14/penalti-degil",
-        "published_at": "2026-12-14T06:50:19+03:00"
-      },
-      "image_kind": "verified_portrait"
-    },
-    {
       "id": 72864,
       "commentator": "mustafa-culcu",
       "date": "2026-12-14T06:50:19+03:00",
@@ -61673,62 +61646,6 @@
         "method": "columnist_byline",
         "speaker_id": "yunus-emre-sel",
         "url": "https://www.fotomac.com.tr/yazarlar/yunus-emre-sel/2026/12/14/iki-dakikalik-dalginlik",
-        "published_at": "2026-12-14T06:50:19+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 73098,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-14T06:50:19+03:00",
-      "team": "Fenerbahçe",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "negative",
-      "strength": 7,
-      "summary": "Fenerbahçe'nin yediği golde Ederson'un büyük hatası vardı.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
-      "image_url": null,
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
-        "published_at": "2026-12-14T06:50:19+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 73099,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-14T06:50:19+03:00",
-      "team": null,
-      "players": [
-        "Skriniar"
-      ],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Skriniar'ın attığı golde ise Savic ağır kaldı, pozisyona uzak kaldı.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
-      "image_url": null,
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
         "published_at": "2026-12-14T06:50:19+03:00"
       },
       "image_kind": null
@@ -62127,7 +62044,808 @@
       "image_kind": null
     },
     {
-      "id": 73715,
+      "id": 73748,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Cerny"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Cerny ve İlhan buldukları süre içinde eriyip, gittiler.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kore-yildizi-2648155",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kore-yildizi-2648155",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73749,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Beşiktaş’ın gol atması, hamle isimlere kaldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kore-yildizi-2648155",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/kore-yildizi-2648155",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73817,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-15T06:56:55+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "ERKEN bir gol bulması durumunda farka daha önce gitmesi muhtemel olan Beşiktaş, az daha hiç beklemediği telafisi çok zor bir duruma düşebilirdi.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/15/aksi-asla-dusunulemezdi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/15/aksi-asla-dusunulemezdi",
+        "published_at": "2026-12-15T06:56:55+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73824,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-15T06:56:55+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Beşiktaş daha önce de yaşadığı kapanan takımlara karşı kilidi açamama problemini gollere kadar yine yaşadı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/15/aksi-asla-dusunulemezdi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/15/aksi-asla-dusunulemezdi",
+        "published_at": "2026-12-15T06:56:55+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73925,
+      "commentator": "fatih-dogan",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Beşiktaş'ta Oh ve Miretti'nin ortak bir özelliği dikkat çekiyor: İki oyuncu da ikinci yarıda oyuna girdiklerinde daha üretken, daha etkili ve takımın hücum organizasyonlarına daha fazla katkı sağlıyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/15/dogru-zamanda-dogru-yerde",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "fatih-dogan",
+        "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/15/dogru-zamanda-dogru-yerde",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73927,
+      "commentator": "fatih-dogan",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İlk yarıda topa sahip olan ancak bu üstünlüğünü yeterince pozisyona dönüştüremeyen Beşiktaş, ikinci yarıda Oh, Miretti ve Rashica hamleleriyle oyunun ritmini de değiştirdi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/15/dogru-zamanda-dogru-yerde",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "fatih-dogan",
+        "url": "https://www.aspor.com.tr/yazarlar/fatih-dogan/2026/12/15/dogru-zamanda-dogru-yerde",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73965,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Gelecek programda daha yürekli Fenerbahçe görme ihtimali yüksek.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/15/yasli-kelebek",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/15/yasli-kelebek",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 73969,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": null,
+      "players": [
+        "Skriniar",
+        "Kante"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kante de bu takımda forma giyiyor Skriniar da.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/15/yasli-kelebek",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/15/yasli-kelebek",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74034,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ne var ki Beşiktaş'ın sahadaki görüntüsü uzun süre beklentilerin uzağında kaldı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/15/sen-ne-guzel-bir-adamsin-oh",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/15/sen-ne-guzel-bir-adamsin-oh",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74035,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": "Gaziantep FK",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Gaziantep, düşük ve orta blokta savunmasını sıkı tuttu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/15/sen-ne-guzel-bir-adamsin-oh",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/15/sen-ne-guzel-bir-adamsin-oh",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74075,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Mehmet Türkmen'in hormonlu hakemlik döneminden sonra bugün yaşanan adil yarışma ortamında gerçeği ortaya çıkınca, arkadaşlarından geride kaldı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/15/hakem-zorlanmadi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/15/hakem-zorlanmadi",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74076,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Beşiktaş'ın ilk golünde Vlahovic'in kaleci Ataberk'e teması var ama eylemi yok.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/15/hakem-zorlanmadi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/15/hakem-zorlanmadi",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74080,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-14T06:50:19+03:00",
+      "team": "Trabzonspor",
+      "players": [
+        "Skriniar"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "14'te Nwaiwu- Skriniar pozisyonunda Trabzonspor penaltı bekledi ortak top basit bir temas penaltı için yeterli değil.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/14/penalti-degil",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/14/penalti-degil",
+        "published_at": "2026-12-14T06:50:19+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74110,
+      "commentator": "omer-urundul",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Yenen bir gol, tam sıkıntıya düşecekken Vlahovic'in golüyle maç bitti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/15/yetersizligi-gordu-cift-forvete-dondu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/15/yetersizligi-gordu-cift-forvete-dondu",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74111,
+      "commentator": "omer-urundul",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": "Gaziantep FK",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Teknik direktör Vincenzo İtaliano, Gaziantep FK'nın takım olarak yetersizliğini görünce çift santrfora döndü.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/15/yetersizligi-gordu-cift-forvete-dondu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/15/yetersizligi-gordu-cift-forvete-dondu",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74222,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Beşiktaş'ın devre arasına zirveyle arasındaki puan farkının daha fazla açılmasına izin vermeden girmesi için kalan iki maçını da kazanması gerekiyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/15/kritik-uc-puan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/15/kritik-uc-puan",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74225,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ligin en formsuz takımlarından biri karşısında bile Beşiktaş hücumda neredeyse hiçbir varlık gösteremedi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/15/kritik-uc-puan",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/15/kritik-uc-puan",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74256,
+      "commentator": "turgay-demir",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Bildiğin yerçekimsiz ortam maçı gibiydi… Kimse acele etmiyordu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/15/yercekimsiz-ortam",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/15/yercekimsiz-ortam",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74257,
+      "commentator": "turgay-demir",
+      "date": "2026-12-15T06:40:48+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Gaziantep'in eti-budu belli… Maxim'in ilk dakikalarda, Serdar Dursun'un da maçın sonlarına doğru kaçırdığı iki pozisyon Beşiktaş savunmasının ikramıydı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/15/yercekimsiz-ortam",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.aspor.com.tr/yazarlar/turgay-demir/2026/12/15/yercekimsiz-ortam",
+        "published_at": "2026-12-15T06:40:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74258,
+      "commentator": "turgay-demir",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic",
+        "Cerny"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Vlahovic'e top gitmiyor, Olaitan kayıp, İlhan Fakılı ve Cerny tamamen dostlar alışverişte görsün misali oynuyorlar.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/15/yercekimsiz-ortam",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/15/yercekimsiz-ortam",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74306,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-14T06:50:19+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Dünya yıldızı Muhammed Salah ile harika bir gol atarak öne geçti Trabzonspor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
+        "published_at": "2026-12-14T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74309,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-14T06:50:19+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "negative",
+      "strength": 8,
+      "summary": "Vedat Muriç aslında penaltıyı kötü kullanmadı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-fenerbahce-trabzonspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/14/fenerbahce-muhtesem-oynadi",
+        "published_at": "2026-12-14T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74338,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-15T07:00:00+03:00",
+      "team": null,
+      "players": [
+        "Trossard"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Emirhan serum şişeleriyle yaşıyor, Agbadou ayak bileğini kırdı, Trossard çaydanlığı!!!",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/otobusun-camlari-kirildi-kalenin-onunden-anca-cektiler/haber-1722447",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/otobusun-camlari-kirildi-kalenin-onunden-anca-cektiler/haber-1722447",
+        "published_at": "2026-12-15T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74342,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-15T07:00:00+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Yine klasik 14 numaralı stoperlerini Vlahovic'e vermişler...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/otobusun-camlari-kirildi-kalenin-onunden-anca-cektiler/haber-1722447",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/otobusun-camlari-kirildi-kalenin-onunden-anca-cektiler/haber-1722447",
+        "published_at": "2026-12-15T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74397,
+      "commentator": "deniz-coban",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "FIFA kokartlı hakem Mehmet Türkmen açısından oldukça rahat bir karşılaşma geride kaldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74401,
+      "commentator": "deniz-coban",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Mehmet Türkmen’in; Orkun, Hansen ve Abena’ya çıkardığı kartlar yerindeydi; fakat Sorescu ile Arda’nın net sarı kartlık ihlallerini es geçti.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648156",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74674,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Volkan Demirel haklı olarak önce savunma ve orta alanda Beşiktaş'ı yan topa ve yan ortalara zorladı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/zirve-iddiasini-surdurdu-2648154",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/zirve-iddiasini-surdurdu-2648154",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74679,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-15T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Beşiktaş'ta bu maç öncesi eksikler olsa da sahaya çıkan 11'in performansı daha iyi olmalıydı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/zirve-iddiasini-surdurdu-2648154",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/zirve-iddiasini-surdurdu-2648154",
+        "published_at": "2026-12-15T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74750,
+      "commentator": "turgay-demir",
+      "date": "2026-12-15T06:50:21+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Maxim'in ilk dakikalarda, Serdar Dursun'un da maçın sonlarına doğru kaçırdığı iki pozisyon Beşiktaş savunmasının ikramıydı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/15/yercekimsiz-ortam",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/15/yercekimsiz-ortam",
+        "published_at": "2026-12-15T06:50:21+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74917,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -62157,7 +62875,7 @@
       "image_kind": null
     },
     {
-      "id": 73717,
+      "id": 74919,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -62187,7 +62905,7 @@
       "image_kind": null
     },
     {
-      "id": 73718,
+      "id": 74920,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -65200,12 +65918,12 @@
       "away": "Beşiktaş",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 3,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
       "kickoff": "2026-12-14T20:00:00+03:00",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -65225,6 +65943,150 @@
       "status": "scheduled"
     },
     {
+      "id": "sl-2026-16-amed-sk-goztepe",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Amed SK",
+      "away": "Göztepe",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://pbs.twimg.com/media/B8x-WXuCIAALv64.jpg",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+      "kickoff": "2026-12-18T20:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-kasmpasa-fenerbahce",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "kickoff": "2026-12-18T20:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-konyaspor-eyupspor",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Konyaspor",
+      "away": "Eyüpspor",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+      "kickoff": "2026-12-19T13:30:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-basaksehir-erzurumspor",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Başakşehir",
+      "away": "Erzurumspor",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+      "away_logo_url": "https://erzurumsporfk.org/wp-content/uploads/2025/08/erzurumsporfklogo.png",
+      "kickoff": "2026-12-19T16:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-galatasaray-alanyaspor",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+      "kickoff": "2026-12-19T19:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-genclerbirligi-corum-fk",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Gençlerbirliği",
+      "away": "Çorum FK",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
+      "kickoff": "2026-12-20T13:30:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-samsunspor-gaziantep-fk",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+      "kickoff": "2026-12-20T16:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-besiktas-rizespor",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Beşiktaş",
+      "away": "Rizespor",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+      "kickoff": "2026-12-20T19:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
+      "id": "sl-2026-16-trabzonspor-kocaelispor",
+      "league": "Trendyol Süper Lig",
+      "week": 16,
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "source": "TFF",
+      "source_url": "https://www.tff.org/default.aspx?pageID=198",
+      "home_score": null,
+      "away_score": null,
+      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+      "kickoff": "2026-12-21T20:00:00+03:00",
+      "status": "scheduled",
+      "competition": "super_lig"
+    },
+    {
       "id": "ucl-2027-2049667",
       "competition": "ucl",
       "league": "UEFA Şampiyonlar Ligi",
@@ -65237,7 +66099,7 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2049667/",
       "venue": "Ali Sami Yen Spor Kompleksi",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
     },
     {
@@ -65253,7 +66115,7 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2049674/",
       "venue": "Fenerbahçe Şükrü Saracoğlu Spor Kompleksi",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
     },
     {
@@ -65269,7 +66131,7 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2050177/",
       "venue": "Beşiktaş Stadium",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
     },
     {
@@ -65285,7 +66147,7 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2049685/",
       "venue": "Estadio Metropolitano",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
     },
     {
@@ -65301,7 +66163,7 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2049679/",
       "venue": "Parc des Princes",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
     },
     {
@@ -65317,152 +66179,8 @@
       "source": "UEFA",
       "source_url": "https://www.uefa.com/match/2050196/",
       "venue": "GSP",
-      "week": 15,
+      "week": 16,
       "status": "scheduled"
-    },
-    {
-      "id": "sl-2026-16-amed-sk-goztepe",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Amed SK",
-      "away": "Göztepe",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://pbs.twimg.com/media/B8x-WXuCIAALv64.jpg",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-basaksehir-erzurumspor",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Başakşehir",
-      "away": "Erzurumspor",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-      "away_logo_url": "https://erzurumsporfk.org/wp-content/uploads/2025/08/erzurumsporfklogo.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-besiktas-rizespor",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Beşiktaş",
-      "away": "Rizespor",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-galatasaray-alanyaspor",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Galatasaray",
-      "away": "Alanyaspor",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-genclerbirligi-corum-fk",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Gençlerbirliği",
-      "away": "Çorum FK",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-kasmpasa-fenerbahce",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Kasımpaşa",
-      "away": "Fenerbahçe",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-konyaspor-eyupspor",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Konyaspor",
-      "away": "Eyüpspor",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-samsunspor-gaziantep-fk",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Samsunspor",
-      "away": "Gaziantep FK",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
-    },
-    {
-      "id": "sl-2026-16-trabzonspor-kocaelispor",
-      "league": "Trendyol Süper Lig",
-      "week": 16,
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "source": "TFF",
-      "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
-      "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-      "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-      "kickoff": "",
-      "status": "unscheduled",
-      "competition": "super_lig"
     },
     {
       "id": "sl-2026-17-alanyaspor-basaksehir",
@@ -68079,7 +68797,7 @@
     {
       "id": "cerny",
       "name": "Cerny",
-      "comment_count": 40
+      "comment_count": 42
     },
     {
       "id": "gabriel-sara",
@@ -68102,7 +68820,7 @@
     {
       "id": "kante",
       "name": "Kante",
-      "comment_count": 35,
+      "comment_count": 36,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG/500px-N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -68185,7 +68903,7 @@
     {
       "id": "skriniar",
       "name": "Skriniar",
-      "comment_count": 39,
+      "comment_count": 40,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -68203,13 +68921,13 @@
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 78,
+      "comment_count": 79,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 99,
+      "comment_count": 103,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
