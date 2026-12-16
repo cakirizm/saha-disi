@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:45:02.649173+00:00",
+  "generated_at": "2026-12-16T06:37:10.782302+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -168,6 +168,17 @@
       "photoURL": null
     },
     {
+      "id": "gokhan-german",
+      "name": "Gökhan German",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "GG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "mustafa-culcu",
       "name": "Mustafa Çulcu",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -178,17 +189,6 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
     },
     {
       "id": "fatih-dogan",
@@ -258,6 +258,18 @@
       "photoURL": null
     },
     {
+      "id": "alen-markaryan",
+      "name": "Alen Markaryan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Çoklu kulüp kaynak taraması",
+      "avatar": "AM",
+      "focusTeams": [
+        "Beşiktaş",
+        "Trabzonspor"
+      ],
+      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "id": "hatice-yucel",
       "name": "Hatice Yücel",
       "role": "Futbol yorumcusu / muhabir",
@@ -278,18 +290,6 @@
         "Genel"
       ],
       "photoURL": null
-    },
-    {
-      "id": "alen-markaryan",
-      "name": "Alen Markaryan",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Çoklu kulüp kaynak taraması",
-      "avatar": "AM",
-      "focusTeams": [
-        "Beşiktaş",
-        "Trabzonspor"
-      ],
-      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "omer-gursoy",
@@ -57663,7 +57663,7 @@
       "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
-      "match_id": null,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
@@ -57690,7 +57690,7 @@
       "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
-      "match_id": null,
+      "match_id": "sl-2026-14-basaksehir-fenerbahce",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
@@ -62281,7 +62281,7 @@
       "confidence": 98,
       "status": "verified_direct_quote",
       "verbatim": true,
-      "match_id": null,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
@@ -62308,7 +62308,7 @@
       "confidence": 98,
       "status": "verified_direct_quote",
       "verbatim": true,
-      "match_id": null,
+      "match_id": "sl-2026-15-gaziantep-fk-besiktas",
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
@@ -62845,7 +62845,115 @@
       "image_kind": null
     },
     {
-      "id": 74917,
+      "id": 74858,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-16T07:00:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ve bunlardan hariç bildiğim en net konulardan biri de takımlar iyi gittiği zaman futbol seyircisinin hızla çoğaldığı, statların bu çoğalmaya yetmediğidir...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/su-bilet-krizi-dedikleri/haber-1722801",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/su-bilet-krizi-dedikleri/haber-1722801",
+        "published_at": "2026-12-16T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74861,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-16T07:00:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Futbol sanayisine esir düşmüş kulüplerin içindeki durumu bir nebze anlayabilirim tabii ki ama, Deplasmana çıkıldığında bana ciddi taraftar desteği lazımken aynı fikirden yürümeyi kabul edemem....Adını bilet krizi deyip geçiştirmeyi de asla kabul edemem...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/su-bilet-krizi-dedikleri/haber-1722801",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/su-bilet-krizi-dedikleri/haber-1722801",
+        "published_at": "2026-12-16T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 74964,
+      "commentator": "gokhan-german",
+      "date": "2026-12-16T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Sakatlık sorunları yaşayan temsilcimizde eksiklere Malcolm ve Ercan da eklenince Efes 9 kişilik bir rotasyon kullanmak zorunda kaldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-kendine-geldi-2648324",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-kendine-geldi-2648324",
+        "published_at": "2026-12-16T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 74968,
+      "commentator": "gokhan-german",
+      "date": "2026-12-16T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Fernando ve Sariç’in yanı sıra Payne’in asistleri ve Lloyd’un devreye girmesi ile farkı bir ara 19 sayıya (78-59) kadar çıkaran temsilcimiz bu sezonki 7. galibiyetini aldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-kendine-geldi-2648324",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-kendine-geldi-2648324",
+        "published_at": "2026-12-16T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 75270,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -62875,7 +62983,7 @@
       "image_kind": null
     },
     {
-      "id": 74919,
+      "id": 75272,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -62905,7 +63013,7 @@
       "image_kind": null
     },
     {
-      "id": 74920,
+      "id": 75273,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
