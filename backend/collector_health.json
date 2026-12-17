@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T06:00:23.507645+00:00",
+  "generated_at": "2026-12-17T13:15:41.438301+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
     "successful": 84,
-    "candidates": 1741
+    "candidates": 1726
   },
   "sources": [
     {
@@ -362,7 +362,7 @@
     {
       "commentator": "songul-soysal",
       "source": "Fanatik",
-      "candidates": 32,
+      "candidates": 24,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -636,7 +636,7 @@
       "source": "CNBC-e · Saha ve Ötesi",
       "candidates": 0,
       "ok": false,
-      "error": "HTTP Error 404: Not Found",
+      "error": "HTTP Error 403: Forbidden",
       "kind": "web"
     },
     {
