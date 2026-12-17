@@ -817,14 +817,15 @@
     "home": "Crvena Zvezda",
     "away": "Trabzonspor",
     "kickoff": "2026-12-17T20:00:00+00:00",
-    "home_score": null,
-    "away_score": null,
+    "home_score": 2,
+    "away_score": 1,
     "home_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50069.png",
     "away_logo_url": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52731.png",
     "image_url": null,
     "source": "UEFA",
     "source_url": "https://www.uefa.com/match/2050404/",
-    "venue": "Stadion Rajko Mitić"
+    "venue": "Stadion Rajko Mitić",
+    "status": "finished"
   },
   {
     "id": "ucl-2027-2049667",
