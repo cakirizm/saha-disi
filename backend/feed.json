@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:12:30.544764+00:00",
+  "generated_at": "2026-12-17T06:00:47.441103+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -157,22 +157,22 @@
       "photoURL": null
     },
     {
-      "id": "emre-bol",
-      "name": "Emre Bol",
+      "id": "gokhan-german",
+      "name": "Gökhan German",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
+      "avatar": "GG",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
+      "id": "emre-bol",
+      "name": "Emre Bol",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
+      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
@@ -56781,60 +56781,6 @@
       "inherited_team": "Trabzonspor"
     },
     {
-      "id": 62091,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-07T06:50:14+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Salah topu ayağına alıp, kıvrak çalımlar atmaya başladığı anda herkes aynı duygularda birleşiyor: 'Bu pozisyon gol olacak!' Dün de Akyazı'da statı dolduran bordo-mavili taraftarlar, tarihi bir gole daha tanıklık ettiler.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/07/buyuk-lider-salah",
-      "image_url": null,
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/07/buyuk-lider-salah",
-        "published_at": "2026-12-07T06:50:14+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 62095,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-07T06:40:48+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Maç yorumu",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Trabzonspor yakaladığı müthiş galibiyet serisi ile hem rekorlar kırıyor, hem de şampiyonluk yarışına iyice ağırlığını koyuyor.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
-        "published_at": "2026-12-07T06:40:48+03:00"
-      },
-      "image_kind": null
-    },
-    {
       "id": 62129,
       "commentator": "alen-markaryan",
       "date": "2026-12-07T07:00:00+03:00",
@@ -57556,34 +57502,6 @@
         "published_at": "2026-12-07T06:50:14+03:00"
       },
       "image_kind": "verified_portrait"
-    },
-    {
-      "id": 63353,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-07T06:50:14+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Ali Habeşoğlu da attığı şık golün dışında, direkten dönen kafa vuruşu ve hareketli oyunu ile hücuma büyük keyif kattı.",
-      "source": "Fotomaç",
-      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/07/buyuk-lider-salah",
-      "image_url": null,
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/07/buyuk-lider-salah",
-        "published_at": "2026-12-07T06:50:14+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Trabzonspor"
     },
     {
       "id": 64027,
@@ -62953,7 +62871,203 @@
       "image_kind": null
     },
     {
-      "id": 76227,
+      "id": 75647,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-07T06:40:48+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Hem oynuyor, hem de takımını oynatıyor, gerçek bir lider oyuncu!",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/07/buyuk-lider-salah",
+        "published_at": "2026-12-07T06:40:48+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 75754,
+      "commentator": "gokhan-german",
+      "date": "2026-12-17T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Gabriel’in yanı sıra Walker, Ziziç ve Metecan’dan da yoksun bir kadro ile 5 maçtır kazanan Milano karşısına çıkan ekibimiz oyuna yine çok kötü başladı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/kartal-denedi-ama-olmadi-2648434",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/kartal-denedi-ama-olmadi-2648434",
+        "published_at": "2026-12-17T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 75757,
+      "commentator": "gokhan-german",
+      "date": "2026-12-17T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Morgan kullandığı 4 üçlükte de isabet bulunca Beşiktaş geriden gelip 74-71 öne geçmesine rağmen son 5 dakikayı çok kötü oynadı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/kartal-denedi-ama-olmadi-2648434",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/kartal-denedi-ama-olmadi-2648434",
+        "published_at": "2026-12-17T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 75890,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-17T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Haliyle Thomas Reis’ın oyuncu tercihleri kadar oyunun hangi bölümünde ne kadar risk alacağı da önemli.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/trabzonspor-buradan-birakmaz-2648442",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/trabzonspor-buradan-birakmaz-2648442",
+        "published_at": "2026-12-17T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 75892,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-17T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Konferans Ligi’nde bugüne kadar mükemmele yakın bir performans sergileyen Trabzonspor’un bu çizgisini sürdüreceği kanaatindeyim.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/trabzonspor-buradan-birakmaz-2648442",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/trabzonspor-buradan-birakmaz-2648442",
+        "published_at": "2026-12-17T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 76069,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-17T06:50:19+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Turkuvaz Medya olarak düzenlediğimiz Spor Zirvesi ve Fotomaç Süper Lig’in En İyileri Ödül töreni; futbol ve spor dünyasının dev isimlerini bir araya getirdi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/17/tesekkurler-buyuk-futbol-ailesi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/17/tesekkurler-buyuk-futbol-ailesi",
+        "published_at": "2026-12-17T06:50:19+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 76075,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-17T06:50:19+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen",
+        "Leao"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ödüllerini almak için ödül törenimize katılan Galatasaray'ın dünya yıldızı Victor Osimhen ve Rafael Leao büyük ilgi odağı oldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/17/tesekkurler-buyuk-futbol-ailesi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/17/tesekkurler-buyuk-futbol-ailesi",
+        "published_at": "2026-12-17T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 76218,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -62983,7 +63097,7 @@
       "image_kind": null
     },
     {
-      "id": 76229,
+      "id": 76220,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -63013,7 +63127,7 @@
       "image_kind": null
     },
     {
-      "id": 76230,
+      "id": 76221,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -68946,7 +69060,7 @@
     {
       "id": "leao",
       "name": "Leao",
-      "comment_count": 52
+      "comment_count": 53
     },
     {
       "id": "muriqi",
@@ -68981,7 +69095,7 @@
     {
       "id": "osimhen",
       "name": "Osimhen",
-      "comment_count": 82,
+      "comment_count": 83,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
