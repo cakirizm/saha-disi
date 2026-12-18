@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:25:26.196033+00:00",
+  "generated_at": "2026-12-18T09:44:14.543123+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -101,6 +101,17 @@
       "photoURL": null
     },
     {
+      "id": "olcay-cakir",
+      "name": "Olcay Çakır",
+      "role": "Trabzonspor muhabiri / yorumcu",
+      "primarySource": "Trabzonspor kaynak taraması",
+      "avatar": "OÇ",
+      "focusTeams": [
+        "Trabzonspor"
+      ],
+      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "id": "turgay-demir",
       "name": "Turgay Demir",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -133,17 +144,6 @@
         "Galatasaray"
       ],
       "photoURL": null
-    },
-    {
-      "id": "olcay-cakir",
-      "name": "Olcay Çakır",
-      "role": "Trabzonspor muhabiri / yorumcu",
-      "primarySource": "Trabzonspor kaynak taraması",
-      "avatar": "OÇ",
-      "focusTeams": [
-        "Trabzonspor"
-      ],
-      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "sinan-vardar",
@@ -358,17 +358,6 @@
       "photoURL": null
     },
     {
-      "id": "burak-ozdemir",
-      "name": "Burak Özdemir",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "BÖ",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "id": "ulas-ozdemir",
       "name": "Ulaş Özdemir",
       "role": "Futbol yorumcusu / muhabir",
@@ -378,6 +367,17 @@
         "Genel"
       ],
       "photoURL": null
+    },
+    {
+      "id": "burak-ozdemir",
+      "name": "Burak Özdemir",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "BÖ",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burak_Oezdemir.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "arda-erol",
@@ -63096,60 +63096,6 @@
       "image_kind": null
     },
     {
-      "id": 77051,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-17T20:25:14+03:00",
-      "team": null,
-      "players": [],
-      "topic": "Hakem / VAR",
-      "type": "referee",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "O yüzden maç sonuçlarından daha önemli bir gerçek varsa o da zalim futbolcu görüntüleri ve suç ortağı hakemlerdir.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/18/laf-olsun-diye",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/18/laf-olsun-diye",
-        "published_at": "2026-12-17T20:25:14+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 77055,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-17T20:25:14+03:00",
-      "team": null,
-      "players": [],
-      "topic": "Hakem / VAR",
-      "type": "referee",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "Asıl suçlu bu ortamı yaratan ve kendilerine ölümcül şölen düzenleyen hakemler.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/18/laf-olsun-diye",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/18/laf-olsun-diye",
-        "published_at": "2026-12-17T20:25:14+03:00"
-      },
-      "image_kind": null
-    },
-    {
       "id": 77086,
       "commentator": "iskender-gunen",
       "date": "2026-12-18T02:09:52+03:00",
@@ -63172,7 +63118,7 @@
         "method": "columnist_byline",
         "speaker_id": "iskender-gunen",
         "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/18/trabzonspor-icin-mart-ayi-onemli",
-        "published_at": "2026-12-18T02:09:52+03:00"
+        "published_at": "2026-12-18T06:40:50+03:00"
       },
       "image_kind": null,
       "inherited_team": "Trabzonspor"
@@ -63200,7 +63146,7 @@
         "method": "columnist_byline",
         "speaker_id": "iskender-gunen",
         "url": "https://www.aspor.com.tr/yazarlar/iskender-gunen/2026/12/18/trabzonspor-icin-mart-ayi-onemli",
-        "published_at": "2026-12-18T02:09:52+03:00"
+        "published_at": "2026-12-18T06:40:50+03:00"
       },
       "image_kind": null
     },
@@ -63227,7 +63173,7 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/18/kral-adamsin",
-        "published_at": "2026-12-18T01:47:44+03:00"
+        "published_at": "2026-12-18T06:40:50+03:00"
       },
       "image_kind": null
     },
@@ -63254,80 +63200,132 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/18/kral-adamsin",
-        "published_at": "2026-12-18T01:47:44+03:00"
+        "published_at": "2026-12-18T06:40:50+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 77163,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-18T01:47:06+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Hakem / VAR",
-      "type": "referee",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "Çocukluk arkadaşları futbolcu olmak isterken o hakemliğe hevesliydi ve 16 yaşında hakem oldu.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
-        "published_at": "2026-12-18T01:47:06+03:00"
-      },
-      "image_kind": "verified_portrait",
-      "inherited_team": "Trabzonspor"
-    },
-    {
-      "id": 77165,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-18T01:47:06+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Hakem / VAR",
-      "type": "referee",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "11'de Cabral-Bukari mücadelesinde Kızılyıldız penaltı bekledi, devam kararı doğru.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
-        "published_at": "2026-12-18T01:47:06+03:00"
-      },
-      "image_kind": "verified_portrait",
-      "inherited_team": "Trabzonspor"
-    },
-    {
-      "id": 77307,
-      "commentator": "sinan-vardar",
-      "date": "2026-12-17T20:36:52+03:00",
+      "id": 77712,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-18T06:50:19+03:00",
       "team": null,
       "players": [],
       "topic": "Genel yorum",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "Futbolla ilgili saygı duyduğum isimler arasında Serpil Hamdi Tüzün'ü, Rahmetli Gündüz Tekin Onay'ı, Şener Erzik'i ve Abdullah Kiğılı'yı saymak isterim.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
+      "summary": "Türkiye'de futbol kendi halinde değer buluyor ama insani duygular her hafta biraz daha kayboluyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/18/laf-olsun-diye",
       "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/18/laf-olsun-diye",
+        "published_at": "2026-12-18T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 77717,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Çünkü bileğe basma modasını zalim futbolcular kadar çapsız hakemler başlattı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/18/laf-olsun-diye",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/18/laf-olsun-diye",
+        "published_at": "2026-12-18T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 77816,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Trabzonspor Salah gibi bir yıldızından, Fabinho gibi kıymetli oyuncusundan yoksun kadrosuyla oyuna savunma ağırlıklı, kontrollü ve sakin başladı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+        "published_at": "2026-12-18T06:50:19+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 77817,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Kaliteli kadroya sahip Trabzonspor sabırlı oyunla ilk yarının sonunda golü buldu, devreyi önde kapattı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+        "published_at": "2026-12-18T06:50:19+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 77819,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-18T06:40:50+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Trabzonspor mağlubiyete rağmen ilk 8'e kalarak Ankara'da yeni yapılan stadyumda oynanacak Konferans Ligi finaline \"ben varım\" dedi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "confidence": 98,
       "status": "verified_direct_quote",
       "verbatim": true,
@@ -63335,27 +63333,27 @@
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
-        "speaker_id": "sinan-vardar",
-        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
-        "published_at": "2026-12-17T20:36:52+03:00"
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/18/kaliteli-hakem-degil",
+        "published_at": "2026-12-18T06:40:50+03:00"
       },
-      "image_kind": null
+      "image_kind": "verified_portrait"
     },
     {
-      "id": 77312,
+      "id": 77962,
       "commentator": "sinan-vardar",
-      "date": "2026-12-17T20:36:52+03:00",
-      "team": "Galatasaray",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": null,
       "players": [],
       "topic": "Genel yorum",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "Fakat son aldığımız habere göre Galatasaray'ın borcu 1 milyar euro.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
+      "summary": "Örnekler vererek, tespitlerimi paylaşarak futbol kamuoyunu uyandırmaya çalıştım.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -63363,28 +63361,53 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "sinan-vardar",
-        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
-        "published_at": "2026-12-17T20:36:52+03:00"
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
+        "published_at": "2026-12-18T06:50:19+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 77394,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-18T02:16:04+03:00",
-      "team": "Trabzonspor",
-      "players": [
-        "Onuachu"
-      ],
+      "id": 77965,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": null,
+      "players": [],
       "topic": "Genel yorum",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "İlk yarıda Mustafa Eskihellaç, Onuachu ve Saviolo ile net pozisyonlara girmiştik.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/18/oyundan-koptuk",
+      "summary": "Şampiyonlar Ligi gelirlerini, yayın gelirlerini, şampiyonluk gelirlerini bir araya toplayın.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/18/bindik-bir-alamete-gidiyoruz-kiyamete",
+        "published_at": "2026-12-18T06:50:19+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 78045,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-18T06:50:19+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Orta sahada ise Folcarelli'nin savaşçı futboluyla Kızılyıldız'a çok fazla hücum şansı vermedi.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/18/oyundan-koptuk",
+      "image_url": null,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -63392,29 +63415,27 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/18/oyundan-koptuk",
-        "published_at": "2026-12-18T02:16:04+03:00"
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/18/oyundan-koptuk",
+        "published_at": "2026-12-18T06:50:19+03:00"
       },
       "image_kind": null,
       "inherited_team": "Trabzonspor"
     },
     {
-      "id": 77396,
+      "id": 78047,
       "commentator": "zeki-uzundurukan",
-      "date": "2026-12-18T02:16:04+03:00",
+      "date": "2026-12-18T06:50:19+03:00",
       "team": "Trabzonspor",
-      "players": [
-        "Muçi"
-      ],
-      "topic": "Genel yorum",
-      "type": "opinion",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
       "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Muçi'nin sağdan ortasında savunmadan seken topu önünde bulan Folcarelli, gelişine bir vuruşla topu ağlara gönderdi.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/18/oyundan-koptuk",
+      "strength": 7,
+      "summary": "Ama bu pozisyon golümüzün de habercisi oldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/18/oyundan-koptuk",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -63422,14 +63443,234 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/18/oyundan-koptuk",
-        "published_at": "2026-12-18T02:16:04+03:00"
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/18/oyundan-koptuk",
+        "published_at": "2026-12-18T06:50:19+03:00"
       },
       "image_kind": null,
       "inherited_team": "Trabzonspor"
     },
     {
-      "id": 77997,
+      "id": 78183,
+      "commentator": "gokhan-german",
+      "date": "2026-12-18T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ama ekibimiz her kadar çift haneli farklara ulaşsa da normal savunma performansından uzak kalınca konuk ekip süreli skorun içinde kalmayı başardı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/11-zafer-haftasi-2648548",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/11-zafer-haftasi-2648548",
+        "published_at": "2026-12-18T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 78185,
+      "commentator": "gokhan-german",
+      "date": "2026-12-18T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Daha iyi savunma yapan hücumda Tucker önderliğinde harika bir performans sergileyip 98 sayıya ulaşan Fenerbahçe salondan 13 farkla galip ayrılıp üst üste 5. galibiyetini aldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/11-zafer-haftasi-2648548",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/11-zafer-haftasi-2648548",
+        "published_at": "2026-12-18T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 78323,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-18T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Sakatlıktan dönen oyuncuların katılımıyla ön tarafta artan kalite, oyunun ritmini ve seyir zevkini nasıl değiştirdi, hep birlikte gördük.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/maglubiyetin-otesinde-2648552",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/maglubiyetin-otesinde-2648552",
+        "published_at": "2026-12-18T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 78324,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-18T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Trabzonspor ideal kadrosuna yaklaştığında hem şampiyonluğun hem de Konferans Ligi kupasının en güçlü adaylarından biri olacağını bir kez daha hissettirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/maglubiyetin-otesinde-2648552",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/maglubiyetin-otesinde-2648552",
+        "published_at": "2026-12-18T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 78496,
+      "commentator": "aksal-yavuz",
+      "date": "2026-12-18T07:00:59+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Ona rağmen, ilk bir saatlik dilimde Kızılyıldız’a bir pozisyon vermişsiniz, 1-0 da öne geçmişsiniz, iyi oynarken hiç gerek yokken zincirleme hatayla topu rakibe teslim edip golü yiyorsunuz.",
+      "source": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/ayaklariniza-saglik-cocuklar-7724135",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "aksal-yavuz",
+        "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/ayaklariniza-saglik-cocuklar-7724135",
+        "published_at": "2026-12-18T07:00:59+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 78498,
+      "commentator": "aksal-yavuz",
+      "date": "2026-12-18T07:00:59+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Neyse ki Trabzonsporluların korktuğu olmadı, bir başka deyişle bayağı eksik kadroyla sahaya çıkan bordo-mavili takım mağlup olmasına rağmen Konferans Ligi’nde ilk 8’e kalmayı başardı.",
+      "source": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/ayaklariniza-saglik-cocuklar-7724135",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "aksal-yavuz",
+        "url": "https://www.milliyet.com.tr/skorer/aksal-yavuz/ayaklariniza-saglik-cocuklar-7724135",
+        "published_at": "2026-12-18T07:00:59+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 78606,
+      "commentator": "ulas-ozdemir",
+      "date": "2026-12-18T06:57:41+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Belgrad'da Kızılyıldız gibi kendi sahasında son derece güçlü, köklü bir Avrupa kültürüne sahip rakibin karşısına Salah ve Fabinho gibi iki önemli oyuncusundan yoksun çıktı Trabzonspor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/18/hikaye-yeniden",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ulas-ozdemir",
+        "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/18/hikaye-yeniden",
+        "published_at": "2026-12-18T06:57:41+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 78611,
+      "commentator": "ulas-ozdemir",
+      "date": "2026-12-18T06:57:41+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "positive",
+      "strength": 8,
+      "summary": "Sakat oyuncuların dönüşü, devre arasında yapılacak doğru transferler ve kadro derinliğinin artırılmasıyla Trabzonspor, Avrupa sahnesine çok daha güçlü çıkabilir.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/18/hikaye-yeniden",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ulas-ozdemir",
+        "url": "https://www.takvim.com.tr/yazarlar/ulas-ozdemir/2026/12/18/hikaye-yeniden",
+        "published_at": "2026-12-18T06:57:41+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 78643,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -63459,7 +63700,7 @@
       "image_kind": null
     },
     {
-      "id": 77999,
+      "id": 78645,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -63489,7 +63730,7 @@
       "image_kind": null
     },
     {
-      "id": 78000,
+      "id": 78646,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -69435,7 +69676,7 @@
     {
       "id": "muci",
       "name": "Muçi",
-      "comment_count": 39,
+      "comment_count": 38,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ernest_Mu%C3%A7i_with_Be%C5%9Fikta%C5%9F.jpg/500px-Ernest_Mu%C3%A7i_with_Be%C5%9Fikta%C5%9F.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -69447,7 +69688,7 @@
     {
       "id": "onuachu",
       "name": "Onuachu",
-      "comment_count": 50,
+      "comment_count": 49,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/7/71/Paul_Onuachu_2025_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
