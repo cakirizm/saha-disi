@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:35:32.010467+00:00",
+  "generated_at": "2026-12-19T06:20:35.071389+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -169,22 +169,22 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
+      "id": "emre-bol",
+      "name": "Emre Bol",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
+      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "emre-bol",
-      "name": "Emre Bol",
+      "id": "gokhan-german",
+      "name": "Gökhan German",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
+      "avatar": "GG",
       "focusTeams": [
         "Genel"
       ],
@@ -314,17 +314,6 @@
       "photoURL": null
     },
     {
-      "id": "serkan-yetismisoglu",
-      "name": "Serkan Yetişmişoğlu",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "abdullah-ercan",
       "name": "Abdullah Ercan",
       "role": "Futbol yorumcusu / muhabir",
@@ -334,6 +323,17 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "serkan-yetismisoglu",
+      "name": "Serkan Yetişmişoğlu",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "SY",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
     },
     {
       "id": "engin-saydam",
@@ -63754,7 +63754,7 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
-        "published_at": "2026-12-19T00:57:10+03:00"
+        "published_at": "2026-12-19T06:40:53+03:00"
       },
       "image_kind": null
     },
@@ -63784,34 +63784,7 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
-        "published_at": "2026-12-19T00:57:10+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 79836,
-      "commentator": "emre-bol",
-      "date": "2026-12-18T23:57:18+03:00",
-      "team": "Kasımpaşa",
-      "players": [],
-      "topic": "Teknik Direktör",
-      "type": "coaching",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Herhalde Emre hocanın tek rakip analizi yaptırmaya gerek görmediği maç Kasımpaşa'dır.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "emre-bol",
-        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
-        "published_at": "2026-12-18T23:57:18+03:00"
+        "published_at": "2026-12-19T06:40:53+03:00"
       },
       "image_kind": null
     },
@@ -63840,65 +63813,9 @@
         "method": "columnist_byline",
         "speaker_id": "emre-bol",
         "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
-        "published_at": "2026-12-18T23:57:18+03:00"
+        "published_at": "2026-12-19T06:40:53+03:00"
       },
       "image_kind": null
-    },
-    {
-      "id": 80051,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-19T00:02:16+03:00",
-      "team": "Kasımpaşa",
-      "players": [],
-      "topic": "Genel yorum",
-      "type": "hot_take",
-      "sentiment": "neutral",
-      "strength": 10,
-      "summary": "Kasımpaşa asla öyle hafife alınacak bir takım değil.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
-        "published_at": "2026-12-19T00:02:16+03:00"
-      },
-      "image_kind": "verified_portrait"
-    },
-    {
-      "id": 80053,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-19T00:02:16+03:00",
-      "team": "Fenerbahçe",
-      "players": [
-        "Greenwood"
-      ],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Greenwood kanada, İrfan Can merkeze geçince Fenerbahçe biraz olsun hareketlenir gibi oldu.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
-        "published_at": "2026-12-19T00:02:16+03:00"
-      },
-      "image_kind": "verified_portrait"
     },
     {
       "id": 80086,
@@ -63923,7 +63840,7 @@
         "method": "columnist_byline",
         "speaker_id": "omer-urundul",
         "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
-        "published_at": "2026-12-19T00:58:12+03:00"
+        "published_at": "2026-12-19T06:40:53+03:00"
       },
       "image_kind": null
     },
@@ -63952,25 +63869,226 @@
         "method": "columnist_byline",
         "speaker_id": "omer-urundul",
         "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
-        "published_at": "2026-12-19T00:58:12+03:00"
+        "published_at": "2026-12-19T06:40:53+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 80187,
+      "id": 80264,
+      "commentator": "cem-dizdar",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Oğuz Aydın"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İlk devresinde gerek top kullanımı gerek Archie Brown, Oğuz Aydın hattı üzerinden sol kanat bindirmeleriyle Fenerbahçe oyunun hakimiydi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/kaybeden-belli-2648693",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/kaybeden-belli-2648693",
+        "published_at": "2026-12-19T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80267,
+      "commentator": "cem-dizdar",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Oğuz Aydın"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İşin enteresanı devre arasında çalışan tek kanat için “Oğuz Aydın sorumluluk almalı” diyenleri duydum televizyonda.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/kaybeden-belli-2648693",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "cem-dizdar",
+        "url": "https://www.fanatik.com.tr/yazarlar/cem-dizdar/kaybeden-belli-2648693",
+        "published_at": "2026-12-19T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80342,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Fenerbahçe’nin hücumdaki en yetenekli ismi Greenwood.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/rulet-de-kurtarmadi-2648701",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/rulet-de-kurtarmadi-2648701",
+        "published_at": "2026-12-19T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80344,
+      "commentator": "serkan-akcan",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Rakipler ikili sıkıştırmalarla Greenwood’u oyundan uzaklaştırdığında Fenerbahçe’nin hücumu da aksıyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/rulet-de-kurtarmadi-2648701",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-akcan",
+        "url": "https://www.fanatik.com.tr/yazarlar/serkan-akcan/rulet-de-kurtarmadi-2648701",
+        "published_at": "2026-12-19T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80411,
+      "commentator": "emre-bol",
+      "date": "2026-12-19T06:50:22+03:00",
+      "team": null,
+      "players": [
+        "Skriniar"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Mert Müldür'ün aldığı topu tekrar sürekli Skriniar'a vermesi çok sinir bozucuydu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/12/19/ya-sabir",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/12/19/ya-sabir",
+        "published_at": "2026-12-19T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80621,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T06:50:22+03:00",
+      "team": null,
+      "players": [
+        "Kante"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İlk çeyrekte Vedat ve Kante ile pozisyon buldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+        "published_at": "2026-12-19T06:50:22+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 80624,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T06:50:22+03:00",
+      "team": "Kasımpaşa",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Kasımpaşa savunması bütün ortaları kolayca uzaklaştırdı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+        "published_at": "2026-12-19T06:50:22+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 80756,
       "commentator": "serkan-yetismisoglu",
-      "date": "2026-12-18T23:48:55+03:00",
+      "date": "2026-12-19T06:50:22+03:00",
       "team": null,
       "players": [],
       "topic": "Oyuncu Performansı",
       "type": "player",
       "sentiment": "neutral",
       "strength": 7,
-      "summary": "Kral Iheanacho ile Saranic, Boutrah ve Baker ile girdiği pozisyonlarda kaleci, Cihan'a takılan Bursaspor, 45+3'te Saranic'in güzel golüyle soyunma odasına üstün girdi.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+      "summary": "Defanstan dönen sol şutunun ardından bu kez sağıyla ağları gören 23 yaşındaki Hırvat kanat oyuncusu, ilk golünü attı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -63978,40 +64096,209 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "serkan-yetismisoglu",
-        "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
-        "published_at": "2026-12-18T23:48:55+03:00"
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+        "published_at": "2026-12-19T06:50:22+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 80192,
+      "id": 80757,
       "commentator": "serkan-yetismisoglu",
-      "date": "2026-12-18T23:48:55+03:00",
+      "date": "2026-12-19T06:50:22+03:00",
       "team": null,
       "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İkinci yarıya da atak giren Timsah, Lincoln'un asistinde Botrah'ın ceza sahasından soluyla kapalı köşeden attığı golle skoru 2-0 yapıp rahatladı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-yetismisoglu",
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+        "published_at": "2026-12-19T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80942,
+      "commentator": "deniz-coban",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Skriniar"
+      ],
       "topic": "Hakem / VAR",
       "type": "referee",
       "sentiment": "neutral",
       "strength": 8,
-      "summary": "88'de attığı gol ofsayt gerekçesiyle sayılmayan Kral Iheanacho, bu sezon Bandırma maçından sonra 2. kez gol atamadı.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+      "summary": "37. dakikada Ayberk ve Skriniar arasındaki ikili mücadelede Fenerbahçeli oyuncular penaltı bekledi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710",
+        "published_at": "2026-12-19T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80944,
+      "commentator": "deniz-coban",
+      "date": "2026-12-19T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Maç boyunca 4 kez sarı kartına başvuran Ergün’ün; Greenwood, Hajradinovic ve Benedyczak’a gösterdiği sarı kartlar doğruydu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710",
+      "image_url": null,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
-        "speaker_id": "serkan-yetismisoglu",
-        "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
-        "published_at": "2026-12-18T23:48:55+03:00"
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/rahat-yonetim-2648710",
+        "published_at": "2026-12-19T06:59:00+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 80880,
+      "id": 81244,
+      "commentator": "emre-bol",
+      "date": "2026-12-19T06:50:22+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Emre hoca son dönemlerde Greenwood ve İrfan Can'ı yer değiştirerek oynatıyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/12/19/ya-sabir",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.fotomac.com.tr/yazarlar/emre_bol/2026/12/19/ya-sabir",
+        "published_at": "2026-12-19T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 81325,
+      "commentator": "abdullah-ercan",
+      "date": "2026-12-19T07:03:04+03:00",
+      "team": "Kasımpaşa",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kasımpaşa maçında 77. dakikada beş oyuncu değişikliği yapıldı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/12/19/ikinci-devre-degisim-sart",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/12/19/ikinci-devre-degisim-sart",
+        "published_at": "2026-12-19T07:03:04+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 81329,
+      "commentator": "abdullah-ercan",
+      "date": "2026-12-19T07:03:04+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Sarı-lacivertlilerin transferde mutlaka adım atması gerekiyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/12/19/ikinci-devre-degisim-sart",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2026/12/19/ikinci-devre-degisim-sart",
+        "published_at": "2026-12-19T07:03:04+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "transfer_status": "reported"
+    },
+    {
+      "id": 81361,
+      "commentator": "lutfi-albayrak",
+      "date": "2026-12-19T07:03:04+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir kadın saçını boyatıyorsa hayatında birtakım değişiklikler yapmak istiyordur.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/sac-rengine-gore-kadinlarin-ruh-halleri-6577018",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "lutfi-albayrak",
+        "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/sac-rengine-gore-kadinlarin-ruh-halleri-6577018",
+        "published_at": "2026-12-19T07:03:04+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 81438,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -64041,7 +64328,7 @@
       "image_kind": null
     },
     {
-      "id": 80882,
+      "id": 81440,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -64071,7 +64358,7 @@
       "image_kind": null
     },
     {
-      "id": 80883,
+      "id": 81441,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -69976,7 +70263,7 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 78,
+      "comment_count": 81,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -69988,7 +70275,7 @@
     {
       "id": "kante",
       "name": "Kante",
-      "comment_count": 37,
+      "comment_count": 38,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG/500px-N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -70047,7 +70334,7 @@
     {
       "id": "oguz-aydin",
       "name": "Oğuz Aydın",
-      "comment_count": 15,
+      "comment_count": 17,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG/500px-O%C4%9Fuz_Ayd%C4%B1n_70_Fenerbah%C3%A7e_20260805_%281%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -70071,7 +70358,7 @@
     {
       "id": "skriniar",
       "name": "Skriniar",
-      "comment_count": 40,
+      "comment_count": 42,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Milan_%C5%A0kriniar_37_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
