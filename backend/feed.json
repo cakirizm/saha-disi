@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:18:31.888513+00:00",
+  "generated_at": "2026-12-19T00:35:32.010467+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -101,6 +101,17 @@
       "photoURL": null
     },
     {
+      "id": "omer-urundul",
+      "name": "Ömer Üründül",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖÜ",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "olcay-cakir",
       "name": "Olcay Çakır",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -119,17 +130,6 @@
       "avatar": "TD",
       "focusTeams": [
         "Beşiktaş",
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "omer-urundul",
-      "name": "Ömer Üründül",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖÜ",
-      "focusTeams": [
         "Genel"
       ],
       "photoURL": null
@@ -157,17 +157,6 @@
       "photoURL": null
     },
     {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "mustafa-culcu",
       "name": "Mustafa Çulcu",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -178,6 +167,17 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "gokhan-german",
+      "name": "Gökhan German",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "GG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
     },
     {
       "id": "emre-bol",
@@ -314,6 +314,17 @@
       "photoURL": null
     },
     {
+      "id": "serkan-yetismisoglu",
+      "name": "Serkan Yetişmişoğlu",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "SY",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "abdullah-ercan",
       "name": "Abdullah Ercan",
       "role": "Futbol yorumcusu / muhabir",
@@ -343,17 +354,6 @@
       "avatar": "KY",
       "focusTeams": [
         "Beşiktaş"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "serkan-yetismisoglu",
-      "name": "Serkan Yetişmişoğlu",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "SY",
-      "focusTeams": [
-        "Genel"
       ],
       "photoURL": null
     },
@@ -63732,7 +63732,286 @@
       "image_kind": null
     },
     {
-      "id": 79846,
+      "id": 79658,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-19T00:57:10+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "F.Bahçe'nin orta saha ikilisi ve İrfan Can'ı da katarsak topa yüzde 60'ın üzerinde sahip olmasına rağmen rakibe karşı etkili bir set hücumu kuramadıklarını söylemek lazım.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
+        "published_at": "2026-12-19T00:57:10+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 79662,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-19T00:57:10+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Guendouzi",
+        "Kante"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kante ve Guendouzi çıkmış, takım üçlüye dönmüş, Lukaku, Vedat'ın yanında ve 30'un üzerinde orta yapan gol arayan bir F.Bahçe… Buna rağmen maçın en net pozisyonunu altı pasın içinden auta atan Kasımpaşalı Benedyczak yakaladı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/19/gemileri-yakti",
+        "published_at": "2026-12-19T00:57:10+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 79836,
+      "commentator": "emre-bol",
+      "date": "2026-12-18T23:57:18+03:00",
+      "team": "Kasımpaşa",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Herhalde Emre hocanın tek rakip analizi yaptırmaya gerek görmediği maç Kasımpaşa'dır.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
+        "published_at": "2026-12-18T23:57:18+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 79837,
+      "commentator": "emre-bol",
+      "date": "2026-12-18T23:57:18+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Emre hoca son dönemlerde Greenwood ve İrfancan'ı yer değiştirerek oynatıyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/19/ya-sabir",
+        "published_at": "2026-12-18T23:57:18+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80051,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T00:02:16+03:00",
+      "team": "Kasımpaşa",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Kasımpaşa asla öyle hafife alınacak bir takım değil.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+        "published_at": "2026-12-19T00:02:16+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 80053,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T00:02:16+03:00",
+      "team": "Fenerbahçe",
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Greenwood kanada, İrfan Can merkeze geçince Fenerbahçe biraz olsun hareketlenir gibi oldu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/19/standardi-yok",
+        "published_at": "2026-12-19T00:02:16+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 80086,
+      "commentator": "omer-urundul",
+      "date": "2026-12-19T00:58:12+03:00",
+      "team": "Kasımpaşa",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Tabii ki bunun yarattığı kargaşada o dakikalara kadar hücumda etkili oynayan Kasımpaşa 2 çok önemli pozisyon buldu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
+        "published_at": "2026-12-19T00:58:12+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80090,
+      "commentator": "omer-urundul",
+      "date": "2026-12-19T00:58:12+03:00",
+      "team": null,
+      "players": [
+        "Greenwood"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Nasıl oluyor da yapısına hiç uymadığı halde Greenwood'u orta sahada görevlendirmeye devam ediyor!",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-kasmpasa-fenerbahce",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-urundul",
+        "url": "https://www.aspor.com.tr/yazarlar/omer-urundul/2026/12/19/greenwood-10-numara-degil",
+        "published_at": "2026-12-19T00:58:12+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80187,
+      "commentator": "serkan-yetismisoglu",
+      "date": "2026-12-18T23:48:55+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kral Iheanacho ile Saranic, Boutrah ve Baker ile girdiği pozisyonlarda kaleci, Cihan'a takılan Bursaspor, 45+3'te Saranic'in güzel golüyle soyunma odasına üstün girdi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-yetismisoglu",
+        "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+        "published_at": "2026-12-18T23:48:55+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80192,
+      "commentator": "serkan-yetismisoglu",
+      "date": "2026-12-18T23:48:55+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "88'de attığı gol ofsayt gerekçesiyle sayılmayan Kral Iheanacho, bu sezon Bandırma maçından sonra 2. kez gol atamadı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-yetismisoglu",
+        "url": "https://www.aspor.com.tr/yazarlar/serkan-yetismisoglu/2026/12/19/timsah-yolu-yariladi",
+        "published_at": "2026-12-18T23:48:55+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 80880,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -63762,7 +64041,7 @@
       "image_kind": null
     },
     {
-      "id": 79848,
+      "id": 80882,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -63792,7 +64071,7 @@
       "image_kind": null
     },
     {
-      "id": 79849,
+      "id": 80883,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -66839,12 +67118,12 @@
       "away": "Göztepe",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 3,
+      "away_score": 0,
       "home_logo_url": "https://pbs.twimg.com/media/B8x-WXuCIAALv64.jpg",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
       "kickoff": "2026-12-18T20:00:00+03:00",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -66855,12 +67134,12 @@
       "away": "Fenerbahçe",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 0,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "kickoff": "2026-12-18T20:00:00+03:00",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -69697,19 +69976,19 @@
     {
       "id": "greenwood",
       "name": "Greenwood",
-      "comment_count": 75,
+      "comment_count": 78,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RonGreenwoodBP.JPG/500px-RonGreenwoodBP.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "guendouzi",
       "name": "Guendouzi",
-      "comment_count": 34,
+      "comment_count": 35,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Matt%C3%A9o_Guendouzi_6_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG/500px-Matt%C3%A9o_Guendouzi_6_Fenerbah%C3%A7e_20260805_%288%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "kante",
       "name": "Kante",
-      "comment_count": 36,
+      "comment_count": 37,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG/500px-N%27Golo_Kant%C3%A9_91_Fenerbah%C3%A7e_20260805_%282%29_%28cropped%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
