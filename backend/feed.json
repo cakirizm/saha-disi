@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:17:53.456520+00:00",
+  "generated_at": "2026-12-19T17:44:03.638832+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -64404,7 +64404,7 @@
       "image_kind": null
     },
     {
-      "id": 82600,
+      "id": 83611,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -64434,7 +64434,7 @@
       "image_kind": null
     },
     {
-      "id": 82602,
+      "id": 83613,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -64464,7 +64464,7 @@
       "image_kind": null
     },
     {
-      "id": 82603,
+      "id": 83614,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -67559,12 +67559,12 @@
       "away": "Erzurumspor",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 1,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
       "away_logo_url": "https://erzurumsporfk.org/wp-content/uploads/2025/08/erzurumsporfklogo.png",
       "kickoff": "2026-12-19T16:00:00+03:00",
-      "status": "awaiting_result",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -67580,7 +67580,7 @@
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
       "kickoff": "2026-12-19T19:00:00+03:00",
-      "status": "scheduled",
+      "status": "awaiting_result",
       "competition": "super_lig"
     },
     {
