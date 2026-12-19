@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:44:03.638832+00:00",
+  "generated_at": "2026-12-19T21:25:32.385351+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -258,6 +258,17 @@
       "photoURL": null
     },
     {
+      "id": "hatice-yucel",
+      "name": "Hatice Yücel",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "HY",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "alen-markaryan",
       "name": "Alen Markaryan",
       "role": "Futbol yorumcusu / muhabir",
@@ -268,17 +279,6 @@
         "Trabzonspor"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "id": "hatice-yucel",
-      "name": "Hatice Yücel",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
     },
     {
       "id": "omer-gursoy",
@@ -64404,7 +64404,115 @@
       "image_kind": null
     },
     {
-      "id": 83611,
+      "id": 82801,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T22:19:04+03:00",
+      "team": "Alanyaspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Alanyaspor önceki maçlarından farklı 4'lü savunma ile oynadı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/20/karaoglan-basariliydi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/20/karaoglan-basariliydi",
+        "published_at": "2026-12-19T22:19:04+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 82802,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-19T22:19:04+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Galatasaray geriden pasla çıkarken zaman zaman iyi baskı da yaptılar ancak bunu skora yansıtamadılar.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/20/karaoglan-basariliydi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/20/karaoglan-basariliydi",
+        "published_at": "2026-12-19T22:19:04+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 83228,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-19T19:54:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Eksik kadrosuna rağmen Lacivert-Beyazlılar, İtalyan ekibi Milano önünde, normal oyununu sahaya yansıtsa, skor farkı oluşmadan galibiyet için de şansı yüksek olurdu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/anadolu-efes-firsat-tepti-2648787",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/anadolu-efes-firsat-tepti-2648787",
+        "published_at": "2026-12-19T19:54:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83230,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-19T19:54:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Özellikle de son çeyreğe 10 sayı sığdıran kısa rotasyonunda Strazel’dan (16 sayıyla en skorer isim oldu) gelen katkı, Saric’in üçlüğü durumu 63-69’a getirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/anadolu-efes-firsat-tepti-2648787",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/anadolu-efes-firsat-tepti-2648787",
+        "published_at": "2026-12-19T19:54:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83621,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -64434,7 +64542,7 @@
       "image_kind": null
     },
     {
-      "id": 83613,
+      "id": 83623,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -64464,7 +64572,7 @@
       "image_kind": null
     },
     {
-      "id": 83614,
+      "id": 83624,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -67575,12 +67683,12 @@
       "away": "Alanyaspor",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 1,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
       "kickoff": "2026-12-19T19:00:00+03:00",
-      "status": "awaiting_result",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
