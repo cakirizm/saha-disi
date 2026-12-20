@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:27:14.063264+00:00",
+  "generated_at": "2026-12-20T18:30:15.632578+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -236,22 +236,22 @@
       "photoURL": "https://foto.haberler.com/haber/2025/08/09/ahmet-cakar-beyaz-futbol-da-neden-yok-18929458_8518_amp.jpg"
     },
     {
-      "id": "ender-bilgin",
-      "name": "Ender Bilgin",
+      "id": "hamit-turhan",
+      "name": "Hamit Turhan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
+      "avatar": "HT",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "hamit-turhan",
-      "name": "Hamit Turhan",
+      "id": "ender-bilgin",
+      "name": "Ender Bilgin",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HT",
+      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
@@ -65170,7 +65170,63 @@
       "image_kind": null
     },
     {
-      "id": 86355,
+      "id": 86593,
+      "commentator": "hamit-turhan",
+      "date": "2026-12-20T17:10:49+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ayrıca Vadi İstanbul'a ulaşımı sağlayan Havaray da dün akşamki gibi çalışmayınca taraftarın maç öncesi ve sonrası bir şeyler yiyip içmesi, sosyalleşmesi mümkün olmuyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/galatasaraya-soguk-dus-2648886",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hamit-turhan",
+        "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/galatasaraya-soguk-dus-2648886",
+        "published_at": "2026-12-20T17:10:49+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 86598,
+      "commentator": "hamit-turhan",
+      "date": "2026-12-20T17:10:49+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Takımın başarılarında çok önemli bir itici güç olan stadını doğru dürüst yönetemezsen, bakımını yapamazsan, ulaşımını sağlayamazsan, taraftarını konsolide edemezsin.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/galatasaraya-soguk-dus-2648886",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hamit-turhan",
+        "url": "https://www.fanatik.com.tr/yazarlar/hamit-turhan/galatasaraya-soguk-dus-2648886",
+        "published_at": "2026-12-20T17:10:49+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 87023,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -65200,7 +65256,7 @@
       "image_kind": null
     },
     {
-      "id": 86357,
+      "id": 87025,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -65230,7 +65286,7 @@
       "image_kind": null
     },
     {
-      "id": 86358,
+      "id": 87026,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -68373,12 +68429,12 @@
       "away": "Gaziantep FK",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 1,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
       "kickoff": "2026-12-20T16:00:00+03:00",
-      "status": "awaiting_result",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -68389,12 +68445,12 @@
       "away": "Rizespor",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 3,
+      "away_score": 0,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
       "kickoff": "2026-12-20T19:00:00+03:00",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
