@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:25:32.385351+00:00",
+  "generated_at": "2026-12-20T01:04:08.940567+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -112,6 +112,17 @@
       "photoURL": null
     },
     {
+      "id": "levent-tuzemen",
+      "name": "Levent Tüzemen",
+      "role": "Futbol yorumcusu",
+      "primarySource": "A Spor",
+      "avatar": "LT",
+      "focusTeams": [
+        "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "olcay-cakir",
       "name": "Olcay Çakır",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -131,17 +142,6 @@
       "focusTeams": [
         "Beşiktaş",
         "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "levent-tuzemen",
-      "name": "Levent Tüzemen",
-      "role": "Futbol yorumcusu",
-      "primarySource": "A Spor",
-      "avatar": "LT",
-      "focusTeams": [
-        "Galatasaray"
       ],
       "photoURL": null
     },
@@ -64512,7 +64512,238 @@
       "image_kind": null
     },
     {
-      "id": 83621,
+      "id": 83234,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-19T22:21:16+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "positive",
+      "strength": 6,
+      "summary": "Maçın havasına bakarsak; 10.dakikada Torreira'nın mükemmel vuruşuyla 1-0 öne geçen Galatasaray maalesef kaçırdığı pozisyonlara yanmalıdır.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/20/osimhen-olmadan-parlamiyor",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/20/osimhen-olmadan-parlamiyor",
+        "published_at": "2026-12-19T22:21:16+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83238,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-19T22:21:16+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Batrakov",
+        "Torreira"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "positive",
+      "strength": 6,
+      "summary": "Batrakov, Yunus ve Torreira, Galatasaray adına çok iyi mücadele ortaya koydu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/20/osimhen-olmadan-parlamiyor",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/20/osimhen-olmadan-parlamiyor",
+        "published_at": "2026-12-19T22:21:16+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83268,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-20T00:42:32+03:00",
+      "team": null,
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İki kulvarda maç trafiğinin ardından bu kez az da olsa soluklanan, haftayı da Osimhen manşetlerinin gölgesinde geçiren G.Saraylı futbolcular için tatile giderken ciddiye alınması gereken bir sınavdı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/20/cekirge-sicramadi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/20/cekirge-sicramadi",
+        "published_at": "2026-12-20T00:42:32+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83275,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-20T00:42:32+03:00",
+      "team": null,
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Osimhen'in ne zaman döneceğinden bağımsız esaslı bir ikinci santrfor şart.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/20/cekirge-sicramadi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/20/cekirge-sicramadi",
+        "published_at": "2026-12-20T00:42:32+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83765,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-19T23:32:31+03:00",
+      "team": "Eyüpspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Eyüpspor maçında Abdülkerim, dün akşam ise Lemina'nın dinlendirilmesiyle yapılan birer kişilik rotasyonlar hayli dikkat çekiciydi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/20/kontrol-sart",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/20/kontrol-sart",
+        "published_at": "2026-12-19T23:32:31+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83767,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-19T23:32:31+03:00",
+      "team": null,
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "H H H Gol, hem hücumda hem de savunmada sahanın en iyisi olan Torreira'dan geldi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/20/kontrol-sart",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/20/kontrol-sart",
+        "published_at": "2026-12-19T23:32:31+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83900,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-19T22:22:30+03:00",
+      "team": null,
+      "players": [
+        "Batrakov"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Yunus sağ kanattan toplar getirip Batrakov ve Barış'a gollük pozisyonlar hazırladı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/20/osimheni-cok-aradilar",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/20/osimheni-cok-aradilar",
+        "published_at": "2026-12-19T22:22:30+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 83903,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-19T22:22:30+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Batrakov"
+      ],
+      "topic": "Maç yorumu",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Özellikle Batrakov final paslarında ve son vuruşlarda biraz daha becerikli olabilseydi, maçı ilk yarıda bitirebilirdi Galatasaray.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/20/osimheni-cok-aradilar",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/20/osimheni-cok-aradilar",
+        "published_at": "2026-12-19T22:22:30+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 84497,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -64542,7 +64773,7 @@
       "image_kind": null
     },
     {
-      "id": 83623,
+      "id": 84499,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -64572,7 +64803,7 @@
       "image_kind": null
     },
     {
-      "id": 83624,
+      "id": 84500,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -70460,7 +70691,7 @@
     {
       "id": "batrakov",
       "name": "Batrakov",
-      "comment_count": 71,
+      "comment_count": 74,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Aleksey_Batrakov.jpg/500px-Aleksey_Batrakov.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -70542,7 +70773,7 @@
     {
       "id": "osimhen",
       "name": "Osimhen",
-      "comment_count": 83,
+      "comment_count": 85,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -70584,7 +70815,7 @@
     {
       "id": "torreira",
       "name": "Torreira",
-      "comment_count": 34,
+      "comment_count": 37,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lucas_Torreira_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
