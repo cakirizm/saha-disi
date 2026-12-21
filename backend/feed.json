@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:02:08.351744+00:00",
+  "generated_at": "2026-12-21T19:05:02.737242+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -101,6 +101,17 @@
       "photoURL": null
     },
     {
+      "id": "olcay-cakir",
+      "name": "Olcay Çakır",
+      "role": "Trabzonspor muhabiri / yorumcu",
+      "primarySource": "Trabzonspor kaynak taraması",
+      "avatar": "OÇ",
+      "focusTeams": [
+        "Trabzonspor"
+      ],
+      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "id": "turgay-demir",
       "name": "Turgay Demir",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -133,17 +144,6 @@
         "Galatasaray"
       ],
       "photoURL": null
-    },
-    {
-      "id": "olcay-cakir",
-      "name": "Olcay Çakır",
-      "role": "Trabzonspor muhabiri / yorumcu",
-      "primarySource": "Trabzonspor kaynak taraması",
-      "avatar": "OÇ",
-      "focusTeams": [
-        "Trabzonspor"
-      ],
-      "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "id": "sinan-vardar",
@@ -65804,7 +65804,171 @@
       "image_kind": null
     },
     {
-      "id": 87861,
+      "id": 87918,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-21T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Cerny"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ayrılık için adı geçen Cerny, attığı golle ‘yola devam’ dedi!",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/cok-rahat-kazandi-2648921",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-besiktas-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/cok-rahat-kazandi-2648921",
+        "published_at": "2026-12-21T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 87923,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-21T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Özellikle dış sahada iyi oynayıp sonuç almasını bilen Karadeniz ekibi, Beşiktaş önünde etkili olamadı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/cok-rahat-kazandi-2648921",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-besiktas-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/cok-rahat-kazandi-2648921",
+        "published_at": "2026-12-21T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 88729,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-21T06:59:00+03:00",
+      "team": "Kocaelispor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Belki de Alman teknik adam, Kızılyıldız’a kaybettiği akşam Kocaelispor maçını kazanmaya başlamıştı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/yilin-firsati-2648936",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-trabzonspor-kocaelispor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/yilin-firsati-2648936",
+        "published_at": "2026-12-21T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 88731,
+      "commentator": "olcay-cakir",
+      "date": "2026-12-21T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Ancak Reis’ın ideal kadrosuna yaklaşması, Aral ve Dju alternatifleri, özellikle Salah’ın sahada olma ihtimali, Trabzonspor’u karşılaşmanın güçlü favorisi yapıyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/yilin-firsati-2648936",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-trabzonspor-kocaelispor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "olcay-cakir",
+        "url": "https://www.fanatik.com.tr/yazarlar/olcay-cakir/yilin-firsati-2648936",
+        "published_at": "2026-12-21T06:59:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 88767,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-21T11:40:49+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir orkestrada farklı enstrümanlar aynı ritimde buluştuğunda nasıl muhteşem bir eser ortaya çıkıyorsa, futbolda da 11 oyuncu aynı oyun aklıyla, aynı zamanlamayla ve aynı tempoyla hareket ettiğinde takım bir bütüne dönüşür.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/dolmabahcede-besiktas-resitali-40-bin-taraftar-11-futbolcu-tek-bir-ritim-2648968",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/dolmabahcede-besiktas-resitali-40-bin-taraftar-11-futbolcu-tek-bir-ritim-2648968",
+        "published_at": "2026-12-21T11:40:49+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 88768,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-21T11:40:49+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Beşiktaş’ta bu senkronizasyonun bir de tribün boyutu vardı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/dolmabahcede-besiktas-resitali-40-bin-taraftar-11-futbolcu-tek-bir-ritim-2648968",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/dolmabahcede-besiktas-resitali-40-bin-taraftar-11-futbolcu-tek-bir-ritim-2648968",
+        "published_at": "2026-12-21T11:40:49+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 89057,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -65834,7 +65998,7 @@
       "image_kind": null
     },
     {
-      "id": 87863,
+      "id": 89059,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -65864,7 +66028,7 @@
       "image_kind": null
     },
     {
-      "id": 87864,
+      "id": 89060,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -69039,12 +69203,12 @@
       "away": "Kocaelispor",
       "source": "TFF",
       "source_url": "https://www.tff.org/default.aspx?pageID=198",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 1,
       "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
       "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
       "kickoff": "2026-12-21T20:00:00+03:00",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "super_lig"
     },
     {
@@ -71758,7 +71922,7 @@
     {
       "id": "cerny",
       "name": "Cerny",
-      "comment_count": 44
+      "comment_count": 45
     },
     {
       "id": "gabriel-sara",
