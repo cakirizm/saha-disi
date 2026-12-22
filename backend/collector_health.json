@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T01:30:29.917231+00:00",
+  "generated_at": "2026-12-22T09:00:19.643977+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
-    "successful": 34,
-    "candidates": 668
+    "successful": 84,
+    "candidates": 1738
   },
   "sources": [
     {
@@ -19,24 +19,24 @@
       "commentator": "ahmet-cakar",
       "source": "A Spor",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "levent-tuzemen",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "bulent-timurlenk",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
@@ -67,40 +67,40 @@
       "commentator": "sinan-vardar",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "evren-turhan",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "gurcan-bilgic",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ilker-yagcioglu",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "kartal-yigit",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
@@ -114,137 +114,137 @@
     {
       "commentator": "emre-bol",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ender-bilgin",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 24,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ersin-ramoglu",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 32,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "fatih-dogan",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "hakki-yalcin",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "iskender-gunen",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "murat-ozbostan",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 46,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "mustafa-culcu",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "omer-urundul",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "reha-kapsal",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "serkan-korkmaz",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "serkan-yetismisoglu",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 24,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "sinan-vardar",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "suat-umurhan",
       "source": "A Spor",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "turgay-demir",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "yunus-emre-sel",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 21,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "zeki-uzundurukan",
       "source": "A Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
@@ -378,105 +378,105 @@
     {
       "commentator": "emre-bol",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ender-bilgin",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 24,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ersin-ramoglu",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 32,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "hakki-yalcin",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "levent-tuzemen",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "mustafa-culcu",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "reha-kapsal",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "serkan-korkmaz",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "serkan-yetismisoglu",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 24,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "sinan-vardar",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "turgay-demir",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "yunus-emre-sel",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 21,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "zeki-uzundurukan",
       "source": "Fotomaç",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
@@ -490,97 +490,97 @@
     {
       "commentator": "hatipoglu",
       "source": "Sabah Spor",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 1,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "abdullah-ercan",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "bekir-hazar",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 2,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ekrem-kiziltas",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 4,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "erkan-tan",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 2,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "hakki-yalcin",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "lutfi-albayrak",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 4,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "onur-ozkan",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 32,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "sercan-akkus",
       "source": "Takvim",
       "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "serkan-korkmaz",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ufuk-ozcan",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 26,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
       "commentator": "ulas-ozdemir",
       "source": "Takvim",
-      "candidates": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
+      "candidates": 48,
+      "ok": true,
+      "error": null,
       "kind": "web"
     },
     {
