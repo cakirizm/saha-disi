@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:00:41.627879+00:00",
+  "generated_at": "2026-12-22T16:53:10.028496+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -325,6 +325,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "engin-saydam",
+      "name": "Engin Saydam",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ES",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "kartal-yigit",
       "name": "Kartal Yiğit",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -341,17 +352,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "SY",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "engin-saydam",
-      "name": "Engin Saydam",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ES",
       "focusTeams": [
         "Genel"
       ],
@@ -66514,7 +66514,115 @@
       "inherited_team": "Trabzonspor"
     },
     {
-      "id": 90039,
+      "id": 90788,
+      "commentator": "engin-saydam",
+      "date": "2026-12-22T13:55:05+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "negative",
+      "strength": 6,
+      "summary": "Beşiktaş o hafta puan kaybetmiş ve yarışın dışında kaldığı bolca konuşulurken, daha bu köprünün altından çok sular akacağını, sosyal medyada iyiyi de kötüyü de çok abarttığımızı yazmıştım.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/koprualti-hareketli-2649132",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "engin-saydam",
+        "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/koprualti-hareketli-2649132",
+        "published_at": "2026-12-22T13:55:05+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 90793,
+      "commentator": "engin-saydam",
+      "date": "2026-12-22T13:55:05+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Trabzonspor da mutlaka zorlayacaktır ancak dün ciddi bir pozisyon kaybettikleri aşikar, sene sonu arayacaklarını düşündüğüm 1 puanı da son dakika kaybetmeleri de cabası.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/koprualti-hareketli-2649132",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "engin-saydam",
+        "url": "https://www.fanatik.com.tr/yazarlar/engin-saydam/koprualti-hareketli-2649132",
+        "published_at": "2026-12-22T13:55:05+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 91027,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-22T06:59:00+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Uzun süredir gol yemeyen Bordo-Mavililer 2 maçta kalesinde 5 gol gördü.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/butun-tuslara-basti-ama-2649082",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-trabzonspor-kocaelispor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/butun-tuslara-basti-ama-2649082",
+        "published_at": "2026-12-22T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 91030,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-22T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Ancak Kocaelispor’un az gol atan ama az da gol yiyen, takım savunmasında kompakt başarılı bir takım olması maçın Trabzonspor için zor geçeceğinin işaretiydi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/butun-tuslara-basti-ama-2649082",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-trabzonspor-kocaelispor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/butun-tuslara-basti-ama-2649082",
+        "published_at": "2026-12-22T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 91266,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -66544,7 +66652,7 @@
       "image_kind": null
     },
     {
-      "id": 90041,
+      "id": 91268,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -66574,7 +66682,7 @@
       "image_kind": null
     },
     {
-      "id": 90042,
+      "id": 91269,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
