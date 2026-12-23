@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:25:37.871322+00:00",
+  "generated_at": "2026-12-23T23:04:36.505159+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -67122,7 +67122,61 @@
       "image_kind": null
     },
     {
-      "id": 94217,
+      "id": 94051,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-24T00:29:25+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "positive",
+      "strength": 7,
+      "summary": "Galatasaray süre almayan tüm oyuncularına şans vererek başladığı oyunda güç, kalite olarak kendinden çok altta olan Muş Spor karşısında güçlü oyunla daha ilk yarıda farka gitti.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+        "published_at": "2026-12-24T00:29:25+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 94054,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-24T00:29:25+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Galatasaray savunma arkasına atılan toplarla ve merkezden ikiye birlerle çok kolay pozisyonlar ve goller buldu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+        "published_at": "2026-12-24T00:29:25+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 94888,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -67152,7 +67206,7 @@
       "image_kind": null
     },
     {
-      "id": 94219,
+      "id": 94890,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -67182,7 +67236,7 @@
       "image_kind": null
     },
     {
-      "id": 94220,
+      "id": 94891,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
