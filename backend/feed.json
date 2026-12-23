@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:03:57.773887+00:00",
+  "generated_at": "2026-12-23T02:28:28.817295+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -66732,7 +66732,62 @@
       "image_kind": null
     },
     {
-      "id": 92301,
+      "id": 91921,
+      "commentator": "emre-bol",
+      "date": "2026-12-22T23:30:06+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "negative",
+      "strength": 8,
+      "summary": "Umarım Aziz Başkan Lukaku'nun iki alt seviye takım karşısındaki performansını görüp, yanlış bir transfer yaptığını anlamıştır!",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/23/nene-b-plani-olur-mu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/23/nene-b-plani-olur-mu",
+        "published_at": "2026-12-22T23:30:06+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 91922,
+      "commentator": "emre-bol",
+      "date": "2026-12-22T23:30:06+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Bugün patlayacak, yarın patlayacak derken Lukaku kariyerinin sonunda Fenerbahçe'nin elinde patladı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/23/nene-b-plani-olur-mu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "emre-bol",
+        "url": "https://www.aspor.com.tr/yazarlar/emre-bol/2026/12/23/nene-b-plani-olur-mu",
+        "published_at": "2026-12-22T23:30:06+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 92977,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -66762,7 +66817,7 @@
       "image_kind": null
     },
     {
-      "id": 92303,
+      "id": 92979,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -66792,7 +66847,7 @@
       "image_kind": null
     },
     {
-      "id": 92304,
+      "id": 92980,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
