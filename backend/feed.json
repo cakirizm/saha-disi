@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:21:48.174023+00:00",
+  "generated_at": "2026-12-24T11:35:38.867123+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -112,6 +112,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "levent-tuzemen",
+      "name": "Levent Tüzemen",
+      "role": "Futbol yorumcusu",
+      "primarySource": "A Spor",
+      "avatar": "LT",
+      "focusTeams": [
+        "Galatasaray"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "turgay-demir",
       "name": "Turgay Demir",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -131,17 +142,6 @@
       "avatar": "ÖÜ",
       "focusTeams": [
         "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "levent-tuzemen",
-      "name": "Levent Tüzemen",
-      "role": "Futbol yorumcusu",
-      "primarySource": "A Spor",
-      "avatar": "LT",
-      "focusTeams": [
-        "Galatasaray"
       ],
       "photoURL": null
     },
@@ -436,22 +436,22 @@
       "photoURL": null
     },
     {
-      "id": "onur-ozkan",
-      "name": "Onur Özkan",
+      "id": "lutfi-albayrak",
+      "name": "Lütfi Albayrak",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "OÖ",
+      "avatar": "LA",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "lutfi-albayrak",
-      "name": "Lütfi Albayrak",
+      "id": "onur-ozkan",
+      "name": "Onur Özkan",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "LA",
+      "avatar": "OÖ",
       "focusTeams": [
         "Genel"
       ],
@@ -67122,47 +67122,134 @@
       "image_kind": null
     },
     {
-      "id": 94051,
-      "commentator": "mustafa-culcu",
-      "date": "2026-12-24T00:29:25+03:00",
+      "id": 94591,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-24T06:40:52+03:00",
       "team": "Galatasaray",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "positive",
+      "players": [
+        "Yunus Akgün",
+        "Batrakov"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
       "strength": 7,
-      "summary": "Galatasaray süre almayan tüm oyuncularına şans vererek başladığı oyunda güç, kalite olarak kendinden çok altta olan Muş Spor karşısında güçlü oyunla daha ilk yarıda farka gitti.",
+      "summary": "İdeal 11'den 8 oyuncu tatile erken çıkarken kaptan Yunus Akgün ve Rus yıldız Batrakov'un İstanbul'da kalıp Muş kadrosunda olmaları alkışlanacak bir tavırdı.",
       "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/24/leroy-sanenin-oyununa-dikkat",
+      "image_url": null,
+      "confidence": 100,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
       "evidence": {
         "version": 2,
         "method": "columnist_byline",
-        "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
-        "published_at": "2026-12-24T00:29:25+03:00"
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/24/leroy-sanenin-oyununa-dikkat",
+        "published_at": "2026-12-24T06:40:52+03:00"
       },
-      "image_kind": "verified_portrait"
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
     },
     {
-      "id": 94054,
+      "id": 94595,
+      "commentator": "levent-tuzemen",
+      "date": "2026-12-24T06:40:52+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Torreira"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Nhaga çok çalıştı, sahanın her yerine bastı, resmen içine Torreira kaçmış gibi G.Saray'ın orta sahada enerji santrali oldu.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/24/leroy-sanenin-oyununa-dikkat",
+      "image_url": null,
+      "confidence": 100,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "levent-tuzemen",
+        "url": "https://www.aspor.com.tr/yazarlar/levent-tuzemen/2026/12/24/leroy-sanenin-oyununa-dikkat",
+        "published_at": "2026-12-24T06:40:52+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 94701,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Eskişehirspor’u ağırlayacak olan Siyah-Beyazlılar, maça yedek ağırlıklı kadrosu ile çıkacak.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/rehavet-yok-2649377",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-besiktas-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/rehavet-yok-2649377",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 94704,
+      "commentator": "orhan-yildirim",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": "Rizespor",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Rize maçının ardından, bu geceki karşılaşmada, farklı duygu ve beklentiler var.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/rehavet-yok-2649377",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-besiktas-rizespor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/rehavet-yok-2649377",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95024,
       "commentator": "mustafa-culcu",
-      "date": "2026-12-24T00:29:25+03:00",
+      "date": "2026-12-24T06:50:17+03:00",
       "team": "Galatasaray",
       "players": [],
       "topic": "Oyuncu Performansı",
       "type": "player",
       "sentiment": "neutral",
       "strength": 7,
-      "summary": "Galatasaray savunma arkasına atılan toplarla ve merkezden ikiye birlerle çok kolay pozisyonlar ve goller buldu.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+      "summary": "Galatasaray zorlanmadan farklı skorla galip geldiği resmi statüde oynadığı hazırlık maçı gibi oldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 98,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -67170,24 +67257,51 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "mustafa-culcu",
-        "url": "https://www.aspor.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
-        "published_at": "2026-12-24T00:29:25+03:00"
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+        "published_at": "2026-12-24T06:50:17+03:00"
       },
       "image_kind": "verified_portrait"
     },
     {
-      "id": 94586,
-      "commentator": "serkan-korkmaz",
-      "date": "2026-12-24T00:30:14+03:00",
+      "id": 95025,
+      "commentator": "mustafa-culcu",
+      "date": "2026-12-24T06:50:17+03:00",
       "team": null,
       "players": [
-        "Sane"
+        "Trossard"
       ],
       "topic": "Maç yorumu",
       "type": "opinion",
       "sentiment": "neutral",
       "strength": 6,
-      "summary": "Açıkçası dün akşamki maçın on birinde beni en çok şaşırtan isimler İlkay ile Sane idi.",
+      "summary": "Adnan Deniz Kayatepe, ligin 2.haftasında Alanyaspor-Beşiktaş maçında Trossard'a atılan tokatta gereğini yapamayınca 4 aydır piyasadan silindi görünmez oldu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mustafa_Culcu.JPG/500px-Mustafa_Culcu.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "mustafa-culcu",
+        "url": "https://www.fotomac.com.tr/yazarlar/mustafa_culcu/2026/12/24/karsiligini-verdi",
+        "published_at": "2026-12-24T06:50:17+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 95127,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-24T06:40:52+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Golleriyle gözümüzün pasını silen Berat Luş'un \"ayak içi\" Süper Lig seviyesinde.",
       "source": "A Spor",
       "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
       "image_url": null,
@@ -67200,25 +67314,245 @@
         "method": "columnist_byline",
         "speaker_id": "serkan-korkmaz",
         "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
-        "published_at": "2026-12-24T00:30:14+03:00"
+        "published_at": "2026-12-24T06:40:52+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 94589,
+      "id": 95128,
       "commentator": "serkan-korkmaz",
-      "date": "2026-12-24T00:30:14+03:00",
+      "date": "2026-12-24T06:50:17+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kaleci Jankat da bir kez daha gelecek vaat eden potansiyelini sergilemeyi başaranlardandı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/24/lus-ve-mus",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/24/lus-ve-mus",
+        "published_at": "2026-12-24T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95129,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-24T06:50:17+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Çok beğendiğim ve milli takım adına heyecanlandığım bir oyuncu.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/24/lus-ve-mus",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.fotomac.com.tr/yazarlar/serkan.korkmaz/2026/12/24/lus-ve-mus",
+        "published_at": "2026-12-24T06:50:17+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95344,
+      "commentator": "deniz-coban",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Başından sonuna kadar Galatasaray’ın ezici üstünlüğüyle ve tek taraflı bir oyunla geçen maçta, hakemlere hiçbir dakikada ciddi bir iş düşmedi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/iki-sariyi-vermeliydi-2649373",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/iki-sariyi-vermeliydi-2649373",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95347,
+      "commentator": "deniz-coban",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Singo"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ancak bana göre 32. dakikada Ahmet’in Nhaga’ya yaptığı kayarak müdahalede ve 38. dakikada Singo’nun Malik’in ayağına bastığı pozisyonda sarı kartların mutlaka çıkması gerekirdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/iki-sariyi-vermeliydi-2649373",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "deniz-coban",
+        "url": "https://www.fanatik.com.tr/yazarlar/deniz-coban/iki-sariyi-vermeliydi-2649373",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95611,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Galatasaray, Muş Spor karşısına ligde ilk 11’de şans vermediği isimlerle çıktı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-sik-olmaz-miydi-2649372",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-sik-olmaz-miydi-2649372",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95612,
+      "commentator": "tunc-kayaci",
+      "date": "2026-12-24T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Sane"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Okan Buruk, İlkay gibi Sane gibi kariyerli yıldızların yanına, yerli yabancı genç isimleri koyarak değişik bir kadro sürdü.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-sik-olmaz-miydi-2649372",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "tunc-kayaci",
+        "url": "https://www.fanatik.com.tr/yazarlar/tunc-kayaci/daha-sik-olmaz-miydi-2649372",
+        "published_at": "2026-12-24T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95761,
+      "commentator": "lutfi-albayrak",
+      "date": "2026-12-24T06:59:38+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ulan madem öyle, halı saha takımı kursaydınız da ben de kaleye geçseydim!",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/el-alemin-sevgilisi-6580367",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "lutfi-albayrak",
+        "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/el-alemin-sevgilisi-6580367",
+        "published_at": "2026-12-24T06:59:38+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95762,
+      "commentator": "lutfi-albayrak",
+      "date": "2026-12-24T06:59:38+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Bak, Ahmet'in sevgilisi maç izlerken hiç karışmıyormuş.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/el-alemin-sevgilisi-6580367",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "lutfi-albayrak",
+        "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/el-alemin-sevgilisi-6580367",
+        "published_at": "2026-12-24T06:59:38+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95788,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-24T06:59:38+03:00",
       "team": "Galatasaray",
       "players": [],
       "topic": "Oyuncu Performansı",
       "type": "player",
       "sentiment": "neutral",
       "strength": 7,
-      "summary": "Fizik ve pozisyon bilgisi de geliştikçe önümüzdeki yıllarda, Galatasaray'da olmasa bile, onu süper ligde hep sahnede görebiliriz.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
+      "summary": "Fizik ve pozisyon bilgisi de geliştikçe önümüzdeki yıllarda, Galatasaray'da olmasa bile, onu Süper Lig'de hep sahnede görebiliriz.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
       "image_url": null,
-      "confidence": 98,
+      "confidence": 95,
       "status": "verified_direct_quote",
       "verbatim": true,
       "match_id": null,
@@ -67226,13 +67560,40 @@
         "version": 2,
         "method": "columnist_byline",
         "speaker_id": "serkan-korkmaz",
-        "url": "https://www.aspor.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
-        "published_at": "2026-12-24T00:30:14+03:00"
+        "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
+        "published_at": "2026-12-24T06:59:38+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 95322,
+      "id": 95789,
+      "commentator": "serkan-korkmaz",
+      "date": "2026-12-24T06:59:38+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kaleci Jankat da bir kez daha gelecek vadeden potansiyelini sergilemeyi başaranlardandı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "serkan-korkmaz",
+        "url": "https://www.takvim.com.tr/yazarlar/serkan-korkmaz/2026/12/24/lus-ve-mus",
+        "published_at": "2026-12-24T06:59:38+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 95856,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -67262,7 +67623,7 @@
       "image_kind": null
     },
     {
-      "id": 95324,
+      "id": 95858,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -67292,7 +67653,7 @@
       "image_kind": null
     },
     {
-      "id": 95325,
+      "id": 95859,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -73180,7 +73541,7 @@
     {
       "id": "batrakov",
       "name": "Batrakov",
-      "comment_count": 75,
+      "comment_count": 76,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Aleksey_Batrakov.jpg/500px-Aleksey_Batrakov.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -73286,7 +73647,7 @@
     {
       "id": "singo",
       "name": "Singo",
-      "comment_count": 8,
+      "comment_count": 9,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Galatasaaray_5_Stars.png/500px-Galatasaaray_5_Stars.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -73304,13 +73665,13 @@
     {
       "id": "torreira",
       "name": "Torreira",
-      "comment_count": 40,
+      "comment_count": 41,
       "photoURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lucas_Torreira_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "trossard",
       "name": "Trossard",
-      "comment_count": 80,
+      "comment_count": 81,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg/500px-RC_Lens_-_Arsenal_FC_%2803-10-2023%29_26_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -73322,7 +73683,7 @@
     {
       "id": "yunus-akgun",
       "name": "Yunus Akgün",
-      "comment_count": 9,
+      "comment_count": 10,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg/500px-Yunus_Akg%C3%BCn_20220225_7_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ],
