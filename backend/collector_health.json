@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:30:51.568793+00:00",
+  "generated_at": "2026-12-25T06:13:10.355573+00:00",
   "tracked_commentators": 238,
   "totals": {
     "sources": 88,
     "successful": 84,
-    "candidates": 1768
+    "candidates": 1744
   },
   "sources": [
     {
@@ -250,7 +250,7 @@
     {
       "commentator": "alen-markaryan",
       "source": "Akşam",
-      "candidates": 45,
+      "candidates": 44,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -506,7 +506,7 @@
     {
       "commentator": "bekir-hazar",
       "source": "Takvim",
-      "candidates": 2,
+      "candidates": 3,
       "ok": true,
       "error": null,
       "kind": "web"

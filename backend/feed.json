@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:31:10.159341+00:00",
+  "generated_at": "2026-12-25T06:13:36.852357+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -112,17 +112,6 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg/960px-Olcay_%C3%87ak%C4%B1r_4_T%C3%BCrkiye_20250627_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "levent-tuzemen",
-      "name": "Levent Tüzemen",
-      "role": "Futbol yorumcusu",
-      "primarySource": "A Spor",
-      "avatar": "LT",
-      "focusTeams": [
-        "Galatasaray"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "turgay-demir",
       "name": "Turgay Demir",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -131,6 +120,17 @@
       "focusTeams": [
         "Beşiktaş",
         "Genel"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "levent-tuzemen",
+      "name": "Levent Tüzemen",
+      "role": "Futbol yorumcusu",
+      "primarySource": "A Spor",
+      "avatar": "LT",
+      "focusTeams": [
+        "Galatasaray"
       ],
       "photoURL": null
     },
@@ -248,6 +248,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "reha-kapsal",
+      "name": "Reha Kapsal",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "RK",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "hamit-turhan",
       "name": "Hamit Turhan",
       "role": "Futbol yorumcusu / muhabir",
@@ -268,17 +279,6 @@
         "Genel"
       ],
       "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
-    },
-    {
-      "id": "reha-kapsal",
-      "name": "Reha Kapsal",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "RK",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
     },
     {
       "id": "ender-bilgin",
@@ -325,17 +325,6 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "id": "engin-saydam",
-      "name": "Engin Saydam",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ES",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "kartal-yigit",
       "name": "Kartal Yiğit",
       "role": "Beşiktaş muhabiri / yorumcu",
@@ -343,6 +332,17 @@
       "avatar": "KY",
       "focusTeams": [
         "Beşiktaş"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "engin-saydam",
+      "name": "Engin Saydam",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ES",
+      "focusTeams": [
+        "Genel"
       ],
       "photoURL": null
     },
@@ -67593,175 +67593,6 @@
       "image_kind": null
     },
     {
-      "id": 96825,
-      "commentator": "reha-kapsal",
-      "date": "2026-12-24T23:50:02+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Transfer",
-      "type": "transfer",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "Yönetim, hücum hattında santrfor ve kanatlarda görev yapabilecek Richarlison transferini gerçekleştirerek önemli bir adım attı.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "reha-kapsal",
-        "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
-        "published_at": "2026-12-24T23:50:02+03:00"
-      },
-      "image_kind": null,
-      "transfer_status": "reported",
-      "inherited_team": "Trabzonspor"
-    },
-    {
-      "id": 96827,
-      "commentator": "reha-kapsal",
-      "date": "2026-12-24T23:50:02+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "positive",
-      "strength": 7,
-      "summary": "Öte yandan Batagov gibi kaliteli bir oyuncunun 10 ay aradan sonra sahalara dönmesi takım adına son derece sevindiriciydi.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "reha-kapsal",
-        "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
-        "published_at": "2026-12-24T23:50:02+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Trabzonspor"
-    },
-    {
-      "id": 96909,
-      "commentator": "sinan-vardar",
-      "date": "2026-12-25T00:15:56+03:00",
-      "team": "Beşiktaş",
-      "players": [],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Beylerbeyi Spor Kulübü'nün başkanlığını yaptığım dönemde Beylerbeyi'ni futbolcu üreten bir kulüp haline getirmiştik.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/25/yola-devam",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "sinan-vardar",
-        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/25/yola-devam",
-        "published_at": "2026-12-25T00:15:56+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Beşiktaş"
-    },
-    {
-      "id": 96914,
-      "commentator": "sinan-vardar",
-      "date": "2026-12-25T00:15:56+03:00",
-      "team": "Beşiktaş",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Altyapımızdan yetişen bir futbolcumuzun gol atması da beni ayrıca mutlu etti.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/25/yola-devam",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "sinan-vardar",
-        "url": "https://www.aspor.com.tr/yazarlar/sinan-vardar/2026/12/25/yola-devam",
-        "published_at": "2026-12-25T00:15:56+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Beşiktaş"
-    },
-    {
-      "id": 96987,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-24T23:51:20+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Transfer",
-      "type": "transfer",
-      "sentiment": "neutral",
-      "strength": 8,
-      "summary": "Batagov, oyunda kaldığı 45 dakikada hazır bir görüntü vermese de sakatlığını atlatmış olması, Trabzonspor için yeni bir transfer olarak değerlendirilebilir.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/25/moral-test-ve-dostluk",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/25/moral-test-ve-dostluk",
-        "published_at": "2026-12-24T23:51:20+03:00"
-      },
-      "image_kind": null,
-      "transfer_status": "reported"
-    },
-    {
-      "id": 96993,
-      "commentator": "zeki-uzundurukan",
-      "date": "2026-12-24T23:51:20+03:00",
-      "team": "Trabzonspor",
-      "players": [],
-      "topic": "Oyuncu Performansı",
-      "type": "player",
-      "sentiment": "neutral",
-      "strength": 7,
-      "summary": "Maçın son dakikalarında Harun ile güzel bir gol de buldu Sebatspor.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/25/moral-test-ve-dostluk",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "zeki-uzundurukan",
-        "url": "https://www.aspor.com.tr/yazarlar/zeki-uzundurukan/2026/12/25/moral-test-ve-dostluk",
-        "published_at": "2026-12-24T23:51:20+03:00"
-      },
-      "image_kind": null,
-      "inherited_team": "Trabzonspor"
-    },
-    {
       "id": 97292,
       "commentator": "omer-gursoy",
       "date": "2026-12-24T16:12:20+03:00",
@@ -67816,7 +67647,427 @@
       "image_kind": "verified_portrait"
     },
     {
-      "id": 97604,
+      "id": 97482,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-25T06:59:29+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Hatta İtaliano bununla da yetinmeyip sonradan Salih , Vlahovic gibi yıldızları da sahaya attı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/25/italyan-ciddiyeti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/25/italyan-ciddiyeti",
+        "published_at": "2026-12-25T06:59:29+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 97483,
+      "commentator": "kartal-yigit",
+      "date": "2026-12-25T06:59:29+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Normal şartlar da Vlahovic, Salih , Orkun gibi isimlerin çoktan tatile çıkması lazımdı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/25/italyan-ciddiyeti",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "kartal-yigit",
+        "url": "https://www.takvim.com.tr/yazarlar/kartal-yigit/2026/12/25/italyan-ciddiyeti",
+        "published_at": "2026-12-25T06:59:29+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 97796,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-25T06:40:47+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Dile kolay, 21 yıl sonra yeniden aynı sahada buluşan iki güzel takım… Trabzon'un iki güzide temsilcisi, futbol anlayışları, mücadeleci ruhları ve tutkularıyla tüm futbol kamuoyuna örnek olacak bir birliktelik sergiledi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+        "published_at": "2026-12-25T06:40:47+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 97798,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bu başarıda, yetiştirdiği oyuncularla o dönemdeki adıyla Sebatspor'un da çok önemli katkıları olmuştur.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 97800,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Şimdi sıra orta saha ve stoper bölgelerine yapılacak takviyelerde.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.fotomac.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 97801,
+      "commentator": "reha-kapsal",
+      "date": "2026-12-25T06:40:47+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Bununla birlikte teknik heyetin, son maçlarda takımın oyununda ortaya çıkan önemli aksaklıkları ve sorunları da mutlaka gidermesi gerekiyor.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "reha-kapsal",
+        "url": "https://www.aspor.com.tr/yazarlar/reha-kapsal/2026/12/25/kaybeden-yoktu",
+        "published_at": "2026-12-25T06:40:47+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 97880,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Eskişehirspor, Türk futboluna damga vurmuş, her zaman büyük saygı duyduğum bir kulüptür.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/25/yola-devam",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/25/yola-devam",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 97884,
+      "commentator": "sinan-vardar",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Beşiktaş, Türkiye Kupası beşinci tur müsabakasında sahasında Eskişehirspor'u ağırlayarak 2026 yılını noktalıyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/25/yola-devam",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "sinan-vardar",
+        "url": "https://www.fotomac.com.tr/yazarlar/sinan_vardar/2026/12/25/yola-devam",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 97917,
+      "commentator": "turgay-demir",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Oyuncu vardır, zorluk derecesi yüksek maçlarda ayakları titrer, yapabileceklerini yapamaz...",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/25/alternatifler-sahne-aldi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/25/alternatifler-sahne-aldi",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 97919,
+      "commentator": "turgay-demir",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "negative",
+      "strength": 7,
+      "summary": "Teknik adamlar, zayıf rakipler karşısında ligdeki oyun sistemini alternatif oyuncularla uygulamayı denerler.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/25/alternatifler-sahne-aldi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "turgay-demir",
+        "url": "https://www.fotomac.com.tr/yazarlar/turgay_demir/2026/12/25/alternatifler-sahne-aldi",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 97963,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Kaleci Ahmet Doğan Yıldırım'ın kalede duruşunu beğendim.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/25/moral-test-ve-dostluk",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/25/moral-test-ve-dostluk",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 97966,
+      "commentator": "zeki-uzundurukan",
+      "date": "2026-12-25T06:50:22+03:00",
+      "team": "Trabzonspor",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Teknik Direktör Turgay Karslı, hücum futbolu oynattı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/25/moral-test-ve-dostluk",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "zeki-uzundurukan",
+        "url": "https://www.fotomac.com.tr/yazarlar/zeki_uzundurukan/2026/12/25/moral-test-ve-dostluk",
+        "published_at": "2026-12-25T06:50:22+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Trabzonspor"
+    },
+    {
+      "id": 97997,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-25T07:00:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ve ben bunları yazarken ilk defa Taylan'la sağdan geldik...Ofsayta düşmedi önündeki adamı geçti ve Kartal'a çok güzel bir top çıkardı.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+        "published_at": "2026-12-25T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 98002,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-25T07:00:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "İtaliano'nun Vlahovic'i bile oyuna alması son derece disiplinli bir yürüyüş içinde olduğumuzun bir numaralı göstergesi zaten.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+        "published_at": "2026-12-25T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 98465,
+      "commentator": "bekir-hazar",
+      "date": "2026-12-25T06:59:29+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Nitekim Fransız analist Philippe Leymare bu durumu Le Monde Diplomatique'de kaleme alarak özetledi; 'Türkiye, Karadeniz'e açılan tek kapıyı kontrol ediyor Avrupa'nın enerji merkezi ve önemli bir bölgesel oyuncuya dönüşüyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/bekir-hazar/tribune-sutlandilar-6581185",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bekir-hazar",
+        "url": "https://www.takvim.com.tr/yazarlar/bekir-hazar/tribune-sutlandilar-6581185",
+        "published_at": "2026-12-25T06:59:29+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 98559,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -67846,7 +68097,7 @@
       "image_kind": null
     },
     {
-      "id": 97606,
+      "id": 98561,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -67876,7 +68127,7 @@
       "image_kind": null
     },
     {
-      "id": 97607,
+      "id": 98562,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -73900,7 +74151,7 @@
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 108,
+      "comment_count": 111,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
