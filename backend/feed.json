@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:54:59.455843+00:00",
+  "generated_at": "2026-12-26T00:07:26.816765+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -68343,7 +68343,61 @@
       "image_kind": null
     },
     {
-      "id": 100735,
+      "id": 99865,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-26T01:05:48+03:00",
+      "team": "Göztepe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ligde yalnızca 11 dakika oynayan stoper, Göztepe karşısında uzatmalarda attığı golle turu getirdi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/26/bu-maclar-cok-sey-anlatiyor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/26/bu-maclar-cok-sey-anlatiyor",
+        "published_at": "2026-12-26T01:05:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 99867,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-26T01:05:48+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "BEŞIKTAŞ'TA Kartal Kayra'nın performansı dikkat çekerken, geleceği tartışılan Rashica'nın hattrick yapması ayrı bir hikâyeydi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/26/bu-maclar-cok-sey-anlatiyor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/26/bu-maclar-cok-sey-anlatiyor",
+        "published_at": "2026-12-26T01:05:48+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 100712,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -68373,7 +68427,7 @@
       "image_kind": null
     },
     {
-      "id": 100737,
+      "id": 100714,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -68403,7 +68457,7 @@
       "image_kind": null
     },
     {
-      "id": 100738,
+      "id": 100715,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
