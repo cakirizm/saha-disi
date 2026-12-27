@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:56:50.820397+00:00",
+  "generated_at": "2026-12-27T01:36:08.420266+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -68397,7 +68397,63 @@
       "image_kind": null
     },
     {
-      "id": 102186,
+      "id": 101331,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-27T00:23:24+03:00",
+      "team": "Türkiye",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "İmza attığı günden beri çok heyecanlı olan Yalçın, EURO 2028 hedeflerinden kadro yapılanmasına, oyuncuların fiziksel durumundan milli takımdaki arkadaşlık ortamına kadar birçok konuda önemli mesajlar verdi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
+        "published_at": "2026-12-27T00:23:24+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Türkiye"
+    },
+    {
+      "id": 101333,
+      "commentator": "murat-ozbostan",
+      "date": "2026-12-27T00:23:24+03:00",
+      "team": "Türkiye",
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Alt yaş kategorilerinden en az iki oyuncunun A takıma geçişini görebiliriz.\" Türk futbolunun en büyük sorununun fiziksel kalite olduğuna dikkat çeken tecrübeli teknik adam, \"Bu çocuklar en iyisini yapacak kaliteye sahip\" ifadelerini kullandı.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
+        "published_at": "2026-12-27T00:23:24+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Türkiye"
+    },
+    {
+      "id": 102188,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -68427,7 +68483,7 @@
       "image_kind": null
     },
     {
-      "id": 102188,
+      "id": 102190,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -68457,7 +68513,7 @@
       "image_kind": null
     },
     {
-      "id": 102189,
+      "id": 102191,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
