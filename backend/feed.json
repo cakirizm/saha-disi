@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:36:08.420266+00:00",
+  "generated_at": "2026-12-27T08:56:12.839927+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -281,22 +281,22 @@
       "photoURL": null
     },
     {
-      "id": "ender-bilgin",
-      "name": "Ender Bilgin",
+      "id": "hatice-yucel",
+      "name": "Hatice Yücel",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
+      "avatar": "HY",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "hatice-yucel",
-      "name": "Hatice Yücel",
+      "id": "ender-bilgin",
+      "name": "Ender Bilgin",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
+      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
@@ -491,6 +491,17 @@
       "photoURL": null
     },
     {
+      "id": "ekrem-kiziltas",
+      "name": "Ekrem Kızıltaş",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "EK",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "mesut-aydin-kale",
       "name": "Mesut Aydın Kale",
       "role": "Futbol yorumcusu / muhabir",
@@ -509,17 +520,6 @@
       "avatar": "MK",
       "focusTeams": [
         "Galatasaray"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "ekrem-kiziltas",
-      "name": "Ekrem Kızıltaş",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EK",
-      "focusTeams": [
-        "Genel"
       ],
       "photoURL": null
     },
@@ -68419,7 +68419,7 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
-        "published_at": "2026-12-27T00:23:24+03:00"
+        "published_at": "2026-12-27T06:40:52+03:00"
       },
       "image_kind": null,
       "inherited_team": "Türkiye"
@@ -68447,13 +68447,94 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2026/12/27/pirlanta-gibi-kaliteli-bir-neslimiz-var",
-        "published_at": "2026-12-27T00:23:24+03:00"
+        "published_at": "2026-12-27T06:40:52+03:00"
       },
       "image_kind": null,
       "inherited_team": "Türkiye"
     },
     {
-      "id": 102188,
+      "id": 102194,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-27T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "4. turun sonunda Vahap Şanal 3 puan topladı2026 Dünya Hızlı ve Yıldırım Şampiyonası erkeklerde 13, kadınlarda 11 turdan oluşan ‘Hızlı’ kategorisiyle başladı...",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/istanbulda-satranc-sov-2649724",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/istanbulda-satranc-sov-2649724",
+        "published_at": "2026-12-27T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 102198,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-27T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Carles Mangus ise ilk 3 turu tam puanla kapatırken, 4. turda ABD’li GM Hans Moke Niemann ve 5. turda Azeri Aydın Süleymanlı’yla berabere kaldı, 4 puan topladı, zirve takibini sürdürdü.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/istanbulda-satranc-sov-2649724",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/istanbulda-satranc-sov-2649724",
+        "published_at": "2026-12-27T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 102495,
+      "commentator": "ekrem-kiziltas",
+      "date": "2026-12-27T06:55:40+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Ancak, hele de birtakım özellikleri olan bir savaş uçağının üretimi oldukça zorlu ve karmaşık bir iş.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/27/kaan-yapariz-dedik-yaptik",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ekrem-kiziltas",
+        "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/27/kaan-yapariz-dedik-yaptik",
+        "published_at": "2026-12-27T06:55:40+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 102589,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -68483,7 +68564,7 @@
       "image_kind": null
     },
     {
-      "id": 102190,
+      "id": 102591,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -68513,7 +68594,7 @@
       "image_kind": null
     },
     {
-      "id": 102191,
+      "id": 102592,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
