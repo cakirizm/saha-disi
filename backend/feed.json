@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:56:12.839927+00:00",
+  "generated_at": "2026-12-27T16:17:43.186694+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -236,6 +236,17 @@
       "photoURL": "https://foto.haberler.com/haber/2025/08/09/ahmet-cakar-beyaz-futbol-da-neden-yok-18929458_8518_amp.jpg"
     },
     {
+      "id": "omer-gursoy",
+      "name": "Ömer Gürsoy",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ÖG",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
       "id": "alen-markaryan",
       "name": "Alen Markaryan",
       "role": "Futbol yorumcusu / muhabir",
@@ -246,17 +257,6 @@
         "Trabzonspor"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "id": "omer-gursoy",
-      "name": "Ömer Gürsoy",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ÖG",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
     },
     {
       "id": "reha-kapsal",
@@ -68534,7 +68534,34 @@
       "image_kind": null
     },
     {
-      "id": 102589,
+      "id": 103461,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-27T13:14:01+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Şimdi ise futbol kamuoyunda başka bir hayvan metaforları silsilesiyle karşılaşıyoruz.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/futbolun-dili-vecize-mi-cevize-mi-2649757",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/futbolun-dili-vecize-mi-cevize-mi-2649757",
+        "published_at": "2026-12-27T13:14:01+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 103743,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -68564,7 +68591,7 @@
       "image_kind": null
     },
     {
-      "id": 102591,
+      "id": 103745,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -68594,7 +68621,7 @@
       "image_kind": null
     },
     {
-      "id": 102592,
+      "id": 103746,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
