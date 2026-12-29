@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:01:00.742417+00:00",
+  "generated_at": "2026-12-29T18:56:02.502660+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -413,6 +413,17 @@
       "photoURL": null
     },
     {
+      "id": "lutfi-albayrak",
+      "name": "Lütfi Albayrak",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "LA",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "yunus-emre-sel",
       "name": "Yunus Emre Sel",
       "role": "Trabzonspor muhabiri / yorumcu",
@@ -430,17 +441,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "MCK",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "lutfi-albayrak",
-      "name": "Lütfi Albayrak",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "LA",
       "focusTeams": [
         "Genel"
       ],
@@ -524,6 +524,28 @@
       "photoURL": null
     },
     {
+      "id": "ali-serbetci",
+      "name": "Ali Şerbetçi",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "AŞ",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
+      "id": "erkan-tan",
+      "name": "Erkan Tan",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "ET",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "hatipoglu",
       "name": "Nihat Hatipoğlu",
       "role": "Futbol yorumcusu / muhabir",
@@ -540,17 +562,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "OÇ",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "erkan-tan",
-      "name": "Erkan Tan",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "ET",
       "focusTeams": [
         "Genel"
       ],
@@ -68583,7 +68594,7 @@
         "method": "columnist_byline",
         "speaker_id": "hakki-yalcin",
         "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/29/baska-oku-baba",
-        "published_at": "2026-12-28T22:15:14+03:00"
+        "published_at": "2026-12-29T06:40:51+03:00"
       },
       "image_kind": null,
       "transfer_status": "reported"
@@ -68611,12 +68622,368 @@
         "method": "columnist_byline",
         "speaker_id": "hakki-yalcin",
         "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2026/12/29/baska-oku-baba",
-        "published_at": "2026-12-28T22:15:14+03:00"
+        "published_at": "2026-12-29T06:40:51+03:00"
       },
       "image_kind": null
     },
     {
-      "id": 104710,
+      "id": 104489,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-29T07:00:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Vlahoviç'in vurduğu topların zekatıyla kazanacağımız maçları, kayrıldı diye anlatmıyorlar mı\" Size 14-15 sezonundan 33 maçlık enginar tarifi gibi, kabuklarından ayrılmış, kılçıklarından sıyrılmış bol limonlu kerevizli bir kırmızı kart perhiz denemesi vereyim de grip olmaktan korunun bari.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besiktas-hasta-edecek-sizi/haber-1726078",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besiktas-hasta-edecek-sizi/haber-1726078",
+        "published_at": "2026-12-29T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 104490,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-29T07:00:00+03:00",
+      "team": "Beşiktaş",
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Diyarbakır'daki maçta Vlahovic'e yapılan penaltıyı hücum faul gibi gösterip o maçtaki Beşiktaş momentumunu engelleyip karşı tarafa prim tanıyarak 3 puanımızın içinden geçtiler...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besiktas-hasta-edecek-sizi/haber-1726078",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besiktas-hasta-edecek-sizi/haber-1726078",
+        "published_at": "2026-12-29T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 104763,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-29T09:07:11+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Çünkü ATDSK, yıllardır yalnızca üyelerine hizmet veren bir sosyal tesis olmanın ötesinde, altyapısından millî takım seviyesine uzanan bir tenis yapılanması oluşturmak için çalışıyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/umrumdisi-futbol-disi-2649958",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/umrumdisi-futbol-disi-2649958",
+        "published_at": "2026-12-29T09:07:11+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 104764,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-29T09:07:11+03:00",
+      "team": null,
+      "players": [
+        "Kerem"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Yankı Erel, Kaan Işık Koşaner, Baran Söyler ve Kuzey Kerem Bayrak gibi millî sporcuların oluşturduğu takım, Adana'ya tarihî bir başarı kazandırdı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/umrumdisi-futbol-disi-2649958",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/umrumdisi-futbol-disi-2649958",
+        "published_at": "2026-12-29T09:07:11+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 104842,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-29T06:50:26+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "'Madem transfere bu kadar para akıtacak kadar zenginsiniz, borcunuzu ödeyin vatandaşa yüklemeyin' diyoruz, kimse üzerine alınmıyor.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/29/baska-oku-baba",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/29/baska-oku-baba",
+        "published_at": "2026-12-29T06:50:26+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 104843,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-29T06:50:26+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "Bu konudaki tavrı netti; 'herkesin diktiğini diken terziyi ben ne yapayım!' Mızıkçı durusu seven bir taraftar kitlesi oluşmuşken, tarihe olan sadakatin anlamı kalmadı.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/29/baska-oku-baba",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2026/12/29/baska-oku-baba",
+        "published_at": "2026-12-29T06:50:26+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104954,
+      "commentator": "ali-serbetci",
+      "date": "2026-12-27T06:55:40+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Mahkeme veya hakem, ikinci fıkrada düzenlenen tazminat ile üçüncü fıkrada düzenlenen ücret ve diğer hakları, dava tarihindeki ücreti esas alarak parasal olarak belirler.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/27/gecersiz-sebeple-yapilan-feshin-sonuclari",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ali-serbetci",
+        "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/27/gecersiz-sebeple-yapilan-feshin-sonuclari",
+        "published_at": "2026-12-27T06:55:40+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104955,
+      "commentator": "ali-serbetci",
+      "date": "2026-12-27T06:55:40+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "hot_take",
+      "sentiment": "neutral",
+      "strength": 10,
+      "summary": "İşçi kesinleşen mahkeme veya özel hakem kararının tebliğinden itibaren 10 iş günü içinde işe başlamak için işverene başvuruda bulunmak zorundadır.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/27/gecersiz-sebeple-yapilan-feshin-sonuclari",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ali-serbetci",
+        "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/27/gecersiz-sebeple-yapilan-feshin-sonuclari",
+        "published_at": "2026-12-27T06:55:40+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104956,
+      "commentator": "ali-serbetci",
+      "date": "2026-12-05T07:02:45+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Farklı kadrolarda yapılacak alımlara, ilgili öğrenim şartını taşıyan ve 2026 KPSS'den en az 70 puan alan adaylar başvurabilecek.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/05/kamuya-488-personel-aliniyor",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ali-serbetci",
+        "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/05/kamuya-488-personel-aliniyor",
+        "published_at": "2026-12-05T07:02:45+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104959,
+      "commentator": "ali-serbetci",
+      "date": "2026-12-05T07:02:45+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Lisans ve ön lisans mezunlarının başvurabileceği kadrolarda ilgili bölüm mezuniyeti, en az 65 KPSS puanı bulunuyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/05/kamuya-488-personel-aliniyor",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ali-serbetci",
+        "url": "https://www.takvim.com.tr/yazarlar/ali-serbetci/2026/12/05/kamuya-488-personel-aliniyor",
+        "published_at": "2026-12-05T07:02:45+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104962,
+      "commentator": "erkan-tan",
+      "date": "2026-12-29T06:59:39+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Taraftarlarının Recep Tayyip Erdoğan sevgisinde birçok konu etkilidir fakat muhafazakarların gönül dünyasındaki yeri de bir başkadır.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/erkan-tan/2026/12/29/fonu-soranlar-belediyeye-kor",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "erkan-tan",
+        "url": "https://www.takvim.com.tr/yazarlar/erkan-tan/2026/12/29/fonu-soranlar-belediyeye-kor",
+        "published_at": "2026-12-29T06:59:39+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104963,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-29T06:59:39+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Kalbe sığmayan futbol sahalara da sığmaz!",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/soru-isareti-6583511",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.takvim.com.tr/yazarlar/hakki-yalcin/soru-isareti-6583511",
+        "published_at": "2026-12-29T06:59:39+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 104964,
+      "commentator": "lutfi-albayrak",
+      "date": "2026-12-29T06:59:39+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Bir veli 'Geçen sene kupa aldık' diye hatırlatıyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/ogretmenler-gununde-veliler-sinifta-kaldi-6583540",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "lutfi-albayrak",
+        "url": "https://www.takvim.com.tr/yazarlar/lutfi-albayrak/ogretmenler-gununde-veliler-sinifta-kaldi-6583540",
+        "published_at": "2026-12-29T06:59:39+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 105051,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -68646,7 +69013,7 @@
       "image_kind": null
     },
     {
-      "id": 104712,
+      "id": 105053,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -68676,7 +69043,7 @@
       "image_kind": null
     },
     {
-      "id": 104713,
+      "id": 105054,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -74605,7 +74972,7 @@
     {
       "id": "kerem",
       "name": "Kerem",
-      "comment_count": 53,
+      "comment_count": 54,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kerem_Bulut.jpg/500px-Kerem_Bulut.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -74700,7 +75067,7 @@
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 111,
+      "comment_count": 112,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
