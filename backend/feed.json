@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:58:52.231306+00:00",
+  "generated_at": "2026-12-30T16:44:15.191884+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -225,17 +225,6 @@
       "photoURL": null
     },
     {
-      "id": "ahmet-cakar",
-      "name": "Ahmet Çakar",
-      "role": "Yorumcu / Yazar",
-      "primarySource": "A Spor / Beyaz Futbol",
-      "avatar": "AC",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": "https://foto.haberler.com/haber/2025/08/09/ahmet-cakar-beyaz-futbol-da-neden-yok-18929458_8518_amp.jpg"
-    },
-    {
       "id": "omer-gursoy",
       "name": "Ömer Gürsoy",
       "role": "Futbol yorumcusu / muhabir",
@@ -245,6 +234,17 @@
         "Genel"
       ],
       "photoURL": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo"
+    },
+    {
+      "id": "ahmet-cakar",
+      "name": "Ahmet Çakar",
+      "role": "Yorumcu / Yazar",
+      "primarySource": "A Spor / Beyaz Futbol",
+      "avatar": "AC",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": "https://foto.haberler.com/haber/2025/08/09/ahmet-cakar-beyaz-futbol-da-neden-yok-18929458_8518_amp.jpg"
     },
     {
       "id": "alen-markaryan",
@@ -65365,33 +65365,6 @@
       "image_kind": null
     },
     {
-      "id": 87305,
-      "commentator": "alen-markaryan",
-      "date": "2026-12-21T07:00:00+03:00",
-      "team": "Galatasaray",
-      "players": [],
-      "topic": "Maç yorumu",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "G.Saray'ın bir gece evvel iki puan kaybetmesinin ardından bu akşamki maçın heyecanı daha da arttı...",
-      "source": "Akşam",
-      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/futbol-olarak-oyle-zenginiz-ki-maci-biraktik-tribunleri-seyrettik/haber-1724118",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "alen-markaryan",
-        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/futbol-olarak-oyle-zenginiz-ki-maci-biraktik-tribunleri-seyrettik/haber-1724118",
-        "published_at": "2026-12-21T07:00:00+03:00"
-      },
-      "image_kind": "verified_portrait"
-    },
-    {
       "id": 87307,
       "commentator": "alen-markaryan",
       "date": "2026-12-21T07:00:00+03:00",
@@ -65936,33 +65909,6 @@
         "published_at": "2026-12-22T06:50:18+03:00"
       },
       "image_kind": null
-    },
-    {
-      "id": 89480,
-      "commentator": "alen-markaryan",
-      "date": "2026-12-22T07:00:00+03:00",
-      "team": null,
-      "players": [],
-      "topic": "Maç yorumu",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "İstanbul 19 Aralık Alanya-İstanbul23 Aralık Muş kupa maçı İstanbul Yılbaşı arasına giriyoruz ve 15 Ocak'ta Antep'e gidiyorlar...",
-      "source": "Akşam",
-      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/fikstur/haber-1724344",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": "sl-2026-16-galatasaray-alanyaspor",
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "alen-markaryan",
-        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/fikstur/haber-1724344",
-        "published_at": "2026-12-22T07:00:00+03:00"
-      },
-      "image_kind": "verified_portrait"
     },
     {
       "id": 89481,
@@ -67593,36 +67539,6 @@
       "inherited_team": "Beşiktaş"
     },
     {
-      "id": 98002,
-      "commentator": "alen-markaryan",
-      "date": "2026-12-25T07:00:00+03:00",
-      "team": "Beşiktaş",
-      "players": [
-        "Vlahovic"
-      ],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "İtaliano'nun Vlahovic'i bile oyuna alması son derece disiplinli bir yürüyüş içinde olduğumuzun bir numaralı göstergesi zaten.",
-      "source": "Akşam",
-      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "confidence": 95,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "alen-markaryan",
-        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
-        "published_at": "2026-12-25T07:00:00+03:00"
-      },
-      "image_kind": "verified_portrait",
-      "inherited_team": "Beşiktaş"
-    },
-    {
       "id": 98465,
       "commentator": "bekir-hazar",
       "date": "2026-12-25T06:59:29+03:00",
@@ -69039,7 +68955,199 @@
       "inherited_team": "Fenerbahçe"
     },
     {
-      "id": 106206,
+      "id": 106447,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-29T07:00:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Beşiktaş'ın performansı belli ki tedirginlik yaratmış....",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besktas-hasta-edecek-sizi/haber-1726078",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besktas-hasta-edecek-sizi/haber-1726078",
+        "published_at": "2026-12-29T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 106451,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-29T07:00:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Size 14-15 sezonundan 33 maçlık enginar tarifi gibi, kabuklarından ayrılmış, kılçıklarından sıyrılmış bol limonlu kerevizli bir kırmızı kart perhiz denemesi vereyim de grip olmaktan korunun bari.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besktas-hasta-edecek-sizi/haber-1726078",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/bu-besktas-hasta-edecek-sizi/haber-1726078",
+        "published_at": "2026-12-29T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 106454,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-25T07:00:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Ofsayta düşmedi önündeki adamı geçti ve Kartal'a çok güzel bir top çıkardı.",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/disiplin-ve-ciddiyet-onemli-istir/haber-1725232",
+        "published_at": "2026-12-25T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait",
+      "inherited_team": "Beşiktaş"
+    },
+    {
+      "id": 106461,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-22T07:00:00+03:00",
+      "team": "Alanyaspor",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "19 Aralık Alanya maçı dahil Bir de arayı koy 15 Ocak'a kadar neredeyse tam iki buçuk ay yalnızca bir kere olmak üzere AEK maçına gitmiş Yunanistan'a...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/fikstur/haber-1724344",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": "sl-2026-16-galatasaray-alanyaspor",
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/fikstur/haber-1724344",
+        "published_at": "2026-12-22T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 106470,
+      "commentator": "alen-markaryan",
+      "date": "2026-12-21T07:00:00+03:00",
+      "team": null,
+      "players": [
+        "Cerny"
+      ],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Hızlı çıkıp hızlı düşünüp öne doğru ve doğru oynadığımız bir top Cerny'ye kadar geldi...",
+      "source": "Akşam",
+      "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/futbol-olarak-oyle-zenginiz-ki-maci-biraktik-tribunleri-seyrettik/haber-1724118",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "alen-markaryan",
+        "url": "https://www.aksam.com.tr/yazarlar/alen-markaryan/futbol-olarak-oyle-zenginiz-ki-maci-biraktik-tribunleri-seyrettik/haber-1724118",
+        "published_at": "2026-12-21T07:00:00+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 106733,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-30T11:32:55+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Serie A ve Serie B hakemlerinin görevlendirilmesinden sorumlu CAN gibi teknik komisyonlar, hakem birliğinin kendi organizasyonu içerisinde faaliyet gösteriyor.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/mhk-tartismasinda-ucuncu-bir-yol-mumkun-mu-italya-ornegi-uzerinden-yeni-bir-arayis-2650132",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/mhk-tartismasinda-ucuncu-bir-yol-mumkun-mu-italya-ornegi-uzerinden-yeni-bir-arayis-2650132",
+        "published_at": "2026-12-30T11:32:55+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 106734,
+      "commentator": "omer-gursoy",
+      "date": "2026-12-30T11:32:55+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Hakem / VAR",
+      "type": "referee",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Hakemlerin seçim yönetiminden teknik uygulamalara, hakemlerin sınıflandırılmasından görevlendirme süreçlerine kadar kendi kurumsal yapılarını oluşturabilmeleri.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/mhk-tartismasinda-ucuncu-bir-yol-mumkun-mu-italya-ornegi-uzerinden-yeni-bir-arayis-2650132",
+      "image_url": "https://yt3.ggpht.com/rL36G4nx03iBokWo37k7o25WQou7urkRRZws7z2c_d_I_q7K0kUxFUK3-3oa_YqoHQVleKJ2GYA=s176-c-k-c0x00ffffff-no-rj-mo",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "omer-gursoy",
+        "url": "https://www.fanatik.com.tr/yazarlar/omer-gursoy/mhk-tartismasinda-ucuncu-bir-yol-mumkun-mu-italya-ornegi-uzerinden-yeni-bir-arayis-2650132",
+        "published_at": "2026-12-30T11:32:55+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 107008,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69069,7 +69177,7 @@
       "image_kind": null
     },
     {
-      "id": 106208,
+      "id": 107010,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69099,7 +69207,7 @@
       "image_kind": null
     },
     {
-      "id": 106209,
+      "id": 107011,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -74993,7 +75101,7 @@
     {
       "id": "cerny",
       "name": "Cerny",
-      "comment_count": 45
+      "comment_count": 46
     },
     {
       "id": "gabriel-sara",
@@ -75123,7 +75231,7 @@
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 112,
+      "comment_count": 111,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
