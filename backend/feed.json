@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:45:44.040446+00:00",
+  "generated_at": "2026-12-30T07:58:52.231306+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -169,22 +169,22 @@
       "photoURL": null
     },
     {
-      "id": "emre-bol",
-      "name": "Emre Bol",
+      "id": "gokhan-german",
+      "name": "Gökhan German",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "EB",
+      "avatar": "GG",
       "focusTeams": [
         "Genel"
       ],
       "photoURL": null
     },
     {
-      "id": "gokhan-german",
-      "name": "Gökhan German",
+      "id": "emre-bol",
+      "name": "Emre Bol",
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "GG",
+      "avatar": "EB",
       "focusTeams": [
         "Genel"
       ],
@@ -68983,7 +68983,63 @@
       "image_kind": null
     },
     {
-      "id": 106212,
+      "id": 105756,
+      "commentator": "gokhan-german",
+      "date": "2026-12-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Ama ikinci çeyrekteki inanılmaz savunma performansı, Panathinaikos gibi bir takımı sadece 7 sayıda tutmaları galibiyetin de anahtarı oldu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/fener-rovansi-aldi-2650108",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/fener-rovansi-aldi-2650108",
+        "published_at": "2026-12-30T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 105757,
+      "commentator": "gokhan-german",
+      "date": "2026-12-30T06:59:00+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Galibiyetin anahtarı...İkinci yarıda Clyburn de skora eşlik edince fark bir ara 14 sayılara kadar çıktı: 56-42. Ama top kayıpları, Baldwin’in ayağında ağrı hissedip kenara gelmesi hücum dengemizi bozdu.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/fener-rovansi-aldi-2650108",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/fener-rovansi-aldi-2650108",
+        "published_at": "2026-12-30T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Fenerbahçe"
+    },
+    {
+      "id": 106206,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69013,7 +69069,7 @@
       "image_kind": null
     },
     {
-      "id": 106214,
+      "id": 106208,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69043,7 +69099,7 @@
       "image_kind": null
     },
     {
-      "id": 106215,
+      "id": 106209,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",

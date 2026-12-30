@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T00:45:18.199081+00:00",
+  "generated_at": "2026-12-30T07:58:29.544999+00:00",
   "tracked_commentators": 239,
   "totals": {
     "sources": 89,
     "successful": 85,
-    "candidates": 1743
+    "candidates": 1729
   },
   "sources": [
     {
@@ -122,7 +122,7 @@
     {
       "commentator": "ender-bilgin",
       "source": "A Spor",
-      "candidates": 24,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -386,7 +386,7 @@
     {
       "commentator": "ender-bilgin",
       "source": "Fotomaç",
-      "candidates": 24,
+      "candidates": 16,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -546,7 +546,7 @@
     {
       "commentator": "lutfi-albayrak",
       "source": "Takvim",
-      "candidates": 7,
+      "candidates": 4,
       "ok": true,
       "error": null,
       "kind": "web"
