@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:11:29.517794+00:00",
+  "generated_at": "2026-12-31T02:48:27.122302+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -69147,7 +69147,63 @@
       "image_kind": "verified_portrait"
     },
     {
-      "id": 107980,
+      "id": 106772,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-31T01:15:00+03:00",
+      "team": "Galatasaray",
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Napoli bonservis kazanmasa da Mertens'in Galatasaray'a verdiği katkı ortada.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
+        "published_at": "2026-12-31T01:15:00+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 106776,
+      "commentator": "bulent-timurlenk",
+      "date": "2026-12-31T01:15:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "İtalyanlara göre; Beşiktaş, oyuncu ile anlaştı ama Napoli'nin talebi 6 milyon Euro bonservis.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "bulent-timurlenk",
+        "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
+        "published_at": "2026-12-31T01:15:00+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 107982,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69177,7 +69233,7 @@
       "image_kind": null
     },
     {
-      "id": 107982,
+      "id": 107984,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69207,7 +69263,7 @@
       "image_kind": null
     },
     {
-      "id": 107983,
+      "id": 107985,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
