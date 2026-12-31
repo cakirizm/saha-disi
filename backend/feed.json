@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:48:27.122302+00:00",
+  "generated_at": "2026-12-31T11:06:50.009105+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -259,6 +259,17 @@
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alen_Markaryan_20241229.jpg/960px-Alen_Markaryan_20241229.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "id": "hatice-yucel",
+      "name": "Hatice Yücel",
+      "role": "Futbol yorumcusu / muhabir",
+      "primarySource": "Genel futbol kaynak taraması",
+      "avatar": "HY",
+      "focusTeams": [
+        "Genel"
+      ],
+      "photoURL": null
+    },
+    {
       "id": "reha-kapsal",
       "name": "Reha Kapsal",
       "role": "Futbol yorumcusu / muhabir",
@@ -275,17 +286,6 @@
       "role": "Futbol yorumcusu / muhabir",
       "primarySource": "Genel futbol kaynak taraması",
       "avatar": "HT",
-      "focusTeams": [
-        "Genel"
-      ],
-      "photoURL": null
-    },
-    {
-      "id": "hatice-yucel",
-      "name": "Hatice Yücel",
-      "role": "Futbol yorumcusu / muhabir",
-      "primarySource": "Genel futbol kaynak taraması",
-      "avatar": "HY",
       "focusTeams": [
         "Genel"
       ],
@@ -69169,7 +69169,7 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
-        "published_at": "2026-12-31T01:15:00+03:00"
+        "published_at": "2026-12-31T06:40:54+03:00"
       },
       "image_kind": null,
       "transfer_status": "reported"
@@ -69197,13 +69197,148 @@
         "method": "columnist_byline",
         "speaker_id": "bulent-timurlenk",
         "url": "https://www.aspor.com.tr/yazarlar/bulent-timurlenk/2026/12/31/biri-haric-napoliden-transfer-zor",
-        "published_at": "2026-12-31T01:15:00+03:00"
+        "published_at": "2026-12-31T06:40:54+03:00"
       },
       "image_kind": null,
       "transfer_status": "reported"
     },
     {
-      "id": 107982,
+      "id": 107565,
+      "commentator": "gokhan-german",
+      "date": "2026-12-31T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Euroleague’de nispeten zor geçmesini beklediğimiz maçta Anadolu Efes, Barcelona’ya sahayı adeta dar etti ve salondan farklı galip ayrılıp 8. galibiyetini aldı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-gule-oynaya-2650239",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-gule-oynaya-2650239",
+        "published_at": "2026-12-31T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 107566,
+      "commentator": "gokhan-german",
+      "date": "2026-12-31T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Coach Sekuliç’le de oyuncuların bağı kopmuş gibi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-gule-oynaya-2650239",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "gokhan-german",
+        "url": "https://www.fanatik.com.tr/yazarlar/gokhan-german/efes-gule-oynaya-2650239",
+        "published_at": "2026-12-31T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 107631,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-31T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "2649 elo puanıyla 67. sırada bulunan Ediz, 19 turluk elemede kendisinin üzerinde olan Anis Giri, Duda, Niemann, Süleymanli, Dubov gibi isimler karşısında galibiyet almayı başardı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/ediz-gurelden-tarihi-gumus-2650240",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/ediz-gurelden-tarihi-gumus-2650240",
+        "published_at": "2026-12-31T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 107633,
+      "commentator": "hatice-yucel",
+      "date": "2026-12-31T06:59:00+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Finalde, son 5 yılın şampiyonu, efsane Norveçli Magnus’la eşleşen Ediz Güler, 3 karşılamada 1 beraberlik ve 2 yenilgiyle gümüş madalya elde etse de Türk satranç tarihine adını yazdırdı.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/ediz-gurelden-tarihi-gumus-2650240",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hatice-yucel",
+        "url": "https://www.fanatik.com.tr/yazarlar/hatice-yucel/ediz-gurelden-tarihi-gumus-2650240",
+        "published_at": "2026-12-31T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 107925,
+      "commentator": "ekrem-kiziltas",
+      "date": "2026-12-31T07:02:06+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Küba'nın füzeleri olduğu ve üretmeye devam ettiği, saldırının da 'saldırı amaçlı dron ve füze programını' ortadan kaldırmak olduğu açıklaması da aynı.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/31/suyun-basi",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "ekrem-kiziltas",
+        "url": "https://www.takvim.com.tr/yazarlar/ekrem-kiziltas/2026/12/31/suyun-basi",
+        "published_at": "2026-12-31T07:02:06+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 108000,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69233,7 +69368,7 @@
       "image_kind": null
     },
     {
-      "id": 107984,
+      "id": 108002,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69263,7 +69398,7 @@
       "image_kind": null
     },
     {
-      "id": 107985,
+      "id": 108003,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
