@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:51:31.061854+00:00",
+  "generated_at": "2027-01-01T00:44:48.557825+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -69338,7 +69338,117 @@
       "image_kind": null
     },
     {
-      "id": 109144,
+      "id": 108237,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-31T22:13:16+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Futbol sadece futbol değildir, futbolun sosyal yanını göstermek için elinde binlerce gerekçe vardır.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
+        "published_at": "2026-12-31T22:13:16+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 108238,
+      "commentator": "hakki-yalcin",
+      "date": "2026-12-31T22:13:16+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Beşiktaş taraftarının İsrail takımıyla yaptığı maçtaki görkemli duruşu bütün dünyada yankı bulduysa, bugün yürüyen insanların dik duruşu ve haykırışı da dünyanın her yerinde gereken biçimde tercüme edilecektir.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
+        "published_at": "2026-12-31T22:13:16+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 108308,
+      "commentator": "murat-ozbostan",
+      "date": "2027-01-01T00:28:32+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Transferde milyonlarca Euro harcayan, yıldız isimlerin peşinden koşan, rekabeti sürekli daha pahalı kadrolarla tanımlayan bir futbol düzenimiz var.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
+        "published_at": "2027-01-01T00:28:32+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 108310,
+      "commentator": "murat-ozbostan",
+      "date": "2027-01-01T00:28:32+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "neutral",
+      "strength": 8,
+      "summary": "Taraftarın transfer heyecanından vazgeçmeyen kulüpler, ekonomik gerçeklerle yüzleşmeyi ertelememeli.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
+        "published_at": "2027-01-01T00:28:32+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 109148,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69368,7 +69478,7 @@
       "image_kind": null
     },
     {
-      "id": 109146,
+      "id": 109150,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69398,7 +69508,7 @@
       "image_kind": null
     },
     {
-      "id": 109147,
+      "id": 109151,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
