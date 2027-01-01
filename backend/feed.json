@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:44:48.557825+00:00",
+  "generated_at": "2027-01-01T08:28:44.823324+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -303,17 +303,6 @@
       "photoURL": null
     },
     {
-      "id": "aksal-yavuz",
-      "name": "Aksal Yavuz",
-      "role": "Trabzonspor muhabiri / yorumcu",
-      "primarySource": "Trabzonspor kaynak taraması",
-      "avatar": "AY",
-      "focusTeams": [
-        "Trabzonspor"
-      ],
-      "photoURL": null
-    },
-    {
       "id": "abdullah-ercan",
       "name": "Abdullah Ercan",
       "role": "Futbol yorumcusu / muhabir",
@@ -323,6 +312,17 @@
         "Genel"
       ],
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "aksal-yavuz",
+      "name": "Aksal Yavuz",
+      "role": "Trabzonspor muhabiri / yorumcu",
+      "primarySource": "Trabzonspor kaynak taraması",
+      "avatar": "AY",
+      "focusTeams": [
+        "Trabzonspor"
+      ],
+      "photoURL": null
     },
     {
       "id": "kartal-yigit",
@@ -69338,60 +69338,6 @@
       "image_kind": null
     },
     {
-      "id": 108237,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-31T22:13:16+03:00",
-      "team": null,
-      "players": [],
-      "topic": "Genel yorum",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Futbol sadece futbol değildir, futbolun sosyal yanını göstermek için elinde binlerce gerekçe vardır.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
-        "published_at": "2026-12-31T22:13:16+03:00"
-      },
-      "image_kind": null
-    },
-    {
-      "id": 108238,
-      "commentator": "hakki-yalcin",
-      "date": "2026-12-31T22:13:16+03:00",
-      "team": "Beşiktaş",
-      "players": [],
-      "topic": "Maç yorumu",
-      "type": "opinion",
-      "sentiment": "neutral",
-      "strength": 6,
-      "summary": "Beşiktaş taraftarının İsrail takımıyla yaptığı maçtaki görkemli duruşu bütün dünyada yankı bulduysa, bugün yürüyen insanların dik duruşu ve haykırışı da dünyanın her yerinde gereken biçimde tercüme edilecektir.",
-      "source": "A Spor",
-      "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
-      "image_url": null,
-      "confidence": 98,
-      "status": "verified_direct_quote",
-      "verbatim": true,
-      "match_id": null,
-      "evidence": {
-        "version": 2,
-        "method": "columnist_byline",
-        "speaker_id": "hakki-yalcin",
-        "url": "https://www.aspor.com.tr/yazarlar/hakki-yalcin/2027/01/01/bugune-ozel",
-        "published_at": "2026-12-31T22:13:16+03:00"
-      },
-      "image_kind": null
-    },
-    {
       "id": 108308,
       "commentator": "murat-ozbostan",
       "date": "2027-01-01T00:28:32+03:00",
@@ -69414,7 +69360,7 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
-        "published_at": "2027-01-01T00:28:32+03:00"
+        "published_at": "2027-01-01T06:40:59+03:00"
       },
       "image_kind": null,
       "transfer_status": "reported"
@@ -69442,13 +69388,67 @@
         "method": "columnist_byline",
         "speaker_id": "murat-ozbostan",
         "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/01/2026nin-muhasebesi-2027nin-beklentisi",
-        "published_at": "2027-01-01T00:28:32+03:00"
+        "published_at": "2027-01-01T06:40:59+03:00"
       },
       "image_kind": null,
       "transfer_status": "reported"
     },
     {
-      "id": 109148,
+      "id": 109410,
+      "commentator": "abdullah-ercan",
+      "date": "2027-01-01T06:58:21+03:00",
+      "team": "Fenerbahçe",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Öncelikle Fenerbahçe'nin seri galibiyetler alması gerekiyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2027/01/01/ikinci-yarida-recete-belli",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2027/01/01/ikinci-yarida-recete-belli",
+        "published_at": "2027-01-01T06:58:21+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 109414,
+      "commentator": "abdullah-ercan",
+      "date": "2027-01-01T06:58:21+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Oyuncu Performansı",
+      "type": "player",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Orta sahadaki top kayıpları baskıyı zorlaştırıyor.",
+      "source": "Takvim",
+      "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2027/01/01/ikinci-yarida-recete-belli",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg/960px-Austria_U21_vs._Turkey_U21_20131114_%28056%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "abdullah-ercan",
+        "url": "https://www.takvim.com.tr/yazarlar/abdullah-ercan/2027/01/01/ikinci-yarida-recete-belli",
+        "published_at": "2027-01-01T06:58:21+03:00"
+      },
+      "image_kind": "verified_portrait"
+    },
+    {
+      "id": 109524,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69478,7 +69478,7 @@
       "image_kind": null
     },
     {
-      "id": 109150,
+      "id": 109526,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69508,7 +69508,7 @@
       "image_kind": null
     },
     {
-      "id": 109151,
+      "id": 109527,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
