@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:30:40.688988+00:00",
+  "generated_at": "2027-01-01T23:47:59.573461+00:00",
   "tracked_commentators": 239,
   "totals": {
     "sources": 89,
     "successful": 85,
-    "candidates": 1690
+    "candidates": 1643
   },
   "sources": [
     {
@@ -138,7 +138,7 @@
     {
       "commentator": "fatih-dogan",
       "source": "A Spor",
-      "candidates": 48,
+      "candidates": 40,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -154,7 +154,7 @@
     {
       "commentator": "iskender-gunen",
       "source": "A Spor",
-      "candidates": 48,
+      "candidates": 40,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -162,7 +162,7 @@
     {
       "commentator": "murat-ozbostan",
       "source": "A Spor",
-      "candidates": 46,
+      "candidates": 32,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -178,7 +178,7 @@
     {
       "commentator": "omer-urundul",
       "source": "A Spor",
-      "candidates": 48,
+      "candidates": 40,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -186,7 +186,7 @@
     {
       "commentator": "reha-kapsal",
       "source": "A Spor",
-      "candidates": 48,
+      "candidates": 40,
       "ok": true,
       "error": null,
       "kind": "web"
@@ -226,7 +226,7 @@
     {
       "commentator": "turgay-demir",
       "source": "A Spor",
-      "candidates": 48,
+      "candidates": 32,
       "ok": true,
       "error": null,
       "kind": "web"

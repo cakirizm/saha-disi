@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:31:06.466115+00:00",
+  "generated_at": "2027-01-01T23:48:20.725307+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -69502,7 +69502,124 @@
       "image_kind": null
     },
     {
-      "id": 110628,
+      "id": 109836,
+      "commentator": "orhan-yildirim",
+      "date": "2027-01-01T06:59:00+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Transfer",
+      "type": "transfer",
+      "sentiment": "negative",
+      "strength": 8,
+      "summary": "Yaz dönemi transferinde Beşiktaş yanlış yola girdi.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/transferi-baskan-yapsin-yeter-2650339",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/transferi-baskan-yapsin-yeter-2650339",
+        "published_at": "2027-01-01T06:59:00+03:00"
+      },
+      "image_kind": null,
+      "transfer_status": "reported"
+    },
+    {
+      "id": 109842,
+      "commentator": "orhan-yildirim",
+      "date": "2027-01-01T06:59:00+03:00",
+      "team": null,
+      "players": [
+        "Vlahovic"
+      ],
+      "topic": "Teknik Direktör",
+      "type": "coaching",
+      "sentiment": "neutral",
+      "strength": 7,
+      "summary": "Bir diğer yıldız Vlahovic ise hocanın ısrar ettiği biri.",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/transferi-baskan-yapsin-yeter-2650339",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "orhan-yildirim",
+        "url": "https://www.fanatik.com.tr/yazarlar/orhan-yildirim/transferi-baskan-yapsin-yeter-2650339",
+        "published_at": "2027-01-01T06:59:00+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 110093,
+      "commentator": "murat-ozbostan",
+      "date": "2027-01-02T01:36:09+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Victor Osimhen'in Nijerya'da geçirdiği günler Türkiye'de yeni bir tartışmanın fitilini ateşledi.",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/02/victor-osimhen-meselesine-bakisim",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/02/victor-osimhen-meselesine-bakisim",
+        "published_at": "2027-01-02T01:36:09+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 110094,
+      "commentator": "murat-ozbostan",
+      "date": "2027-01-02T01:36:09+03:00",
+      "team": "Galatasaray",
+      "players": [
+        "Osimhen"
+      ],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Kimi Dubai'ye gider, kimi Paris'e, kimi Amerika'ya kimisi de köyüne… Osimhen, Nijeryalı...",
+      "source": "A Spor",
+      "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/02/victor-osimhen-meselesine-bakisim",
+      "image_url": null,
+      "confidence": 98,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "murat-ozbostan",
+        "url": "https://www.aspor.com.tr/yazarlar/murat-ozbostan/2027/01/02/victor-osimhen-meselesine-bakisim",
+        "published_at": "2027-01-02T01:36:09+03:00"
+      },
+      "image_kind": null,
+      "inherited_team": "Galatasaray"
+    },
+    {
+      "id": 110909,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69532,7 +69649,7 @@
       "image_kind": null
     },
     {
-      "id": 110630,
+      "id": 110911,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69562,7 +69679,7 @@
       "image_kind": null
     },
     {
-      "id": 110631,
+      "id": 110912,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
@@ -75532,7 +75649,7 @@
     {
       "id": "osimhen",
       "name": "Osimhen",
-      "comment_count": 89,
+      "comment_count": 91,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
@@ -75586,7 +75703,7 @@
     {
       "id": "vlahovic",
       "name": "Vlahovic",
-      "comment_count": 111,
+      "comment_count": 112,
       "photoURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dusan_Vlahovic.jpg/500px-Dusan_Vlahovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
