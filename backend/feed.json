@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:28:44.823324+00:00",
+  "generated_at": "2027-01-01T17:31:06.466115+00:00",
   "commentators": [
     {
       "id": "deniz-coban",
@@ -69448,7 +69448,61 @@
       "image_kind": "verified_portrait"
     },
     {
-      "id": 109524,
+      "id": 109726,
+      "commentator": "hakki-yalcin",
+      "date": "2027-01-01T06:50:22+03:00",
+      "team": null,
+      "players": [],
+      "topic": "Genel yorum",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Futbol sadece futbol değildir, futbolun sosyal yanını göstermek için elinde binlerce gerekçe vardır.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2027/01/01/bugune-ozel",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2027/01/01/bugune-ozel",
+        "published_at": "2027-01-01T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 109727,
+      "commentator": "hakki-yalcin",
+      "date": "2027-01-01T06:50:22+03:00",
+      "team": "Beşiktaş",
+      "players": [],
+      "topic": "Maç yorumu",
+      "type": "opinion",
+      "sentiment": "neutral",
+      "strength": 6,
+      "summary": "Beşiktaş taraftarının İsrail takımıyla yaptığı maçtaki görkemli duruşu bütün dünyada yankı bulduysa, bugün yürüyen insanların dik duruşu ve haykırışı da dünyanın her yerinde gereken biçimde tercüme edilecektir.",
+      "source": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2027/01/01/bugune-ozel",
+      "image_url": null,
+      "confidence": 95,
+      "status": "verified_direct_quote",
+      "verbatim": true,
+      "match_id": null,
+      "evidence": {
+        "version": 2,
+        "method": "columnist_byline",
+        "speaker_id": "hakki-yalcin",
+        "url": "https://www.fotomac.com.tr/yazarlar/hakki_yalcin/2027/01/01/bugune-ozel",
+        "published_at": "2027-01-01T06:50:22+03:00"
+      },
+      "image_kind": null
+    },
+    {
+      "id": 110628,
       "commentator": "ali-ece",
       "date": "2026-11-02T13:13:28Z",
       "team": "Beşiktaş",
@@ -69478,7 +69532,7 @@
       "image_kind": null
     },
     {
-      "id": 109526,
+      "id": 110630,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:11:25Z",
       "team": "Fenerbahçe",
@@ -69508,7 +69562,7 @@
       "image_kind": null
     },
     {
-      "id": 109527,
+      "id": 110631,
       "commentator": "serdar-ali-celikler",
       "date": "2026-10-27T20:05:16Z",
       "team": "Galatasaray",
